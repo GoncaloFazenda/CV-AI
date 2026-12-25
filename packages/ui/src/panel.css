@@ -1,0 +1,366 @@
+/* A luz acompanha o apontador. A refração na margem é calculada em função da forma. */
+.glass,
+.lens,
+.ui-glass-control {
+  --blur: 10px;
+  --material:
+    linear-gradient(151deg, #ffffff29, #ffffff0b 43%, #00000012 74%, #ffffff19), #1b1b1b75;
+  position: relative;
+  border: 1px solid transparent;
+  background: var(--material) padding-box;
+  -webkit-backdrop-filter: blur(var(--blur)) brightness(1.16);
+  backdrop-filter: blur(var(--blur)) brightness(1.16) var(--lens,);
+  box-shadow:
+    0 7px 17px -5px #0009,
+    0 1px 2px #0007,
+    inset 0 1.4px 2px #ffffff42,
+    inset 0 -2px 3px #ffffff1f,
+    inset 1px 0 1px #ffffff25,
+    inset -1px 0 1px #ffffff2a;
+}
+.glass::before,
+.lens::before,
+.cardFace::before,
+.ui-card-face::before,
+.ui-glass-control::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  padding: 1.1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      150deg,
+      #ffffffc9 1%,
+      #ffffff66 15%,
+      #ffffff10 34%,
+      #ffffff0d 67%,
+      #ffffff90 91%,
+      #ffffff2e
+    ),
+    linear-gradient(37deg, #ffffff68, transparent 23%, transparent 86%, #ffffff50);
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+.glass::after,
+.ui-glass-control::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(92px 52px at var(--x, 50%) var(--y, 0%), #ffffff24, transparent);
+  transition: opacity 0.28s ease;
+}
+.pill,
+.ui-glass-control,
+:is(.round, :where(.ui-glass-control).ui-icon-button) {
+  min-height: 46px;
+  font-size: 0.96rem;
+  flex-shrink: 0;
+}
+.pill {
+  padding: 0 19px;
+}
+:is(.round, :where(.ui-glass-control).ui-icon-button) {
+  width: 46px;
+  padding: 0;
+}
+:is(.round, :where(.ui-glass-control).ui-icon-button) .icon,
+#back .icon,
+#state .icon:first-child,
+#showCv .icon {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.85;
+}
+:is(.primary, :where(.ui-glass-control)[data-tone='primary']) {
+  --material: linear-gradient(176deg, #fff 0%, #fafafa 41%, #e0e0e0 86%, #f8f8f8);
+  color: #101010;
+  border-color: #ffffffde;
+  font-size: 1rem;
+  min-height: 52px;
+  padding: 0 24px;
+  gap: 0.68rem;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  box-shadow:
+    0 10px 24px -7px #000c,
+    0 1px 3px #0006,
+    inset 0 2px 3px #fff,
+    inset 0 -2px 5px #0002;
+}
+:is(.primary, :where(.ui-glass-control)[data-tone='primary'])::before {
+  opacity: 0.63;
+}
+:is(.primary, :where(.ui-glass-control)[data-tone='primary'])::after {
+  background: radial-gradient(96px 46px at var(--x) var(--y), #ffffff70, transparent);
+}
+
+[data-tone='high'] {
+  --tone: #89f1b6;
+  --body: #36bf84;
+  --depth: #1a945d;
+  --crest: #a7ffd0;
+  --spark: #ddffec;
+}
+[data-tone='mid'] {
+  --tone: #ffcd83;
+  --body: #e39738;
+  --depth: #b6691e;
+  --crest: #ffdc91;
+  --spark: #fff1cf;
+}
+[data-tone='low'] {
+  --tone: #ffbdb8;
+  --body: #de6a6c;
+  --depth: #ae444b;
+  --crest: #ffacaa;
+  --spark: #ffe6df;
+}
+
+.fitGauge {
+  position: absolute;
+  inset: auto 0 0;
+  height: 16px;
+  border-radius: 100px;
+  background: #ffffff16;
+  box-shadow:
+    inset 0 1.5px 4px #0006,
+    0 1px #ffffff13;
+  pointer-events: none;
+}
+.fitGauge i {
+  display: block;
+  height: 100%;
+  position: relative;
+  border-radius: inherit;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse 32% 115% at 102% 42%, var(--crest), transparent 91%),
+    linear-gradient(180deg, var(--crest) -65%, var(--body) 26%, var(--depth) 83%, var(--body) 133%);
+  box-shadow:
+    0 0 0 1px #0001,
+    inset 0 -1px 2px #0003,
+    inset 0 1px 2px #fff5;
+}
+.fitGauge i::after {
+  content: '';
+  position: absolute;
+  inset: 1px 1px auto 2px;
+  height: 42%;
+  border-radius: 20px;
+  background: linear-gradient(176deg, #ffffff24, transparent 58%);
+}
+.fitGauge-currentField {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  mask-image: linear-gradient(to right, transparent 25%, #0001 38%, #0004 54%, #0009 73%, #000 89%);
+}
+.fitGauge-currentField b {
+  position: absolute;
+  inset: 0;
+}
+.fitGauge-eddy {
+  background:
+    radial-gradient(ellipse 19% 73% at 19% 70%, var(--crest), transparent 100%),
+    radial-gradient(ellipse 15% 70% at 34% 15%, var(--crest), transparent 98%),
+    radial-gradient(ellipse 23% 60% at 22% 116%, var(--depth), transparent);
+  opacity: 0.75;
+  transform: translateX(64%);
+  --period: 5.7s;
+  --phase: -1.6s;
+}
+.fitGauge-eddy:nth-child(2) {
+  --phase: -3.5s;
+  transform: translateX(38%);
+  opacity: 0.65;
+}
+.fitGauge-eddy:nth-child(3) {
+  --phase: -5.4s;
+  transform: translateX(12%);
+}
+.fitGauge-bubble {
+  transform: translateX(95%);
+  --period: 5.2s;
+  --phase: -0.8s;
+  --diameter: 4px;
+  --at: 24%;
+}
+.fitGauge-bubble:nth-child(5) {
+  --phase: -1.65s;
+  --diameter: 3px;
+  --at: 62%;
+  transform: translateX(88%);
+}
+.fitGauge-bubble:nth-child(6) {
+  --phase: -2.7s;
+  --diameter: 4px;
+  --at: 36%;
+  transform: translateX(65%);
+}
+.fitGauge-bubble:nth-child(7) {
+  --phase: -3.75s;
+  --diameter: 3px;
+  --at: 15%;
+  transform: translateX(49%);
+}
+.fitGauge-bubble:nth-child(8) {
+  --phase: -4.85s;
+  --period: 6.1s;
+  --diameter: 2px;
+  --at: 65%;
+  transform: translateX(55%);
+}
+.fitGauge-bubble:nth-child(9) {
+  --phase: -1.35s;
+  --period: 6.1s;
+  --diameter: 2px;
+  --at: 60%;
+  transform: translateX(92%);
+}
+.fitGauge-bubble:nth-child(10) {
+  --phase: -3.4s;
+  --period: 6.1s;
+  --diameter: 3px;
+  --at: 18%;
+  transform: translateX(77%);
+}
+.fitGauge-bubble::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: var(--at);
+  width: var(--diameter);
+  height: var(--diameter);
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 26%, var(--spark) 39%, var(--crest) 80%, transparent);
+  box-shadow:
+    0 0 4px var(--crest),
+    inset 0 -1px 1px var(--crest);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fitGauge-currentField b {
+    animation: flowToLeft var(--period) var(--phase) linear infinite paused;
+  }
+  .fitGauge-currentField b.fitGauge-bubble {
+    animation-name: bubbleToLeft;
+    animation-timing-function: cubic-bezier(0.36, 0.055, 0.68, 0.5);
+  }
+  .fitGauge.shine .fitGauge-currentField b {
+    animation-play-state: running;
+    will-change: transform;
+  }
+}
+@keyframes flowToLeft {
+  from {
+    transform: translateX(101%);
+  }
+  to {
+    transform: translateX(-44%);
+  }
+}
+@keyframes bubbleToLeft {
+  from {
+    transform: translateX(101%);
+  }
+  to {
+    transform: translateX(18%);
+  }
+}
+@media (forced-colors: active) {
+  .fitGauge {
+    outline: 1px solid CanvasText;
+  }
+  .fitGauge i {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+  .fitGauge-currentField {
+    display: none;
+  }
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    body #app #list .item .cardFace,
+    .ui-surface.ui-card-face {
+      background:
+        radial-gradient(ellipse at 2% -34%, #ffffff24, transparent 58%),
+        linear-gradient(142deg, #ffffff0c, transparent 46%, #ffffff08), var(--glass-card);
+      backdrop-filter: var(--through);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff29,
+        inset 0 -1px 1.5px #ffffff12,
+        0 6px 15px -9px #0007;
+    }
+
+    body
+      #app
+      :is(header, .filters, #detailBar, #decisionDock)
+      .glass:not(.pop, .primary, .star[aria-pressed='true']),
+    .ui-glass-control:not([data-tone='primary']) {
+      --material: linear-gradient(148deg, #ffffff20, transparent 48%, #ffffff08), var(--glass-tool);
+      backdrop-filter: var(--through-tool) var(--lens,);
+    }
+  }
+}
+
+:is(.menuGlass, .ui-menu-glass) {
+  position: absolute;
+  display: block;
+  z-index: 4;
+  pointer-events: none;
+  border-radius: 28px;
+  transform-origin: var(--hinge, 50%) 0;
+  background: linear-gradient(146deg, #ffffff16, transparent 47%, #ffffff07), #14151991;
+  backdrop-filter: blur(24px) saturate(155%) brightness(0.78);
+  box-shadow:
+    inset 0 1px 1.5px #ffffff42,
+    inset 0 -1px 1px #ffffff13,
+    0 24px 54px -7px #000b,
+    0 4px 11px -2px #0005;
+}
+:is(.menuGlass, .ui-menu-glass)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(144deg, #ffffff60, #ffffff12 26%, #ffffff19 58%, #ffffff39);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    :is(body #app .menuGlass, .ui-menu-glass),
+    body #appearance,
+    body #app #queryPreview {
+      --frost: blur(16px) saturate(152%) brightness(0.69);
+      background:
+        radial-gradient(ellipse at 8% -9%, #ffffff18, transparent 58%),
+        linear-gradient(132deg, #ffffff0b, transparent 52%, #ffffff0d), rgb(9 12 18 / 0.32);
+      backdrop-filter: var(--frost);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff38,
+        inset 0 -1.5px 2px #ffffff15,
+        inset 0 0 12px #fff1,
+        0 17px 38px -9px #0009,
+        0 3px 8px #0004;
+    }
+    :is(body #app .menuGlass, .ui-menu-glass)::before {
+      background: linear-gradient(143deg, #ffffff80, #ffffff14 27%, #ffffff22 70%, #ffffff5e);
+    }
+  }
+}

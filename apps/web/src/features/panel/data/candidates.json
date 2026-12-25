@@ -1,0 +1,321 @@
+[
+  {
+    "id": "buzzvel-front-end-developer",
+    "title": "Front-End Engineer",
+    "company": "Buzzvel",
+    "source": {
+      "name": "Buzzvel",
+      "url": "https://buzzvel.com/careers/front-end-developer",
+      "date": "2026-12-21",
+      "origin": "Portugal",
+      "region": "Europa",
+      "country": "Portugal"
+    },
+    "location": "Remoto a partir de Portugal",
+    "summary": "Remoto em Portugal",
+    "pay": "Não indicado",
+    "tech": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Git"],
+    "tasks": [
+      "Criar aplicações para clientes internacionais e componentes reutilizáveis.",
+      "Integrar conteúdos e medir o desempenho em laboratório e com dados de utilização real."
+    ],
+    "requirements": "1 a 2 anos de experiência profissional em frontend. React, TypeScript, Next.js com App Router, Tailwind CSS, Git e CMS headless. Domínio de Core Web Vitals, HTML semântico, acessibilidade, SEO e uso de ferramentas de IA.",
+    "valued": "Storybook, Payload CMS, Laravel, Statamic, Shopify e publicação de aplicações com Nginx, PM2 ou Laravel Forge.",
+    "team": "A equipa portuguesa usa GitHub, Chromatic, ClickUp, Lighthouse, CrUX e PageSpeed Insights. O anúncio cita Claude, Cursor e GitHub Copilot como exemplos.",
+    "fit": "Vale a pena avançar",
+    "advice": "O frontend remoto em React e Next.js é uma prioridade. Confirma a experiência mínima e o trabalho com Core Web Vitals e CMS headless.",
+    "about": "A Buzzvel desenvolve software para clientes de áreas como saúde, educação e comércio.",
+    "next": "Revê os requisitos técnicos e os dados pedidos no formulário da Buzzvel."
+  },
+  {
+    "id": "ashby-design-eu-188cc71b",
+    "title": "Design Engineer - EU",
+    "company": "Ashby",
+    "source": {
+      "name": "Ashby",
+      "url": "https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06",
+      "date": "2026-12-21",
+      "origin": "Europa",
+      "region": "Europa",
+      "country": null
+    },
+    "location": "Remoto em Portugal",
+    "summary": "Remoto em Portugal",
+    "schedule": "Tempo inteiro",
+    "pay": "em Portugal por confirmar",
+    "salary": "O valor depende do nível e da zona. Para o nível intermédio, o anúncio indica 77 000 a 96 000 € na zona 1 e 60 000 a 75 000 € na zona 2. A zona aplicável a Portugal está por confirmar.",
+    "timeLabel": "Gestão autónoma",
+    "international": true,
+    "tech": ["React", "TypeScript", "CSS", "GraphQL", "Node.js"],
+    "tasks": [
+      "Desenhar fluxos a partir de conversas com utilizadores e implementá-los em React.",
+      "Melhorar o sistema de design e os componentes usados pela equipa de produto."
+    ],
+    "requirements": "Pelo menos 2 anos contínuos em engenharia ou design, excluindo estágios. Domínio de ambas as disciplinas e de React, TypeScript e CSS. A vaga abrange os níveis intermédio e sénior.",
+    "valued": "Autonomia no backend. A equipa usa Node.js, GraphQL, PostgreSQL e Redis.",
+    "teamTitle": "Empresa e equipa",
+    "team": "A Ashby é uma empresa dos EUA com morada em São Francisco. Na equipa EMEA, quem desenha a experiência também a implementa.",
+    "fit": "Avança se puderes mostrar trabalho de design",
+    "advice": "A vertente de frontend e o regime remoto em Portugal encaixam. O ponto decisivo é demonstrar os dois anos contínuos e a qualidade das decisões de design, além da implementação.",
+    "about": "A Ashby desenvolve software de recrutamento.",
+    "next": "Confirma a experiência contínua e revê exemplos de trabalho em design e desenvolvimento."
+  },
+  {
+    "id": "canonical-web-5150422",
+    "title": "Web Engineer - JS, TS, Flutter",
+    "company": "Canonical",
+    "source": {
+      "name": "Canonical",
+      "url": "https://canonical.com/careers/5150422/web-frontend-engineer-js-css-react-flutter-remote",
+      "date": "2026-12-21",
+      "origin": null,
+      "region": null,
+      "country": null
+    },
+    "location": "Remoto mundial, com viagens obrigatórias",
+    "summary": "Remoto mundial",
+    "signal": "Viagens obrigatórias",
+    "pay": "Não indicado",
+    "international": true,
+    "globalScope": true,
+    "ownWords": true,
+    "tech": ["React", "TypeScript", "SvelteKit", "Svelte", "Flutter", "Linux", "CSS"],
+    "tasks": [
+      "Criar e testar interfaces para produtos da Canonical.",
+      "Integrar APIs REST e colaborar na revisão de código e documentação."
+    ],
+    "requirements": "Desenvolvimento web, experiência com TypeScript, React, Svelte ou Flutter e utilização de Linux. Avaliam o percurso académico desde o secundário e aceitam uma alternativa fundamentada à licenciatura em ciências ou engenharia.",
+    "valued": "Debian ou Ubuntu, LXD, Docker, Kubernetes, desenho de APIs REST, segurança, desempenho e atenção à experiência de utilização.",
+    "team": "A equipa desenvolve componentes React e uma camada SvelteKit para o Vanilla Framework. Usa CSS e APIs REST.",
+    "rule": "A Canonical exige respostas escritas por ti. O uso de IA ou de outro conteúdo gerado desqualifica a candidatura.",
+    "pending": "Viagens obrigatórias, frequência a confirmar. O anúncio refere duas por ano e o formulário indica duas a quatro, com uma a duas semanas cada.",
+    "fit": "Confirma as viagens antes de avançar",
+    "advice": "A equipa usa React e SvelteKit em produtos reais, o que corresponde à prioridade técnica. As deslocações podem pesar na preferência por trabalho totalmente remoto. Confirma a experiência em Linux e os dados académicos pedidos.",
+    "about": "A Canonical publica o Ubuntu e desenvolve software de código aberto para empresas.",
+    "next": "Confirma a disponibilidade para viajar e as regras de autoria da Canonical."
+  },
+  {
+    "id": "nexorlio-junior-full-stack-developer",
+    "title": "Junior Full-Stack Developer",
+    "company": "Nexorlio",
+    "source": {
+      "name": "Nexorlio",
+      "url": "https://www.nexorlio.com/careers/junior-full-stack-developer",
+      "date": "2026-12-21",
+      "origin": null,
+      "region": null,
+      "country": null
+    },
+    "location": "Remoto em todo o mundo",
+    "summary": "Remoto mundial",
+    "schedule": "Tempo inteiro, parcial ou contrato",
+    "pay": "Não indicado",
+    "international": true,
+    "globalScope": true,
+    "message": true,
+    "timeLabel": "Flexível",
+    "hours": "A função envolve equipas dos EUA e da Europa.",
+    "tech": [
+      "React",
+      "Node.js",
+      "Next.js",
+      "JavaScript",
+      "Python",
+      "TypeScript",
+      "Git",
+      "CSS",
+      "MySQL"
+    ],
+    "valuedTech": ["TypeScript", "MySQL"],
+    "tasks": [
+      "Implementar funcionalidades de frontend e backend.",
+      "Ligar interfaces a APIs e bases de dados, corrigir erros e rever código."
+    ],
+    "requirements": "JavaScript e experiência de frontend, por exemplo com React, Next.js, HTML e CSS. Bases de Node.js, Python ou equivalente, APIs REST, bases de dados SQL ou NoSQL, Git e GitHub. Aceitam projetos pessoais como prova de competências.",
+    "valued": "TypeScript, PostgreSQL, MySQL, MongoDB, AWS, Azure, Google Cloud, DevOps, APIs de IA, modelos de linguagem, autenticação, pagamentos e portefólio.",
+    "team": "Trabalho com programadores experientes em projetos para os EUA e a Europa, com revisões de código e orientação técnica.",
+    "rule": "O formulário pede um vídeo de apresentação, localização, fuso horário, disponibilidade e valor por hora pretendido. A empresa pede também o CV.",
+    "fit": "Boa segunda opção se o inglês estiver ao nível pedido",
+    "advice": "O apoio de programadores experientes torna plausível explorar Node.js com trabalho repartido. Confirma o C1–C2, o valor por hora e a divisão entre frontend e backend. O anúncio não garante uma divisão de 50/50.",
+    "next": "Revê o nível de inglês, os horários e o valor por hora antes de preparar o vídeo."
+  },
+  {
+    "id": "act-digital-4502987315",
+    "title": "Mid Frontend Developer (React / Next.js)",
+    "company": "act digital",
+    "source": {
+      "name": "act digital no LinkedIn",
+      "url": "https://pt.linkedin.com/jobs/view/mid-frontend-developer-react-next-js-at-act-digital-4502987315",
+      "date": "2026-12-21",
+      "origin": "Portugal",
+      "region": "Europa",
+      "country": "Portugal"
+    },
+    "hybrid": true,
+    "location": "Híbrido em Lisboa",
+    "summary": "Lisboa · 2 dias/semana",
+    "schedule": "2 dias por semana no escritório",
+    "timeLabel": "39 a 43 h por semana",
+    "contract": "Tempo inteiro",
+    "pay": "Não indicado",
+    "tech": ["React", "TypeScript", "Next.js", "REST", "Git", "Node.js", "CSS", "JavaScript"],
+    "valuedTech": ["Node.js"],
+    "tasks": [
+      "Desenvolver aplicações responsivas e melhorar o desempenho.",
+      "Integrar APIs REST e manter a documentação técnica em ferramentas como o Confluence."
+    ],
+    "requirements": "Pelo menos 3 anos de experiência profissional em React e Next.js, TypeScript, JavaScript, HTML, CSS, APIs REST e Git.",
+    "valued": "Azure ou outra plataforma cloud, GraphQL, CMS headless, otimização de Core Web Vitals, Node.js ou GitHub Actions.",
+    "team": "Projeto internacional em Lisboa. A semana tem 43 horas de outubro a maio e 39 de junho a setembro. O anúncio prevê 12 dias fixos de compensação.",
+    "fit": "Deixaria esta vaga em segundo plano",
+    "advice": "React e Next.js correspondem à prioridade técnica. Os três anos profissionais com ambos ainda não estão demonstrados. Só avançaria se o nível B2+ e a presença semanal em Lisboa forem viáveis.",
+    "next": "Verifica os 3 anos de experiência e a possibilidade de ir ao escritório duas vezes por semana."
+  },
+  {
+    "id": "sosafe-iam-79785e29",
+    "title": "Mid-level Fullstack Engineer (Typescript, Node, React)",
+    "company": "SoSafe",
+    "source": {
+      "name": "SoSafe",
+      "url": "https://jobs.ashbyhq.com/sosafe/79785e29-2e8b-4f8e-b2ce-3b959674b32b",
+      "date": "2026-12-21",
+      "origin": "Portugal",
+      "region": "Europa",
+      "country": "Portugal"
+    },
+    "hybrid": true,
+    "location": "Híbrido em Lisboa",
+    "summary": "Lisboa · Dias por confirmar",
+    "schedule": "Presença obrigatória, dias por confirmar",
+    "contract": "Tempo inteiro",
+    "pay": "Não indicado",
+    "tech": ["React", "TypeScript", "Node.js", "CI/CD"],
+    "tasks": [
+      "Desenvolver fluxos de autenticação e gerir permissões de acesso.",
+      "Testar as alterações, acompanhar o desempenho e melhorar as entregas em produção."
+    ],
+    "requirements": "Experiência profissional full-stack com TypeScript e React, testes, observabilidade, CI/CD e práticas DevOps. Disponibilidade para usar ou aprender ferramentas de IA.",
+    "team": "A equipa de identidade e acessos trabalha a pares e revê código. O anúncio cita Sentry e Datadog para monitorização, e Claude, GitHub Copilot e Cursor como exemplos de assistentes.",
+    "fit": "Confirma primeiro se a vaga se mantém aberta",
+    "advice": "A programação a pares favorece a passagem para Node.js. Falta perceber o peso do backend, a experiência exigida em testes e quantos dias terias de ir a Lisboa.",
+    "next": "Confirma a frequência presencial e a experiência exigida em qualidade de software."
+  },
+  {
+    "id": "spacelift-react-7097984",
+    "title": "Frontend Engineer - React",
+    "company": "Spacelift",
+    "source": {
+      "name": "Spacelift",
+      "url": "https://careers.spacelift.io/jobs/7097984-frontend-engineer-react-remote-european-union",
+      "date": "2026-12-21",
+      "origin": "Europa",
+      "region": "Europa",
+      "country": null
+    },
+    "discovery": true,
+    "above": true,
+    "location": "Remoto na União Europeia",
+    "summary": "Remoto na UE",
+    "signal": "Acima do perfil",
+    "contract": "Contrato",
+    "pay": "Não indicado",
+    "international": true,
+    "timeLabel": "Flexível",
+    "tech": ["React", "TypeScript", "JavaScript", "Claude Code", "Cursor"],
+    "tasks": [
+      "Melhorar a interface de uma plataforma que integra Terraform, OpenTofu, CloudFormation, Pulumi e Ansible, com políticas OPA.",
+      "Trabalhar com produto, design e backend. A equipa usa Claude Code e Cursor."
+    ],
+    "requirements": "Pelo menos 5 anos de experiência em JavaScript e 5 anos de trabalho prático com React. Autonomia na tomada de decisões.",
+    "teamTitle": "Processo de seleção",
+    "team": "O processo inclui um exercício para fazer em casa e uma entrevista técnica com programação em direto.",
+    "fit": "Acima do perfil",
+    "advice": "Apesar do trabalho remoto em React e TypeScript, os cinco anos exigidos em JavaScript e React ultrapassam o nível procurado. Não daria prioridade a esta vaga.",
+    "next": "Verifica primeiro se cumpres o mínimo de experiência em React e JavaScript."
+  },
+  {
+    "id": "occ-secretaria-virtual-20261204",
+    "title": "Full-Stack Software Engineer (Mid-Level)",
+    "company": "OCC",
+    "source": {
+      "name": "Ordem dos Contabilistas Certificados",
+      "url": "https://occ.pt/pt-pt/noticias/ordem-recruta-dois-full-stack-software-engineer",
+      "date": "2026-12-21",
+      "origin": "Portugal",
+      "region": "Europa",
+      "country": "Portugal",
+      "posted": "2026-12-04"
+    },
+    "spec": "https://www.occ.pt/sites/default/files/public/2026-12/recrutamento_fullstack_software_engineer.pdf",
+    "location": "Remoto em Portugal",
+    "summary": "Remoto em Portugal",
+    "pay": "Não indicado",
+    "tech": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "JavaScript",
+      "Hooks",
+      "React Query",
+      "Tailwind CSS",
+      "NestJS",
+      "REST",
+      "PostgreSQL",
+      "ORM",
+      "TypeORM",
+      "Docker Compose"
+    ],
+    "project": "A Ordem dos Contabilistas Certificados procura duas pessoas para a Secretária Virtual, uma plataforma de gestão de documentos, pedidos e lembretes.",
+    "tasks": [
+      "Desenvolver a interface em React e os serviços em Node.js.",
+      "Integrar APIs, automatizar testes e investigar problemas em produção."
+    ],
+    "requirements": "Residência em Portugal e autonomia no desenvolvimento de funcionalidades. React com Hooks e React Query ou equivalente, Tailwind, JavaScript e TypeScript, Node.js com NestJS ou outra framework com injeção de dependências, REST e PostgreSQL. ORM como Drizzle, Prisma ou TypeORM. Testes com Jest ou Vitest e Playwright ou Cypress, Docker, Docker Compose e diagnóstico através de logs.",
+    "valued": "2 a 4 anos de experiência. Redis, BullMQ, sessões, CSRF, SSO e SAML, integrações com APIs, IMAP e SMTP, OCR, modelos de linguagem, arquitetura e desempenho.",
+    "rule": "Candidatura por email com CV atualizado e carta de motivação. O anúncio de 4 de dezembro de 2026 não indica um prazo. Confirma se ainda estão a receber candidaturas.",
+    "fit": "Alternativa full-stack a considerar",
+    "advice": "O trabalho num CRM e a experiência em React e Node.js são relevantes para um produto de gestão. Antes de avançar, avalia a autonomia exigida no backend e a experiência com testes e diagnóstico em produção.",
+    "next": "Confirma a abertura do recrutamento e as instruções de candidatura no anúncio."
+  },
+  {
+    "id": "olx-frontend-himalayas-484653615",
+    "title": "Frontend Engineer",
+    "company": "OLX",
+    "discovery": true,
+    "verify": true,
+    "aggregate": true,
+    "international": true,
+    "source": {
+      "name": "Himalayas",
+      "url": "https://himalayas.app/companies/olxgroup/jobs/frontend-engineer-484653615",
+      "date": "2026-12-21",
+      "origin": null,
+      "region": null,
+      "country": null
+    },
+    "location": "Portugal ou Polónia?",
+    "summary": "Portugal ou Polónia?",
+    "pay": "Não indicado",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "React Router",
+      "Node.js",
+      "AWS",
+      "Jest",
+      "React Testing Library",
+      "Playwright"
+    ],
+    "tasks": [
+      "Criar componentes acessíveis e melhorar o desempenho de interfaces.",
+      "Manter testes, rever código e resolver problemas em produção."
+    ],
+    "requirements": "A publicação secundária descreve uma função intermédia com React, TypeScript, Next.js ou React Router e Node.js. Pede testes automatizados, revisão das alterações geradas por IA e responsabilidade pelo código em produção.",
+    "team": "A publicação menciona equipas com engenharia, produto e design, microserviços em AWS e acompanhamento de um responsável de engenharia.",
+    "rule": "A Himalayas indica trabalho remoto a partir de Portugal e refere escritórios em Poznań e Varsóvia. A existência de uma vaga oficial para Portugal e o canal de candidatura estão por confirmar.",
+    "fit": "A avaliar",
+    "advice": "O trabalho de frontend corresponde à prioridade técnica. A informação geográfica é contraditória. Esperaria por uma publicação da OLX que confirme a contratação em Portugal.",
+    "next": "Confirmar localização e candidatura com uma fonte oficial."
+  }
+]

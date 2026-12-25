@@ -1,0 +1,27 @@
+packages:
+  - apps/*
+  - packages/*
+
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+  '@swc/core': true
+
+overrides:
+  '@esbuild-kit/core-utils>esbuild': 0.25.12
+  'test-exclude>minimatch': 11.0.20
+  'glob@10': 14.0.6
+  'glob@13': 14.0.6
+  'parse5@7': 8.1.1
+
+minimumReleaseAgeExclude:
+  - '@hookform/resolvers@7.0.25'
+  - '@supabase/auth-js@2.121.0'
+  - '@supabase/functions-js@2.121.0'
+  - '@supabase/postgrest-js@2.121.0'
+  - '@supabase/realtime-js@2.121.0'
+  - '@supabase/storage-js@2.121.0'
+  - '@supabase/supabase-js@2.121.0'
+  - lucide-react@1.95.0

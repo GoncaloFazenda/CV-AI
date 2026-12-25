@@ -1,0 +1,557 @@
+/* Telemóvel: navegação e resumo compacto no topo da ficha.
+   O anúncio e as condições partilham a área de leitura e o scroll nativo. */
+@media (max-width: 850px) {
+  #app #detail.sheet {
+    --bar-h: calc(58px + env(safe-area-inset-top));
+    --tabs-height: 0px;
+    --pad: clamp(16px, 4.9vw, 34px);
+    --bar-pad: clamp(10px, 3.8vw, 30px);
+  }
+  #app #detail #detailBar {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: center;
+    gap: clamp(5px, 1.8vw, 12px);
+    height: var(--bar-h);
+    padding: env(safe-area-inset-top) max(env(safe-area-inset-right), var(--bar-pad)) 0
+      max(env(safe-area-inset-left), var(--bar-pad));
+  }
+  #app #detail #detailBar::before {
+    bottom: 0;
+    mask-image: none;
+    backdrop-filter: none;
+    background: transparent;
+  }
+  #app #detail #detailBar button {
+    touch-action: manipulation;
+  }
+  #app #detail #detailBar #back {
+    grid-area: 1/1;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    gap: 0;
+    font-size: 0;
+    justify-content: center;
+  }
+  #app #detail #detailBar #back .icon {
+    display: block;
+    width: 21px;
+    height: 21px;
+  }
+  #app #detail #detailBar .tools {
+    grid-area: 1/3;
+    justify-self: end;
+    margin: 0;
+  }
+  #app #detail #detailBar #enlarge {
+    width: 44px;
+    height: 44px;
+  }
+  #app #detail #detailBar #views {
+    grid-area: 1/2;
+    position: relative;
+    inset: auto;
+    min-width: 0;
+    width: min(100%, 238px);
+    margin: 0 auto;
+    padding: 3px;
+  }
+  #app #detail #detailBar #views button {
+    min-width: 0;
+    min-height: 36px;
+    padding: 0 clamp(3px, 1.52vw, 8px);
+    font-size: clamp(0.786rem, 3.55vw, 0.895rem);
+    line-height: 1.15;
+    letter-spacing: -0.018em;
+    white-space: nowrap;
+    flex: 1 0 auto;
+  }
+  #app #detail #detailBar #views:not([hidden]) + .detailState {
+    display: none;
+  }
+  #app #detail #detailBar .detailState {
+    grid-area: 1/2;
+    justify-self: center;
+    text-align: center;
+    margin: 0;
+    max-width: 100%;
+    width: 100%;
+    justify-content: center;
+  }
+  #app #detail #detailBar .detailState .status {
+    justify-content: center;
+  }
+  #app #detail #detailBody {
+    top: var(--bar-h);
+    padding-inline: max(var(--pad), env(safe-area-inset-left))
+      max(var(--pad), env(safe-area-inset-right));
+    --part-gap: 18px;
+    --section-gap: 22px;
+    --body-size: 1rem;
+  }
+  #app #detail #detailBody .headspace,
+  #app #detail #introSpace,
+  #app #detail #quickInfo {
+    display: none;
+  }
+  #app #detail #introAnchor {
+    height: auto;
+    position: relative;
+    top: auto;
+    z-index: auto;
+    pointer-events: auto;
+  }
+  #app #detail #jobHero #jobHead {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) auto;
+    gap: 7px 9px;
+    align-items: center;
+    padding-top: 8px;
+  }
+  #app #detail #jobHero #jobHead #identity {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-column: 1/3;
+    grid-row: 1;
+    align-items: center;
+    gap: 1px 9px;
+    min-width: 0;
+    margin: 0;
+    font-size: 0.994rem;
+    line-height: 1.24;
+  }
+  #app #detail #jobHero #jobHead #identity .mark {
+    width: 38px;
+    grid-row: 1/3;
+    align-self: center;
+  }
+  #app #detail #jobHero #jobHead #identity .environment {
+    display: none;
+  }
+  #app #detail #jobHero #jobHead #identity .phoneState {
+    grid-column: 2;
+    font-size: 0.829rem;
+    font-weight: 450;
+    color: #d0d1d6;
+    letter-spacing: 0;
+    line-height: 1.2;
+  }
+  #app #detail #jobHero #jobHead #identity:not(:has(.phoneState)) > span:not(.mark, .environment) {
+    grid-row: 1/3;
+  }
+  #app #detail #jobHero #jobHead #headerFit {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  #app #detail #jobHero #jobHead #listingOpen {
+    grid-column: 1;
+    grid-row: 2;
+    margin-left: -2px;
+  }
+  #app #detail #jobHero #jobHead #listingOpen a {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #app #detail #jobHero #jobHead #detailTitle {
+    grid-column: 2/-1;
+    grid-row: 2;
+    font-size: clamp(1.34rem, 5.9vw, 1.73rem);
+    line-height: 1.14;
+    letter-spacing: -0.035em;
+    margin: 0;
+    text-wrap: pretty;
+  }
+  #app #detail #jobHero #jobHead #detailTitle .publishedOn {
+    font-size: 0.77rem;
+    white-space: nowrap;
+  }
+  #app #detail #jobHero #jobHead #jobTerms {
+    grid-column: 1/-1;
+    grid-row: 3;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+    gap: 8px 14px;
+    align-items: start;
+    margin: 1px 0 0;
+    padding: 0;
+  }
+  #app #detail #jobHero #jobTerms dt,
+  #app #detail #jobHero .jobFacts dt {
+    font-size: 0.825rem;
+    line-height: 1.25;
+    color: #c3c4ca;
+    font-weight: 440;
+  }
+  #app #detail #jobHero #jobTerms dd {
+    margin: 2px 0 0;
+    letter-spacing: -0.015em;
+    line-height: 1.28;
+    font-size: 0.992rem;
+  }
+  #app #detail #jobHero #jobTerms dd small {
+    font-size: 0.856rem;
+    margin-top: 1px;
+    line-height: 1.25;
+  }
+  #app #detail #jobHero #jobTerms .modeGroup dd small {
+    display: inline;
+    margin-left: 0.33em;
+    font-size: 0.876rem;
+    letter-spacing: 0;
+  }
+  #app #detail #jobHero #jobTerms .modeGroup dd small::before {
+    content: '· ';
+    color: #bbbdc4;
+  }
+  #app #detail #jobHero #jobTerms .payGroup {
+    grid-column: 1/-1;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 9px;
+    padding-block: 4px 5px;
+    text-align: right;
+  }
+  #app #detail #jobHero #jobTerms .payGroup dt {
+    text-align: left;
+    text-wrap: balance;
+  }
+  #app #detail #jobHero #jobTerms .payGroup dd {
+    margin: 0;
+    max-width: 60vw;
+    text-wrap: pretty;
+  }
+  #app #detail #jobHero #jobTerms .payGroup strong {
+    font-size: clamp(1.25rem, 5.65vw, 1.52rem);
+    letter-spacing: -0.026em;
+  }
+  #app #detail #jobHero #jobTerms .payGroup small {
+    font-size: 0.798rem;
+  }
+  #app #detail #jobHero .jobFacts {
+    margin-top: 9px;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 6px 15px;
+  }
+  #app #detail #jobHero .jobFacts > div {
+    display: flex;
+    gap: 7px;
+    align-items: baseline;
+    min-width: 0;
+  }
+  #app #detail #jobHero .jobFacts dd {
+    margin: 0;
+    font-size: 0.918rem;
+    line-height: 1.29;
+    font-weight: 515;
+  }
+  #app #detail #content .techSection {
+    margin-top: 10px;
+  }
+  #app #detail .techSection .techLabels {
+    gap: 6px;
+    min-height: 38px;
+  }
+  #app #detail .techSection .techTag {
+    font-size: 0.873rem;
+    min-height: 31px;
+    padding: 5px 9px;
+    gap: 4px;
+  }
+  #app #detail .techSection .techMatch {
+    font-size: 0.91rem;
+    min-height: 33px;
+    padding: 6px 10px;
+  }
+  #app #detail .techSection .techMatch .icon {
+    width: 13px;
+    height: 13px;
+  }
+  #app #detail .techLabels .extraTech {
+    display: none;
+  }
+  #app #detail .techLabels .techSwitch button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 575;
+    background: none;
+    padding: 0;
+  }
+  #app #detail .techSwitch span {
+    padding: 6px 10px;
+    min-width: 44px;
+    border-radius: 20px;
+    line-height: 1.32;
+    background: #ffffff13;
+    box-shadow:
+      inset 0 0 0 1px #ffffff25,
+      inset 0 1px 2px #ffffff12;
+  }
+  #app #detail #content > .description {
+    padding: 12px 0 24px;
+  }
+  #app #detail #content > .description h3 {
+    margin-top: 0;
+    font-size: 1.14rem;
+  }
+  #app #detail #content > .description p,
+  #app #detail #content > .description li {
+    line-height: 1.49;
+  }
+  #app #detail[data-view='track'] #jobHero #jobHead #identity,
+  #app #detail[data-view='track'] #jobHero #jobHead #detailTitle {
+    grid-column: 1/-1;
+  }
+  #app #detail[data-view='track'] #jobHero #jobHead {
+    gap: 7px;
+  }
+  #app #detail[data-view='track'] #jobHero #jobHead #detailTitle {
+    font-size: clamp(1.27rem, 5.4vw, 1.68rem);
+  }
+  #app #detail:has(#views:not([hidden])) #detailBody {
+    touch-action: pan-y pinch-zoom;
+  }
+  #app #detail #decisionDock:has(.browseActions),
+  #app #detail #decisionDock:has(#ratingArea:not([hidden])) {
+    padding-inline: max(var(--pad), env(safe-area-inset-left))
+      max(var(--pad), env(safe-area-inset-right));
+  }
+}
+@media (min-width: 535px) and (max-width: 850px) {
+  #app #detail #jobHero #jobHead #jobTerms:has(.payGroup) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto;
+  }
+  #app #detail #jobHero #jobTerms .modeGroup dd small {
+    display: block;
+    margin-left: 0;
+  }
+  #app #detail #jobHero #jobTerms .modeGroup dd small::before {
+    content: none;
+  }
+  #app #detail #jobHero #jobTerms .payGroup {
+    grid-column: 3;
+    display: block;
+    padding: 0;
+    max-width: 38vw;
+  }
+  #app #detail #jobHero #jobTerms .payGroup dt {
+    text-align: right;
+  }
+  #app #detail #jobHero #jobTerms .payGroup dd {
+    max-width: 100%;
+    margin-top: 2px;
+  }
+  #app #detail #jobHero #jobTerms .payGroup strong {
+    font-size: clamp(1.17rem, 3.5vw, 1.5rem);
+  }
+}
+@media (max-width: 359px) {
+  #app #top header {
+    margin-inline: -4px;
+    gap: 3px;
+  }
+  #app #top header .identity {
+    gap: 4px;
+  }
+  #app #top header .tools {
+    gap: 2px;
+  }
+  #app #detail.sheet {
+    --bar-pad: 7px;
+    --pad: 14px;
+  }
+  #app #detail #detailBar {
+    gap: 4px;
+  }
+  #app #detail #detailBar #views button {
+    padding-inline: 3px;
+    font-size: 0.784rem;
+  }
+  #app #detail #jobHero #jobHead #identity {
+    font-size: 0.93rem;
+    gap: 1px 6px;
+  }
+  #app #detail #jobHero #jobHead #identity .mark {
+    width: 33px;
+  }
+  #app #detail #jobHero #jobHead #detailTitle {
+    font-size: 1.25rem;
+  }
+  #app #detail #jobHero #jobHead #jobTerms {
+    gap: 9px;
+  }
+}
+@media (max-width: 850px) and (max-height: 600px) {
+  #app #detail.sheet {
+    --bar-h: calc(56px + env(safe-area-inset-top));
+  }
+  #app #detail #jobHero #jobHead {
+    gap: 5px 10px;
+  }
+  #app #detail #decisionDock {
+    padding-block: 6px calc(6px + env(safe-area-inset-bottom));
+  }
+  #app #detail #jobHero .jobFacts {
+    margin-top: 7px;
+  }
+  #app #detail #content .techSection {
+    margin-top: 5px;
+  }
+  #app #detail #content > .description {
+    padding-top: 10px;
+  }
+  #app #detail #jobHero #jobTerms .payGroup {
+    padding-block: 0;
+  }
+  #app #detail #jobHero #jobHead #identity .mark {
+    width: 33px;
+  }
+  #app #detail #jobHero #jobHead #identity {
+    font-size: 0.928rem;
+  }
+  #app #detail #jobHero #jobHead #detailTitle {
+    font-size: 1.26rem;
+  }
+}
+@media (max-width: 850px) and (forced-colors: active) {
+  #app #detail .techSwitch span {
+    border: 1px solid ButtonText;
+  }
+}
+/* A faixa acompanha o gesto sem alterar a altura ou o scroll do anúncio.
+   O espaço adicional só se ocupa quando o título sai da janela. */
+#readingContext {
+  display: none;
+}
+@media (max-width: 850px) {
+  #app #detail.sheet {
+    --context-h: 48px;
+    --context-progress: 0;
+    --context-cut: calc(var(--context-h) * var(--context-progress));
+  }
+  #app #detail #detailBar #views button::after {
+    content: '';
+    position: absolute;
+    inset: -4px 0;
+  }
+  #app #detail #detailBar #readingContext {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    inset-inline: max(var(--pad), env(safe-area-inset-left))
+      max(var(--pad), env(safe-area-inset-right));
+    top: 100%;
+    height: var(--context-h);
+    padding-block: 1px 6px;
+    opacity: clamp(0, calc(1.7 * var(--context-progress) - 0.55), 1);
+    clip-path: inset(0 0 calc(var(--context-h) - var(--context-cut)) 0);
+    border-bottom: 1px solid #ffffff24;
+    pointer-events: none;
+  }
+  #readingContext > div {
+    display: grid;
+    min-width: 0;
+    gap: 2px;
+    line-height: 1.16;
+  }
+  #readingContext strong,
+  #readingContext span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #readingContext strong {
+    font-size: clamp(0.91rem, 3.9vw, 1.045rem);
+    letter-spacing: -0.021em;
+    font-weight: 625;
+  }
+  #readingContext span {
+    color: #d1d2d7;
+    font-size: 0.781rem;
+    letter-spacing: -0.008em;
+  }
+  #readingContext .contextTerm {
+    opacity: var(--term-progress, 0);
+    text-align: right;
+    flex: none;
+    font-variant-numeric: tabular-nums;
+  }
+  #readingContext .contextTerm strong {
+    font-size: clamp(0.83rem, 3.65vw, 0.95rem);
+    font-weight: 595;
+  }
+  #readingContext .contextTerm span {
+    font-size: 0.74rem;
+    line-height: 1.2;
+  }
+  #readingContext .contextTerm span:empty {
+    display: none;
+  }
+  #app #detail #detailBody {
+    clip-path: inset(var(--context-cut) 0 0);
+    mask-image: linear-gradient(
+      transparent var(--context-cut),
+      #000 calc(var(--context-cut) + 10px)
+    );
+    scroll-padding-top: calc(var(--context-h) + 11px);
+    --fixed-head: calc(var(--context-h) + 11px);
+  }
+  #app #detail #detailBody #jobHead {
+    scroll-margin-top: 0;
+  }
+}
+@media (max-width: 850px) and (max-height: 490px) {
+  #app #detail.sheet {
+    --bar-h: calc(52px + env(safe-area-inset-top));
+    --context-h: 28px;
+  }
+  #app #detail #detailBar #readingContext {
+    padding-block: 0 4px;
+    gap: 10px;
+  }
+  #readingContext > div {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  #readingContext strong {
+    font-size: 0.9rem;
+  }
+  #readingContext .contextJob strong {
+    flex: 1 1 auto;
+  }
+  #readingContext .contextJob span {
+    flex: 0 1 auto;
+    max-width: 38%;
+  }
+  #readingContext .contextTerm strong {
+    font-size: 0.85rem;
+  }
+}
+@media (max-width: 529px) and (max-height: 490px) {
+  #readingContext .contextJob span {
+    display: none;
+  }
+  #readingContext .contextTerm span {
+    font-size: 0.7rem;
+    max-width: 78px;
+  }
+}
+@media (max-width: 850px) and (prefers-reduced-motion: no-preference) {
+  #readingContext .contextJob {
+    transform: translateY(calc(-4px + 4px * var(--context-progress)));
+  }
+}

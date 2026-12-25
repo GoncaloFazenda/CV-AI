@@ -1,0 +1,501 @@
+/* Pesquisa local. A moldura recorta a luz e só a lista interna pode deslizar. */
+header .queryBox {
+  container: lookup / inline-size;
+}
+header .queryShell {
+  border-radius: 24px;
+  color: #d7d9de;
+}
+body #app header .queryShell::before {
+  inset: 0;
+  border-radius: inherit;
+  background:
+    linear-gradient(145deg, #ffffff12, transparent 62%, #ffffff07), var(--glass-tool, #17171bd9);
+  box-shadow:
+    inset 0 1px 1.4px #ffffff42,
+    inset 0 -1px 1px #ffffff15,
+    inset 0 0 0 1px #ffffff14,
+    0 3px 9px -4px #0007;
+}
+body #app header .queryShell:focus-within::before {
+  background-color: rgb(18 21 29 / 0.43);
+  box-shadow:
+    inset 0 0 0 1.4px #ffffff8a,
+    inset 0 1px 2px #ffffff20,
+    0 4px 14px -5px #0009;
+}
+header .queryShell:focus-within #openQuery {
+  color: white;
+}
+header .queryShell #offerQuery {
+  caret-color: #fff;
+  line-height: 1.22;
+}
+header .queryShell #clearQuery .icon {
+  height: 21px;
+  width: 21px;
+  padding: 4px;
+  stroke-width: 2.2;
+  border-radius: 50%;
+  background: #ffffff24;
+  color: #fafafa;
+}
+@media (hover: hover) and (pointer: fine) {
+  body #app header .queryShell:hover:not(:focus-within)::before {
+    background-color: #ffffff13;
+  }
+  header .queryShell #clearQuery:hover .icon {
+    background: #ffffff3d;
+  }
+}
+body #app #queryPreview {
+  box-sizing: border-box;
+  overflow: clip;
+  isolation: isolate;
+  z-index: 15;
+  max-width: calc(100vw - 24px);
+  min-height: 0;
+  flex-direction: column;
+  gap: 0;
+  white-space: normal;
+  border: 1px solid #ffffff33;
+  border-radius: 27px;
+  padding: 7px;
+}
+#queryPreview:not([hidden]) {
+  display: flex;
+}
+#queryPreview::before,
+#queryPreview::after {
+  content: none;
+}
+#queryPreview[inert] {
+  pointer-events: none;
+}
+#queryPreview #queryTotal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: none;
+  margin: 7px 12px 6px;
+  color: #dbdce1;
+  font-size: 0.845rem;
+  line-height: 1.28;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.006em;
+  font-weight: 510;
+}
+#queryTotal::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #ffffff2b, #ffffff0a);
+}
+#queryPreview.noResults #queryTotal {
+  margin: 12px 13px;
+  font-size: 0.95rem;
+  color: #eeeff4;
+}
+#queryPreview.noResults #queryTotal::after {
+  display: none;
+}
+#queryResults {
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scroll-padding-block: 12px;
+  overflow-anchor: none;
+  mask-image: linear-gradient(
+    transparent,
+    black var(--q-top, 0px),
+    black calc(100% - var(--q-end, 0px)),
+    transparent
+  );
+}
+#queryResults::-webkit-scrollbar {
+  display: none;
+}
+#queryResults.moreAbove {
+  --q-top: 14px;
+}
+#queryResults.moreBelow {
+  --q-end: 14px;
+}
+#queryResults [role='option'] {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  padding: 11px 12px;
+  gap: 13px;
+  border-radius: 19px;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.16s ease;
+}
+#queryResults .queryCaption {
+  display: block;
+  flex: 1;
+  min-width: 0;
+}
+#queryResults b {
+  display: block;
+  text-wrap: pretty;
+  color: #f8f8fb;
+  line-height: 1.23;
+}
+#queryResults small {
+  color: #d2d3d9;
+  line-height: 1.28;
+}
+#queryResults mark {
+  border-radius: 4px;
+  color: #fff;
+  background: #ffffff2b;
+  box-shadow: 0 0 0 1px #ffffff09;
+}
+#queryResults .mark {
+  width: 36px;
+  font-size: 0.91rem;
+  box-shadow:
+    inset 0 1px 1px #ffffff36,
+    inset 0 -1px 1px #ffffff14,
+    0 3px 8px #0004;
+}
+#queryResults [role='option'] > .icon:last-child {
+  opacity: 0.63;
+  width: 16px;
+  height: 16px;
+}
+#queryResults [role='option'][aria-selected='true'] {
+  background: linear-gradient(145deg, #ffffff0d, transparent 67%), #ffffff20;
+  box-shadow:
+    inset 0 1px 1px #ffffff32,
+    inset 0 -1px 1px #ffffff12;
+}
+#queryResults [aria-selected='true'] > .icon:last-child {
+  opacity: 1;
+  color: white;
+}
+@media (hover: hover) and (pointer: fine) {
+  #queryResults [role='option']:hover > .icon:last-child {
+    opacity: 1;
+    color: white;
+  }
+}
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    body #app header #queryPreview {
+      background-color: rgb(12 15 21 / 0.47);
+      --frost: blur(26px) saturate(144%) brightness(0.65);
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      body #app header #queryPreview {
+        background-color: rgb(14 16 22 / 0.7);
+      }
+    }
+  }
+}
+@media (max-width: 470px) {
+  #queryResults [role='option'] {
+    padding: 10px 9px;
+    gap: 10px;
+  }
+  #queryResults .mark {
+    width: 32px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .queryShell #openQuery .icon,
+  #queryResults [role='option'] > .icon:last-child {
+    transition:
+      opacity 0.15s ease,
+      transform 0.28s var(--spring),
+      color 0.19s ease;
+  }
+  .queryShell:focus-within #openQuery .icon {
+    transform: scale(1.09) rotate(-8deg);
+  }
+  .queryShell #clearQuery .icon {
+    animation: searchClear 0.22s var(--spring);
+    transition: background-color 0.17s ease;
+  }
+  #queryResults [aria-selected='true'] > .icon:last-child {
+    transform: translateX(2px);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    #queryResults [role='option']:hover > .icon:last-child {
+      transform: translateX(2px);
+    }
+  }
+  @keyframes searchClear {
+    from {
+      opacity: 0;
+      transform: scale(0.8) rotate(-24deg);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+@media (forced-colors: active) {
+  #queryResults [aria-selected='true'] {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+  #queryResults mark {
+    background: Mark;
+    color: MarkText;
+  }
+  body #app header #queryPreview {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}
+
+#listWindow:has(#list[hidden]):has(#stream[hidden]) #edgeVeil {
+  display: none;
+}
+#queryResults [role='option'] b {
+  line-height: 1.26;
+}
+#queryResults [role='option'] .queryCaption {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+#queryResults [role='option'][aria-selected='true'] > .icon:last-child {
+  color: #fff;
+}
+#queryResults[data-keyboard] [role='option']:hover:not([aria-selected='true']) {
+  background: none;
+}
+#queryResults[data-keyboard] [role='option']:hover:not([aria-selected='true']) > .icon:last-child {
+  opacity: 0.63;
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #queryResults mark {
+    animation: markTerm 0.17s ease-out;
+  }
+  @keyframes markTerm {
+    from {
+      background-color: #ffffff0b;
+    }
+    to {
+      background-color: #ffffff2b;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #queryResults [role='option'],
+  .queryShell::before {
+    transition: none;
+  }
+}
+@media (max-height: 490px) {
+  #queryPreview #queryTotal {
+    margin-block: 4px;
+  }
+  #queryResults [role='option'] {
+    padding-block: 7px;
+  }
+}
+@media (max-width: 370px) {
+  header .queryBox.hasText .queryShell #offerQuery {
+    padding-inline: 7px 0;
+  }
+}
+
+/* Os algarismos não mudam de escala. Só a luz responde ao ponteiro. */
+#list .moreTech:active {
+  scale: none;
+}
+#detail #jobHero #jobHead #listingOpen a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+#quickInfo .quickTech {
+  cursor: default;
+}
+#quickInfo .quickTech b {
+  cursor: pointer;
+  user-select: none;
+  outline-offset: 2px;
+  box-shadow: inset 0 1px 1px #ffffff27;
+  font-variant-numeric: tabular-nums;
+}
+#quickInfo .quickTech b:focus-visible {
+  outline: 2px solid white;
+}
+#techPop .chip .icon {
+  width: 13px;
+  height: 13px;
+  color: #99e5bd;
+}
+body.monoUI #techPop .chip .icon {
+  color: #f7f7fa;
+}
+@media (hover: hover) and (pointer: fine) {
+  #quickInfo .quickTech b:hover {
+    background: #ffffff2e;
+  }
+}
+#controlTip {
+  position: fixed;
+  inset: auto;
+  z-index: 500;
+  pointer-events: none;
+  user-select: none;
+  margin: 0;
+  padding: 8px 13px;
+  max-width: min(310px, 100vw - 18px);
+  overflow: clip;
+  font:
+    500 0.875rem/1.35 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  letter-spacing: -0.006em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+  color: #f8f8fb;
+  background: linear-gradient(152deg, #ffffff13, transparent 65%), #12151be0;
+  border: 1px solid #ffffff30;
+  border-radius: 15px;
+  backdrop-filter: blur(16px) saturate(135%);
+  box-shadow:
+    inset 0 1px 1px #ffffff1f,
+    0 6px 21px -5px #000b;
+}
+#controlTip kbd {
+  display: inline-block;
+  vertical-align: 1px;
+  font:
+    550 0.77rem/1.42 system-ui,
+    sans-serif;
+  letter-spacing: 0;
+  padding: 0 5px;
+  margin-left: 9px;
+  color: #e3e3e9;
+  border-radius: 6px;
+  border: 1px solid #ffffff27;
+  background: #ffffff0e;
+}
+@media (forced-colors: active) {
+  #controlTip,
+  #detail #jobHero #jobHead #listingOpen a {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+}
+
+#jobHero #quickInfo .quickTech b {
+  scroll-margin-block-start: calc(-1 * var(--fixed-head, 0px));
+}
+
+/* A lupa mantém o eixo. Só a superfície do campo cresce para a direita. */
+header .queryBox {
+  pointer-events: none;
+}
+header .queryBox .queryShell,
+header #queryPreview:not([inert]) {
+  pointer-events: auto;
+}
+header .queryBox .queryShell {
+  width: 44px;
+  cursor: default;
+}
+header .queryBox:is(.editing, .applied) .queryShell {
+  width: 100%;
+  cursor: text;
+}
+header .queryBox .queryShell #openQuery {
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  box-shadow: none;
+  color: inherit;
+  cursor: pointer;
+  scale: none;
+}
+header .queryBox .queryShell #openQuery:focus-visible {
+  outline: none;
+}
+header .queryBox .queryShell:has(#openQuery:focus-visible) {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+header .queryBox .queryShell #openQuery .icon {
+  width: 19px;
+  height: 19px;
+}
+header .queryBox .queryShell #offerQuery {
+  padding-inline: 0 10px;
+}
+header .queryBox.hasText .queryShell #offerQuery {
+  padding-inline: 0;
+}
+header .queryBox .queryShell #clearQuery {
+  flex: none;
+}
+header .queryBox:not(.editing, .applied) :is(#offerQuery, #clearQuery) {
+  visibility: hidden;
+  opacity: 0;
+}
+@media (max-width: 850px) {
+  header .queryBox.editing .queryShell {
+    width: var(--queryRoom, 100%);
+  }
+  header:has(.queryBox.editing) .tools {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+@container lookup (max-width:150px) {
+  header .queryBox.applied:not(.editing) .queryShell #clearQuery {
+    display: none;
+  }
+  header .queryBox.applied:not(.editing) .queryShell #offerQuery {
+    padding-right: 10px;
+    font-size: 0.88rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  header .queryBox .queryShell {
+    transition: width 0.23s cubic-bezier(0.36, 0.03, 0.24, 1);
+  }
+  header .queryBox.editing .queryShell {
+    transition: width 0.36s cubic-bezier(0.17, 0.88, 0.25, 1.035);
+  }
+  header .queryShell #offerQuery {
+    transition: opacity 0.15s ease-out 0.05s;
+  }
+  @media (max-width: 850px) {
+    header:has(.queryBox:not([hidden])) .tools {
+      transition:
+        opacity 0.14s ease 0.14s,
+        visibility 0s 0.14s;
+    }
+    header:has(.queryBox.editing) .tools {
+      transition:
+        opacity 0.075s ease,
+        visibility 0s 0.075s;
+    }
+  }
+}

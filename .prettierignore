@@ -1,0 +1,12 @@
+node_modules
+.next
+**/.next
+**/next-env.d.ts
+pnpm-lock.yaml
+**/migrations/**
+**/openapi.json
+coverage
+playwright-report
+test-results
+artifacts
+*.tsbuildinfo

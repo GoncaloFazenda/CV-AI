@@ -1,0 +1,110 @@
+/* The frame has its natural height even during a handover. The extra
+   track extends under the preceding and following frames. Its margins
+   cancel that extension, so anchors never move when motion is enabled. */
+.scene {
+  --before: 0px;
+  --after: 0px;
+  --travel: 0px;
+  --arrival: 1;
+  --departure: 0;
+  position: relative;
+  display: flow-root;
+  isolation: isolate;
+  pointer-events: none;
+}
+.scene[data-guided] {
+  --travel: clamp(1120px, 209svh, 2390px);
+}
+.scene[data-guided][data-home-scene='simulador'] {
+  --travel: clamp(800px, 145svh, 1750px);
+}
+/* Centring an offscreen control should bring its whole stage into view.
+   On focus the browser already scrolls to the nearest visible edge. If it
+   also includes these margins mid-transition, it follows the button's
+   entrance by a few pixels and can dismiss its newly opened note. */
+.scene[data-guided] [data-frame-controls] button:not(:focus) {
+  scroll-margin-block: var(--frame-margin, 0);
+}
+.scene::after {
+  content: '';
+  display: block;
+  height: var(--travel);
+}
+.frame,
+.track {
+  display: flow-root;
+  pointer-events: none;
+  overflow-anchor: none;
+}
+.track {
+  margin-block: calc(-1 * var(--before)) calc(-1 * (var(--after) + var(--travel)));
+}
+.track::after {
+  content: '';
+  display: block;
+  height: calc(var(--travel) + var(--before) + var(--after));
+}
+.hold {
+  position: sticky;
+  top: 0;
+  pointer-events: auto;
+  overflow: clip;
+}
+.scene[data-away] .hold {
+  opacity: 0;
+  pointer-events: none;
+}
+.scene[data-away] .hold *,
+.scene[data-dim] .hold *,
+.scene[data-dim] .hold {
+  pointer-events: none;
+}
+.scene[data-joining] .hold {
+  opacity: var(--reveal, 1);
+}
+.scene[data-leaving] .hold {
+  opacity: var(--remain, 1);
+}
+@media print {
+  .scene {
+    --travel: 0px !important;
+    --before: 0px !important;
+    --after: 0px !important;
+  }
+  .hold {
+    position: static;
+    opacity: 1 !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .hold [data-narration] {
+    transition:
+      opacity 0.27s ease-out 0.095s,
+      translate 0.52s var(--ui-ease) 0.055s;
+  }
+  .scene[data-dim] [data-narration] {
+    opacity: 0;
+    translate: 0 25px;
+    transition:
+      opacity 0.13s,
+      translate 0.22s ease-out;
+  }
+  .scene[data-dim][data-leaving] [data-narration] {
+    translate: 0 -25px;
+  }
+}
+
+/* The prerendered links already work. The controls need both the event
+   handlers and a measured scene to have the right target. */
+:global([data-story='']) .scene :is(button, input) {
+  pointer-events: none;
+}
+:global([data-story='']) .scene :is(button, input) * {
+  pointer-events: none;
+}
+@media (scripting: enabled) {
+  :global([data-story='']) .hold {
+    cursor: progress;
+  }
+}

@@ -1,0 +1,446 @@
+/* A mesma luz de fundo atravessa o cartão, os comandos e a ficha.
+   As zonas de texto sobreposto (cabeçalho e rodapé) difundem mais o fundo. */
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    body {
+      --glass-card: rgb(8 10 14 / 0.27);
+      --glass-read: rgb(5 6 8 / 0.47);
+      --glass-active: rgb(86 88 100 / 0.36);
+      --glass-sheet: rgb(9 10 14 / 0.32);
+      --glass-tool: rgb(15 16 21 / 0.23);
+      --through: blur(2.4px) saturate(130%) brightness(0.78);
+      --through-page: blur(3.5px) saturate(123%) brightness(0.74);
+      --through-tool: blur(2.6px) saturate(130%) brightness(0.79);
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      body {
+        --glass-card: rgb(12 13 16 / 0.46);
+        --glass-read: rgb(5 6 8 / 0.62);
+        --glass-active: rgb(76 78 85 / 0.51);
+        --glass-sheet: rgb(9 10 13 / 0.52);
+        --glass-tool: rgb(17 18 21 / 0.42);
+        --through: blur(3.6px) saturate(118%) brightness(0.84);
+        --through-page: blur(5px) saturate(116%) brightness(0.81);
+        --through-tool: blur(3.6px) saturate(113%) brightness(0.82);
+      }
+    }
+    body #app #list .item.lida:not(.current) .cardFace {
+      background-color: var(--glass-read);
+    }
+    body #app #list .item.current .cardFace {
+      background-color: var(--glass-active);
+      box-shadow:
+        inset 0 1px 1px #ffffff3a,
+        0 6px 18px -8px #0007;
+    }
+    body #app #list .item:has(.pick:active) .cardFace {
+      background-color: rgb(60 62 68 / 0.49);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      body #app #list .item:hover:not(:has(.pick:active)) .cardFace {
+        background-color: rgb(74 76 82 / 0.37);
+        box-shadow:
+          inset 0 1px 1px #ffffff1a,
+          0 11px 20px -9px #000a;
+      }
+      body #app #list .item.lida:not(.current):hover .cardFace {
+        background-color: rgb(33 35 40 / 0.51);
+      }
+      body #app #list .item.current:hover .cardFace {
+        background-color: rgb(103 106 115 / 0.42);
+      }
+    }
+    body #app #detail.sheet {
+      background:
+        linear-gradient(143deg, #ffffff12, transparent 43%, #0606091c), var(--glass-sheet);
+      backdrop-filter: var(--through-page);
+      box-shadow:
+        0 16px 46px -13px #0009,
+        inset 0 1.4px 1px #ffffff28,
+        inset 0 -1px 1px #ffffff0f;
+    }
+    body #app #detailShade {
+      background: #05060a38;
+      backdrop-filter: blur(7px);
+    }
+    body #app #detail.sheet:is(.expanded, .fromBoard) {
+      backdrop-filter: blur(12px) saturate(143%) brightness(0.88);
+    }
+    body #app #detail #jobHero.pinned::before {
+      background: linear-gradient(145deg, #10111445, #0c0d10ae), var(--wash, #1d1d1f);
+      backdrop-filter: none;
+    }
+    @media (max-width: 850px) {
+      body #app #detail.sheet {
+        backdrop-filter: blur(21px) saturate(141%) brightness(0.75);
+      }
+    }
+    body #app #detail:has(#introAnchor.flowing) #detailBar::before {
+      background: #121314fa;
+    }
+    body #app #detail:has(#jobHero.pinned) #detailBar::before {
+      backdrop-filter: none;
+    }
+    body #app #detail #decisionDock::before {
+      background: linear-gradient(transparent, #101113e8 32px, #0b0c0fea);
+    }
+    body #app #detail #decisionDock {
+      background: linear-gradient(135deg, #141518e5, #101113f2);
+      backdrop-filter: blur(24px);
+    }
+    body #app #detailBar::before {
+      background: linear-gradient(#14151a65, transparent);
+      backdrop-filter: blur(22px);
+    }
+
+    body #app .queryShell::before {
+      background: var(--glass-tool);
+      backdrop-filter: var(--through-tool);
+    }
+    body
+      #app
+      :is(.filters, .tools)
+      .glass:is([aria-expanded='true'], [aria-pressed='true']):not(.pop) {
+      background-color: #ffffff21;
+    }
+    body #app :is(.tools, .filters) .glass:not(.pop):hover {
+      background-color: #ffffff19;
+    }
+    body #app #stream .triage {
+      backdrop-filter: var(--through);
+    }
+    body:not(.monoUI) #app #stream .triage {
+      background-color: #0b31404f;
+    }
+    body:not(.monoUI) #app #stream .triage.lida {
+      background-color: #081b2594;
+    }
+    body:not(.monoUI) #app #stream .triage:has([aria-current='true']) {
+      background-color: #25627385;
+    }
+    body
+      #app
+      :is(#sourcesPanel, [data-section='tasks'] #stream .workGroup, [data-section='log'] #stream) {
+      background: linear-gradient(130deg, #ffffff0b, #04050a18), var(--glass-sheet);
+      backdrop-filter: var(--through-page);
+    }
+    /* O menu deixa passar a tonalidade local, mas desfaz as letras por baixo dele. */
+    body #app .pop :is(button, a)[aria-checked='true'] {
+      background: linear-gradient(150deg, #ffffff0c, transparent 76%), #ffffff1d;
+      box-shadow:
+        inset 0 1px 1px #ffffff24,
+        inset 0 -1px 1px #ffffff10;
+    }
+    body #app .group .lens {
+      --material:
+        linear-gradient(163deg, #ffffff1e, transparent 59%, #ffffff08), rgb(237 242 252 / 0.195);
+      border-color: #ffffff30;
+      backdrop-filter: blur(9px) saturate(140%) brightness(0.92);
+      box-shadow:
+        inset 0 1px 1px #ffffff3d,
+        inset 0 -1px 2px #ffffff14,
+        0 2px 6px #0005;
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      body #app .menuGlass,
+      body #appearance,
+      body #app #queryPreview {
+        background-color: rgb(13 15 21 / 0.55);
+        --frost: blur(23px) saturate(130%) brightness(0.76);
+      }
+    }
+    body #app :is(.item, .triage, .filters, .dateRule, #detail) {
+      text-shadow: 0 1px 4px #0004;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #appearance:not(:popover-open) {
+    pointer-events: none;
+    opacity: 0;
+    clip-path: inset(0 6% 45% 28% round 28px);
+    transition:
+      opacity 0.15s ease-in,
+      clip-path 0.22s cubic-bezier(0.49, 0.04, 0.3, 1),
+      overlay 0.22s allow-discrete,
+      display 0.22s allow-discrete;
+  }
+}
+#app.showSources #leaveSources {
+  padding: 0;
+  gap: 0;
+  aspect-ratio: 1;
+}
+@media (min-width: 851px) {
+  #app.showSources #leaveSources {
+    min-height: 46px;
+  }
+}
+#app.showSources #leaveSources .icon {
+  width: 21px;
+  height: 21px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .showSources #leaveSources .icon {
+    animation: returnArrow 0.27s cubic-bezier(0.15, 0.83, 0.3, 1.14);
+  }
+  @keyframes returnArrow {
+    from {
+      opacity: 0.35;
+      transform: translateX(4px) scale(0.84);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Difusão adicional atrás da leitura. A faixa superior conserva o vidro original. */
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    #app #detail.sheet[data-view='job']::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      border-radius: inherit;
+      background: rgb(7 9 14 / 0.085);
+      backdrop-filter: blur(15px);
+      mask-image: linear-gradient(
+        transparent calc(var(--reading-start, 35%) - 22px),
+        black calc(var(--reading-start, 35%) + 28px),
+        black calc(100% - var(--dock-edge, var(--dock-h)) - 24px),
+        transparent calc(100% - var(--dock-edge, var(--dock-h)))
+      );
+    }
+    @media (max-width: 850px) {
+      #app #detail.sheet[data-view='job']::before {
+        backdrop-filter: blur(12px);
+      }
+    }
+  }
+}
+
+/* Esbatimento estacionário. A película usa o mesmo fundo e nunca recebe eventos. */
+#edgeVeil {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  clip-path: inset(0);
+  mask-image: linear-gradient(
+    to bottom,
+    #000 var(--cap),
+    #000e calc(var(--cap) + var(--first) * 0.19),
+    #0007 calc(var(--cap) + var(--first) * 0.52),
+    #0002 calc(var(--cap) + var(--first) * 0.81),
+    transparent calc(var(--cap) + var(--first)),
+    transparent calc(100% - var(--last)),
+    #0002 calc(100% - var(--last) * 0.81),
+    #0007 calc(100% - var(--last) * 0.52),
+    #000e calc(100% - var(--last) * 0.19),
+    #000 100%
+  );
+}
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  [data-section='log'] #stream {
+    mask-image: linear-gradient(
+      transparent,
+      black var(--log-start, 0px),
+      black calc(100% - var(--log-end, 0px)),
+      transparent
+    );
+  }
+}
+@media (forced-colors: active), (prefers-contrast: more) {
+  #edgeVeil {
+    display: none;
+  }
+}
+header .pagePicker {
+  display: flex;
+  align-items: center;
+}
+@media (min-width: 1111px) {
+  #filters .n {
+    padding-bottom: 2px;
+  }
+}
+@media (max-width: 850px) {
+  #filters .n {
+    line-height: 1;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #list.moving .item:hover {
+    --lift: 0px;
+  }
+  body #app #list.moving .item:hover .cardFace {
+    background-color: var(--glass-card);
+    box-shadow:
+      inset 0 1px 1.5px #ffffff29,
+      inset 0 -1px 1.5px #ffffff12,
+      0 6px 15px -9px #0007;
+  }
+  body #app #list.moving .item.lida:not(.current):hover .cardFace {
+    background-color: var(--glass-read);
+  }
+  body #app #list.moving .item.current:hover .cardFace {
+    background-color: var(--glass-active);
+  }
+  #list.moving .item:hover .cardFace::after {
+    opacity: 0;
+  }
+}
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    #techPop,
+    #voteOptions {
+      border: 1px solid #ffffff36;
+      border-radius: 25px;
+      background:
+        radial-gradient(ellipse at 10% -30%, #ffffff18, transparent 65%),
+        linear-gradient(140deg, #ffffff09, transparent 65%, #ffffff0d), rgb(12 15 21 / 0.44);
+      backdrop-filter: blur(19px) saturate(144%) brightness(0.67);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff3d,
+        inset 0 -1px 2px #ffffff12,
+        0 16px 38px -8px #0009,
+        0 3px 8px #0004;
+    }
+    #techPop {
+      padding: 13px;
+      gap: 7px;
+      max-width: min(390px, 100vw - 20px);
+      max-height: calc(100dvh - 20px);
+      overflow: auto;
+      scrollbar-width: thin;
+      overscroll-behavior: contain;
+    }
+    #techPop .chip {
+      font-weight: 490;
+      font-size: 0.906rem;
+      color: #f6f7fa;
+      padding: 6px 11px;
+      background: linear-gradient(152deg, #ffffff0a, transparent), #ffffff12;
+      box-shadow: inset 0 1px 1px #ffffff26;
+    }
+    #techPop::before,
+    #techPop::after {
+      content: none;
+    }
+    #list .moreTech span {
+      background: linear-gradient(160deg, #ffffff12, transparent 70%), #ffffff0e;
+      box-shadow:
+        inset 0 1px 1px #ffffff30,
+        0 1px 4px #0003;
+    }
+    #list .moreTech[aria-expanded='true'] span {
+      background-color: #ffffff30;
+      box-shadow:
+        inset 0 1px 1px #ffffff53,
+        0 2px 6px #0004;
+    }
+    #voteOptions #fitHint {
+      color: #d6d7dc;
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      #techPop,
+      #voteOptions {
+        background-color: rgb(14 16 22 / 0.64);
+      }
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #list .moreTech span {
+    transition:
+      var(--rise, translate 0.2s ease),
+      background-color 0.19s ease,
+      box-shadow 0.19s ease;
+  }
+}
+
+/* O vidro é da moldura. O suporte do PDF continua branco e opaco. */
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    #viewer::backdrop {
+      background: #05060a40;
+      backdrop-filter: blur(7px);
+    }
+    #viewer {
+      background:
+        radial-gradient(ellipse at 4% -28%, #ffffff18, transparent 58%),
+        linear-gradient(145deg, #ffffff06, transparent 68%, #ffffff09), rgb(9 12 18 / 0.39);
+      backdrop-filter: blur(24px) saturate(143%) brightness(0.78);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff38,
+        inset 0 -1.5px 2px #ffffff14,
+        0 28px 80px -8px #000b;
+    }
+    #viewerInner {
+      background: linear-gradient(167deg, #ffffff07, transparent 22%);
+    }
+    #viewerInner:fullscreen {
+      background: radial-gradient(ellipse at 17% -40%, var(--wash, #222), transparent 90%), #101116;
+    }
+    #viewer .version {
+      border-color: #ffffff26;
+      box-shadow:
+        inset 0 1px 1px #ffffff23,
+        0 7px 18px -8px #0005;
+      background: #ffffff06;
+    }
+    #viewer .versionHead {
+      background: linear-gradient(150deg, #ffffff08, transparent), #ffffff04;
+      border-bottom: 1px solid #ffffff15;
+    }
+    #viewer .paper {
+      background: linear-gradient(147deg, #ffffff05, transparent 55%), #06080e42;
+    }
+    #viewer .paper p,
+    #viewer .viewerNote {
+      color: #d8d9df;
+    }
+    #viewer .filePick {
+      padding-inline: 13px;
+      border-radius: 22px;
+      min-height: 40px;
+      margin-right: -7px;
+      background: linear-gradient(155deg, #ffffff0f, transparent), #ffffff08;
+      box-shadow:
+        inset 0 1px 1px #ffffff25,
+        0 1px 4px #0002;
+    }
+    #viewer .viewerTop .glass {
+      --material: linear-gradient(150deg, #ffffff18, transparent 68%, #ffffff07), #10111636;
+      backdrop-filter: blur(8px) saturate(132%);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      #viewer .filePick:hover,
+      #viewer .viewerTop .glass:hover {
+        background-color: #ffffff1a;
+      }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #viewer .filePick {
+        transition:
+          background-color 0.19s ease,
+          scale 0.25s var(--spring);
+      }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      #viewer {
+        background-color: rgb(13 15 21 / 0.62);
+      }
+    }
+    @media (max-width: 850px) {
+      #viewer .filePick {
+        min-height: 44px;
+      }
+    }
+  }
+}

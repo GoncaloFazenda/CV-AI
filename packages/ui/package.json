@@ -1,0 +1,40 @@
+{
+  "name": "@cv-ai/ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "src",
+    "README.md",
+    "guide"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./appearance-script": "./src/appearance-script.tsx",
+    "./graphite": "./src/graphite.tsx",
+    "./gallery": "./src/gallery.tsx",
+    "./gallery.css": "./src/gallery.css",
+    "./tokens.css": "./src/tokens.css",
+    "./panel.css": "./src/panel.css",
+    "./menu-motion": "./src/menu-motion.ts",
+    "./optics": "./src/optics.ts",
+    "./styles.css": "./src/styles.css",
+    "./tokens": "./src/tokens.ts"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "motion": "15.0.3",
+    "lucide-react": "1.95.0",
+    "@radix-ui/react-dialog": "1.3.6",
+    "@radix-ui/react-popover": "1.4.1",
+    "@radix-ui/react-select": "2.5.1",
+    "@radix-ui/react-tooltip": "1.5.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
+}

@@ -1,0 +1,74 @@
+/* A direct request knows the route, but not the counts, filters or notes
+   stored on this device. Wait for those before revealing interactive content. */
+.openingPanel {
+  display: none;
+}
+.app:not([data-ready])
+  :is(
+    .filters,
+    .workspace,
+    #sourcesList .criteria,
+    #sourcesList .searchHead p,
+    #searchList .searchHead p
+  ) {
+  visibility: hidden;
+}
+@media (min-width: 851px) {
+  .app:not([data-ready]) .headline .filters {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  .app:not([data-ready]) .filters > .group:empty {
+    min-height: 54px;
+  }
+}
+@media (scripting: enabled) {
+  .app:not([data-ready]):not(:has(#applicationProfile, #localData)) .openingPanel {
+    display: grid;
+    position: absolute;
+    inset: 40% 15% auto;
+    justify-items: center;
+    gap: 12px;
+    color: var(--sub);
+    pointer-events: none;
+    font-size: 0.94rem;
+  }
+  .openingPanel span {
+    display: block;
+    width: 88px;
+    height: 3px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #fff2 15%, #fffd 50%, #fff2 85%) 0 0 / 220% 100%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .openingPanel {
+    animation: openingFade 0.18s var(--ease) 0.21s backwards;
+  }
+  .openingPanel span {
+    animation: openingTrace 1.15s ease-in-out alternate 0.3s 4 both;
+  }
+  @keyframes openingFade {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes openingTrace {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 100% 0;
+    }
+  }
+}
+@media (scripting: none) {
+  #app noscript {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    width: 80%;
+    text-align: center;
+  }
+}

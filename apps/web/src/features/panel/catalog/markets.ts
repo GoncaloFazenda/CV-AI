@@ -1,0 +1,52 @@
+/* A origem refere-se ao mercado publicado. Não a deduzir da sede, dos
+   escritórios, do idioma, do fuso horário ou da localização de clientes. */
+export const countries = {
+  pt: ['Portugal', 'eu'],
+  dk: ['Dinamarca', 'eu'],
+  fi: ['Finlândia', 'eu'],
+  is: ['Islândia', 'eu'],
+  no: ['Noruega', 'eu'],
+  se: ['Suécia', 'eu'],
+  de: ['Alemanha', 'eu'],
+  at: ['Áustria', 'eu'],
+  bg: ['Bulgária', 'eu'],
+  gr: ['Grécia', 'eu'],
+  be: ['Bélgica', 'eu'],
+  es: ['Espanha', 'eu'],
+  ee: ['Estónia', 'eu'],
+  fr: ['França', 'eu'],
+  ie: ['Irlanda', 'eu'],
+  it: ['Itália', 'eu'],
+  lv: ['Letónia', 'eu'],
+  lt: ['Lituânia', 'eu'],
+  lu: ['Luxemburgo', 'eu'],
+  nl: ['Países Baixos', 'eu'],
+  pl: ['Polónia', 'eu'],
+  gb: ['Reino Unido', 'eu'],
+  ro: ['Roménia', 'eu'],
+  ch: ['Suíça', 'eu'],
+  ua: ['Ucrânia', 'eu'],
+  ar: ['Argentina', 'america'],
+  br: ['Brasil', 'america'],
+  ca: ['Canadá', 'america'],
+  cl: ['Chile', 'america'],
+  co: ['Colômbia', 'america'],
+  us: ['Estados Unidos', 'america'],
+  mx: ['México', 'america'],
+  pe: ['Peru', 'america'],
+  sa: ['Arábia Saudita', 'foreign'],
+  ae: ['Emirados Árabes Unidos', 'foreign'],
+  au: ['Austrália', 'foreign'],
+  in: ['Índia', 'foreign'],
+  id: ['Indonésia', 'foreign'],
+  jp: ['Japão', 'foreign'],
+  ng: ['Nigéria', 'foreign'],
+  nz: ['Nova Zelândia', 'foreign'],
+  sg: ['Singapura', 'foreign'],
+} as const;
+export const usStates = Object.fromEntries(
+  'AL Alabama|AK Alasca|AZ Arizona|AR Arkansas|CA Califórnia|CO Colorado|CT Connecticut|DE Delaware|FL Flórida|GA Geórgia|HI Havai|ID Idaho|IL Illinois|IN Indiana|IA Iowa|KS Kansas|KY Kentucky|LA Louisiana|ME Maine|MD Maryland|MA Massachusetts|MI Michigan|MN Minnesota|MS Mississippi|MO Missouri|MT Montana|NE Nebrasca|NV Nevada|NH New Hampshire|NJ Nova Jérsia|NM Novo México|NY Nova Iorque|NC Carolina do Norte|ND Dakota do Norte|OH Ohio|OK Oklahoma|OR Oregon|PA Pensilvânia|RI Rhode Island|SC Carolina do Sul|SD Dakota do Sul|TN Tennessee|TX Texas|UT Utah|VT Vermont|VA Virgínia|WA Washington|WV Virgínia Ocidental|WI Wisconsin|WY Wyoming'
+    .split('|')
+    .map((s) => [s.slice(0, 2), s.slice(3)]),
+);
+export const regionNames = { eu: 'Europa', america: 'América', foreign: 'Internacionais' };

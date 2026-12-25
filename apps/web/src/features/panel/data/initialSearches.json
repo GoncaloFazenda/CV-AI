@@ -1,0 +1,415 @@
+{
+  "latest": [
+    {
+      "url": "https://www.tecnoempleo.com/desarrolladores-full-stack-react-nodejs-seltime/drupal/rf-69c6116ed2fc931ef643",
+      "title": "SELTIME · Desarrolladores Full Stack React / Node.js",
+      "at": "2026-12-21",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "assess",
+      "note": "Três lugares num único anúncio. Portugal não está confirmado."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Lightdash/9efa292a-cc34-4388-90a2-2bed5126ace4/",
+      "title": "Lightdash · Full Stack Engineer (Product Engineering)",
+      "phase": "ad",
+      "at": "2026-12-22",
+      "access": "partial",
+      "reason": "script",
+      "result": "assess",
+      "note": "Descrição indexada para Londres em regime híbrido. A página direta requer JavaScript. Não foi possível confirmar um segundo processo ativo. A remuneração em libras não foi atribuída à vaga do YC."
+    },
+    {
+      "url": "https://pt.linkedin.com/jobs/view/vkd-junior-fullstack-developer-hybrid-at-itrtech-group-4483490160",
+      "at": "2026-12-21",
+      "title": "iTRTech Group · VKD no LinkedIn",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "duplicate",
+      "note": "Mesma vaga da referência 6M0SYJ. A ficha passou a usar o anúncio oficial, que confirma Porto ou Gaia."
+    },
+    {
+      "url": "https://www.techrivo.com/join-us/",
+      "at": "2026-12-21",
+      "title": "TechRivo · Carreiras",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "result": "assess",
+      "note": "A lista não inclui Node/React. O anúncio e o formulário específico continuam acessíveis."
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/lumimeds/jobs/4355882009",
+      "at": "2026-12-21",
+      "title": "LumiMeds · Frontend Engineer (Next.js & React, AI-Native)",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible",
+      "note": "A referência 4355882009 limita a contratação à América Latina. Portugal não está incluído."
+    },
+    {
+      "url": "https://jobs.lever.co/supermove/",
+      "at": "2026-12-21",
+      "title": "Supermove · Vagas na Lever",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "result": "assess",
+      "note": "A página abriu no Brave. A contratação a partir de Portugal continua por confirmar. Sem recomendação."
+    },
+    {
+      "url": "https://dge-trading.com/careers/terms/",
+      "at": "2026-12-21",
+      "title": "DGE Trading · Termos de candidatura",
+      "note": "Termos de 19/12/2026. A candidatura deve incluir CV e carta de motivação de autoria própria. Retenção por cinco anos. É possível pedir a eliminação nos termos da empresa.",
+      "phase": "spec",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://web.meetcleo.com/uk/careers",
+      "at": "2026-12-21",
+      "title": "Cleo · Carreiras",
+      "note": "A função de React e React Native está identificada no Reino Unido em regime híbrido.",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://brain.co/careers",
+      "at": "2026-12-21",
+      "title": "Brain Co. · Carreiras",
+      "note": "O quadro oficial liga a referência d8b1b928 a Abu Dhabi, Doha e Dubai. A data original não foi confirmada.",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://www.searchapi.io/careers",
+      "at": "2026-12-21",
+      "title": "SearchApi · Carreiras",
+      "note": "A função de frontend e design de ferramentas para programadores inclui Portugal.",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://www.carwow.co.uk/jobs",
+      "at": "2026-12-21",
+      "title": "Carwow · Carreiras",
+      "note": "O quadro oficial aponta para a vaga de Software Engineer (SDE 3).",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://elevenlabs.io/careers",
+      "at": "2026-12-21",
+      "title": "ElevenLabs · Carreiras",
+      "note": "Não foi possível confirmar a disponibilidade atual das duas referências de engenharia.",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available"
+    },
+    {
+      "url": "https://careers.investengine.com/jobs/8512146-frontend-engineer-pensions-team-react",
+      "at": "2026-12-21",
+      "title": "InvestEngine · Frontend Engineer, Pensions Team",
+      "note": "A lista de requisitos inclui russo fluente, além de inglês B2 ou superior. A vaga ficou de fora.",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ScalableGmbH/744000160616480",
+      "at": "2026-12-21",
+      "title": "Scalable Capital · (Junior) Frontend Engineer — Broker",
+      "note": "A referência solicitada está marcada como expirada no SmartRecruiters. Não foi usada outra publicação.",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible"
+    },
+    {
+      "url": "https://djinni.co/jobs/841234-senior-front-end-developer-react/",
+      "at": "2026-12-21",
+      "title": "Phoenixgame · Senior Front-end Developer (React)",
+      "note": "O campo de idiomas exige ucraniano nativo, além do inglês indicado no corpo.",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/elevenlabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "at": "2026-12-21",
+      "title": "ElevenLabs · ElevenAI",
+      "note": "A lista de localizações não inclui Portugal. A disponibilidade do formulário não foi confirmada. O prazo não prova que a vaga continua aberta.",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "unknown",
+      "result": "ineligible"
+    },
+    {
+      "url": "https://elevenlabs.io/careers/e6924f60-c8cc-42b3-9d05-2442ec30e12d/full-stack-engineer-frontend-leaning-studio",
+      "at": "2026-12-21",
+      "title": "ElevenLabs · Studio",
+      "note": "A página não abriu na verificação e não foi possível confirmar a referência na lista de vagas.",
+      "phase": "ad",
+      "access": "none",
+      "reason": "unknown"
+    },
+    {
+      "url": "https://pt.linkedin.com/jobs/view/senior-next-js-engineer-remote-from-portugal-at-ytec-4500828349",
+      "at": "2026-12-21",
+      "title": "YTEC · Senior Next.js Engineer",
+      "note": "A indicação de trabalho remoto em Portugal diverge da página da empresa nos Países Baixos. A variante portuguesa ficou de fora.",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible"
+    },
+    {
+      "url": "https://ytec.jobs.personio.com/job/2670371?language=en",
+      "at": "2026-12-21",
+      "title": "YTEC · Senior Front-end Developer (React / Next.js)",
+      "note": "O portal da empresa apresenta uma oportunidade híbrida nos Países Baixos. Não confirma a variante portuguesa.",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible"
+    }
+  ],
+  "previous": [
+    {
+      "url": "https://act.info/careers",
+      "at": "2026-12-21",
+      "title": "Act · Carreiras",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "A página de carreiras confirma duas referências distintas em Portugal, Frontend Engineer, Web e Full Stack Engineer, AI systems."
+    },
+    {
+      "url": "https://landing.jobs/jobs",
+      "at": "2026-12-21",
+      "title": "Landing.Jobs · Lista de vagas",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "61 resultados na consulta no Brave. Na primeira página predominavam funções séniores ou com outras tecnologias."
+    },
+    {
+      "url": "https://remoteok.com/remote-react-jobs",
+      "at": "2026-12-21",
+      "title": "Remote OK · Vagas React",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "A listagem era pública, com mensagens promocionais. Os primeiros anúncios eram antigos ou não correspondiam ao perfil."
+    },
+    {
+      "url": "https://www.stepstone.de/jobs/react-developer",
+      "at": "2026-12-21",
+      "title": "StepStone · React Developer",
+      "phase": "list",
+      "access": "partial",
+      "reason": "restricted",
+      "note": "A rota geral apresentou um desafio de acesso. A pesquisa regional abriu normalmente."
+    },
+    {
+      "url": "https://www.stepstone.de/jobs/react-developer/in-bonn-or-k%C3%B6ln",
+      "at": "2026-12-21",
+      "title": "StepStone · Bona e Colónia",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "Listagem e anúncios públicos acessíveis. Muitas das funções consultadas exigiam alemão."
+    },
+    {
+      "url": "https://www.totaljobs.com/",
+      "at": "2026-12-21",
+      "title": "Totaljobs · Listagem pública",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "Os primeiros anúncios eram sobretudo para perfis séniores ou para trabalho no Reino Unido. O endereço da pesquisa não foi registado. A ligação abre a página inicial."
+    },
+    {
+      "url": "https://work.turing.com/r/oUqis-tZis",
+      "at": "2026-12-21",
+      "title": "Turing · Registo de perfis",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "ineligible",
+      "note": "A página pública pedia seis horas em comum com o fuso PST, incompatíveis com o início pretendido em Portugal. A recolha de perfis não foi contabilizada como vaga."
+    },
+    {
+      "url": "https://himalayas.app/companies/olxgroup/jobs/frontend-engineer-484653615",
+      "at": "2026-12-21T09:21:06Z",
+      "title": "OLX · Frontend Engineer",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "assess",
+      "note": "A Himalayas indica trabalho remoto em Portugal e refere escritórios na Polónia. Faltam a localização e o canal de candidatura confirmados pela OLX."
+    },
+    {
+      "url": "https://buzzvel.com/careers/front-end-developer",
+      "at": "2026-12-21T08:54:16Z",
+      "title": "Buzzvel · Front-End Engineer",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "added"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06",
+      "at": "2026-12-21T08:54:18Z",
+      "title": "Ashby · Design Engineer - EU",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "script",
+      "result": "added",
+      "note": "A publicação individual depende de JavaScript. A lista pública da empresa inclui Portugal."
+    },
+    {
+      "url": "https://canonical.com/careers/5150422/web-frontend-engineer-js-css-react-flutter-remote",
+      "at": "2026-12-21T08:54:16Z",
+      "title": "Canonical · Web Engineer",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "added",
+      "note": "O empregador exige respostas de autoria própria e exclui conteúdo gerado por IA."
+    },
+    {
+      "url": "https://www.nexorlio.com/careers/junior-full-stack-developer",
+      "at": "2026-12-21T08:54:16Z",
+      "title": "Nexorlio · Junior Full-Stack Developer",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "added"
+    },
+    {
+      "url": "https://pt.linkedin.com/jobs/view/mid-frontend-developer-react-next-js-at-act-digital-4502987315",
+      "at": "2026-12-21T08:54:18Z",
+      "title": "act digital · Mid Frontend Developer",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "unknown",
+      "result": "added",
+      "note": "A publicação é pública. O destino do botão de candidatura não ficou visível."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sosafe/79785e29-2e8b-4f8e-b2ce-3b959674b32b",
+      "at": "2026-12-21T08:54:18Z",
+      "title": "SoSafe · Fullstack Engineer",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "script",
+      "result": "added",
+      "note": "Texto consultado no índice público. Falta confirmar se a vaga se mantém aberta."
+    },
+    {
+      "url": "https://careers.spacelift.io/jobs/7097984-frontend-engineer-react-remote-european-union",
+      "at": "2026-12-21T08:54:18Z",
+      "title": "Spacelift · Frontend Engineer - React",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "note": "Fora do piloto pelos cinco anos exigidos em React e JavaScript. Mantida em Descobrir vagas."
+    },
+    {
+      "url": "https://occ.pt/pt-pt/noticias/ordem-recruta-dois-full-stack-software-engineer",
+      "at": "2026-12-21T08:54:14Z",
+      "title": "OCC · Full-Stack Software Engineer",
+      "phase": "ad",
+      "access": "ok",
+      "reason": "available",
+      "result": "added",
+      "note": "Duas posições num único anúncio. A candidatura é por email. Prazo não indicado."
+    },
+    {
+      "url": "https://www.occ.pt/sites/default/files/public/2026-12/recrutamento_fullstack_software_engineer.pdf",
+      "at": "2026-12-21T08:54:14Z",
+      "title": "OCC · Secretária Virtual (PDF)",
+      "phase": "spec",
+      "access": "ok",
+      "reason": "available",
+      "note": "Requisitos da mesma publicação da OCC."
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5150422",
+      "at": "2026-12-21T08:54:19Z",
+      "title": "Canonical · Greenhouse",
+      "phase": "form",
+      "access": "ok",
+      "reason": "available",
+      "result": "duplicate",
+      "note": "Formulário da vaga 5150422, já registada pelo anúncio da Canonical."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Ashby/188cc71b-a625-4022-94dc-7c43fa1a8b06/application",
+      "at": "2026-12-21T08:54:19Z",
+      "title": "Ashby · Design Engineer - EU",
+      "phase": "form",
+      "access": "partial",
+      "reason": "script",
+      "note": "Redireciona para a aplicação web. Os campos não ficaram visíveis."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/sosafe/79785e29-2e8b-4f8e-b2ce-3b959674b32b/application",
+      "at": "2026-12-21T08:54:19Z",
+      "title": "SoSafe · Fullstack Engineer",
+      "phase": "form",
+      "access": "partial",
+      "reason": "script",
+      "note": "Não foi possível ver os campos sem executar a aplicação web."
+    },
+    {
+      "url": "https://careers.spacelift.io/jobs/7097984-frontend-engineer-react-remote-european-union/applications/new",
+      "at": "2026-12-21T08:54:19Z",
+      "title": "Spacelift · Frontend Engineer - React",
+      "phase": "form",
+      "access": "none",
+      "reason": "unknown",
+      "note": "A ferramenta não conseguiu abrir esta etapa. Não há evidência de bloqueio pelo site."
+    },
+    {
+      "url": "https://api.ashbyhq.com/posting-api/job-board/ashby",
+      "at": "2026-12-21T08:54:21Z",
+      "title": "Ashby · Catálogo público",
+      "phase": "list",
+      "access": "ok",
+      "reason": "available",
+      "note": "A referência da vaga de Design Engineer para a Europa consta da lista oficial."
+    },
+    {
+      "url": "https://apply.workable.com/devpro/j/CE3E8795EC",
+      "at": "2026-12-21T08:54:21Z",
+      "title": "Dev.Pro · Workable",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "redirect",
+      "result": "ineligible",
+      "note": "O endereço remete para a lista geral sem identificar uma vaga disponível."
+    },
+    {
+      "url": "https://apply.workable.com/minderacraft/j/D4543D3C79",
+      "at": "2026-12-21T08:54:21Z",
+      "title": "Mindera · Workable",
+      "phase": "ad",
+      "access": "partial",
+      "reason": "redirect",
+      "result": "ineligible",
+      "note": "O anúncio não foi encontrado. O endereço remete para a lista geral."
+    }
+  ]
+}

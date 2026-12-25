@@ -1,0 +1,354 @@
+/* Comparação de habitação, integrada exclusivamente no corpo do anúncio. */
+.living {
+  container: living / inline-size;
+  font-variant-numeric: tabular-nums;
+  color: #e7e7e9;
+  font-size: clamp(0.94rem, 1.02vw, 1.04rem);
+  line-height: 1.47;
+  border-top: 1px solid var(--rim);
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.living .costSwitch {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 0;
+  gap: 10px;
+  display: flex;
+  text-align: left;
+  color: #ededf0;
+  border-radius: 11px;
+  font-weight: 550;
+  line-height: 1.28;
+  justify-content: space-between;
+}
+.living > .costSwitch {
+  font-size: 1.09em;
+  min-height: 64px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.living .costSwitch small {
+  font-size: 0.84em;
+  color: #c5c6cb;
+  font-weight: 450;
+  margin-left: auto;
+  text-align: right;
+}
+.costSwitch svg,
+.chooseCity svg {
+  flex: none;
+  color: #b8bac0;
+  transition: transform 0.23s ease;
+}
+.costSwitch[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.living .costSwitch:active {
+  scale: 1;
+  color: white;
+  background: #ffffff0b;
+}
+.living :focus-visible {
+  outline: 2px solid #e3e3ed;
+  outline-offset: -2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .living .costSwitch:hover,
+  .costLinks a:hover,
+  .chooseCity select:hover {
+    background: #ffffff0b;
+    color: white;
+  }
+}
+.costFold {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.24s cubic-bezier(0.22, 0.74, 0.27, 1),
+    opacity 0.14s,
+    visibility 0s 0.24s;
+}
+.costFold.isOpen {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  opacity: 1;
+  transition-delay: 0s;
+}
+.costFold > div {
+  overflow: hidden;
+  min-height: 0;
+}
+.costProfile {
+  display: flex;
+  align-items: center;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+  font-size: 0.95em;
+  color: #c7c7cc;
+  margin: 0 0 10px;
+}
+.chooseCity {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #ddd;
+}
+.chooseCity select {
+  color-scheme: dark;
+  appearance: none;
+  background: #ffffff12;
+  color: white;
+  font: inherit;
+  font-weight: 550;
+  min-height: 44px;
+  border-radius: 22px;
+  border: 0;
+  padding: 0 36px 0 14px;
+  cursor: pointer;
+  max-width: 100%;
+}
+.chooseCity option {
+  background: #242426;
+  color: #fff;
+}
+.chooseCity svg {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+}
+.living p {
+  margin: 0;
+  max-width: 78ch;
+  text-wrap: pretty;
+}
+.living .costNote,
+.living .costFine {
+  color: #c4c5ca;
+  font-size: 0.94em;
+  margin-bottom: 16px;
+}
+.living .costIncome,
+.costHomes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.living .costIncome {
+  margin: 18px 0;
+}
+.costIncome dt,
+.costHeadline > span,
+.costHome header span {
+  font-size: 0.91em;
+  color: #cacbd0;
+}
+.costIncome dd {
+  font-weight: 550;
+  color: #fff;
+  font-size: 1.24em;
+  letter-spacing: -0.025em;
+}
+.living dd,
+.living dl {
+  margin: 0;
+}
+.living small {
+  display: block;
+  color: #bfc0c6;
+  font-size: 0.86rem;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+.costHome {
+  padding: 18px 20px 4px;
+  min-width: 0;
+  background: linear-gradient(150deg, #ffffff10, transparent 65%), #ffffff06;
+  box-shadow:
+    inset 0 1px 1px #ffffff18,
+    inset 0 0 0 1px #ffffff09;
+  border-radius: 22px;
+  align-self: start;
+}
+.costHome header {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.living h4 {
+  font-size: 1.03em;
+  color: #f8f8fa;
+  font-weight: 600;
+  margin: 0;
+}
+.costHome h4 {
+  font-size: 1.25em;
+  letter-spacing: -0.03em;
+}
+.costHeadline {
+  margin: 12px 0 15px;
+}
+.costHeadline strong {
+  display: block;
+  font-size: clamp(1.33rem, 3cqi, 1.82rem);
+  letter-spacing: -0.032em;
+  line-height: 1.28;
+  color: #fff;
+  font-weight: 600;
+}
+.costHeadline .positive {
+  color: #a2e8c1;
+}
+.costHeadline .negative {
+  color: #ffb3a5;
+}
+.costHeadline strong span {
+  white-space: nowrap;
+}
+.living .costSwitch {
+  padding-inline: 6px;
+}
+.living .costSwitch:focus-visible {
+  outline-width: 1.5px;
+  outline-offset: -1px;
+}
+.living .costSubtotal,
+.living .costBreak {
+  font-size: 0.93em;
+}
+.costSubtotal > div,
+.costBreak > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 10px;
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+.costSubtotal dt,
+.costBreak dt {
+  color: #c5c5ca;
+}
+.costSubtotal dd,
+.costBreak dd {
+  text-align: right;
+  margin-left: auto;
+  font-weight: 550;
+}
+.costHome .costSwitch {
+  color: #e1e1e5;
+  margin-top: 12px;
+  border-top: 1px solid var(--rim);
+  border-radius: 0;
+  font-size: 0.94em;
+}
+.costHome .costBreak {
+  padding-bottom: 10px;
+}
+.living .costDelta {
+  margin: 14px 0 6px;
+}
+.living .costFine {
+  font-size: 0.9em;
+}
+.costPanel {
+  padding-bottom: 10px;
+}
+.costPanel > .costSwitch {
+  border-top: 1px solid var(--rim);
+  border-radius: 0;
+}
+.costNotes {
+  color: #c9cacf;
+  font-size: 0.94em;
+  max-width: 80ch;
+  padding: 4px 0 18px;
+}
+.costNotes p + p,
+.costNotes h4:not(:first-child) {
+  margin-top: 12px;
+}
+.costNotes dl {
+  padding: 10px 0;
+}
+.costNotes dd {
+  color: #f5f5f7;
+}
+.costNotes h4 {
+  margin-bottom: 5px;
+}
+.costLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+}
+.costLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: #eee;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #818186;
+  border-radius: 6px;
+}
+@container living (max-width:640px) {
+  .costHomes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .living .costIncome {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    margin: 12px 0;
+  }
+  .costIncome > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1px 8px;
+    flex-wrap: wrap;
+  }
+  .costIncome dd {
+    font-size: 1.07em;
+    margin-left: auto;
+    text-align: right;
+  }
+  .costHome {
+    padding: 14px 16px 3px;
+    border-radius: 18px;
+  }
+  .costHeadline {
+    margin: 7px 0 10px;
+  }
+  .living > .costSwitch {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 3px 6px;
+    padding: 14px 0;
+  }
+  .living > .costSwitch small {
+    margin: 0;
+    text-align: left;
+    grid-row: 2;
+    grid-column: 1;
+  }
+  .living > .costSwitch svg {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .costProfile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .living .costFold,
+  .costSwitch svg {
+    transition: none !important;
+  }
+}

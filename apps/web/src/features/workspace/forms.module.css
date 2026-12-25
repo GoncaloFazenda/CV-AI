@@ -1,0 +1,40 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+}
+.form button[type='submit'] {
+  margin-top: 4px;
+  min-height: 48px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.select {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.select > span {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 580;
+}
+.select button {
+  min-height: 48px;
+  border-radius: var(--ui-radius-field);
+  padding: 0 12px;
+}
+.logout {
+  margin-top: 14px;
+  display: grid;
+}
+@media (max-width: 410px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

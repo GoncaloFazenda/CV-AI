@@ -1,0 +1,321 @@
+/* Definições em ecrãs táteis. A opção ativa ocupa exatamente um quarto da barra. */
+@media (max-width: 850px) {
+  #sourcesPanel #preferencesNav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+    margin: 9px var(--side) 4px;
+    padding: 4px;
+    background: linear-gradient(145deg, #ffffff0b, transparent 58%), #0a0b1069;
+    box-shadow:
+      inset 0 1px 1.5px #ffffff38,
+      inset 0 -1px 1px #ffffff16,
+      0 6px 15px -9px #000b;
+    border-radius: 28px;
+  }
+  #sourcesPanel #preferencesNav::before {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 4px auto 4px 4px;
+    width: calc(25% - 2px);
+    border-radius: 23px;
+    background: linear-gradient(150deg, #ffffff18, transparent 65%), #d5e0f126;
+    box-shadow:
+      inset 0 1px 1px #ffffff51,
+      inset 0 -1px 2px #ffffff1a,
+      0 2px 6px #0004;
+  }
+  #sourcesPanel #preferencesNav:has([data-panel='searchList'][aria-current])::before {
+    transform: translateX(100%);
+  }
+  #sourcesPanel #preferencesNav:has([data-panel='applicationProfile'][aria-current])::before {
+    transform: translateX(200%);
+  }
+  #sourcesPanel #preferencesNav:has([data-panel='localData'][aria-current])::before {
+    transform: translateX(300%);
+  }
+  #sourcesPanel #preferencesNav a {
+    position: relative;
+    min-height: 44px;
+    padding: 6px 1px;
+    gap: 7px;
+    line-height: 1.2;
+    border-radius: 22px;
+    font-size: clamp(0.895rem, 3.8vw, 0.99rem);
+    font-weight: 550;
+    color: #d5d6db;
+    box-shadow: none;
+    background: transparent;
+  }
+  #sourcesPanel #preferencesNav a[aria-current] {
+    color: #fff;
+  }
+  #sourcesPanel #preferencesNav a:focus-visible {
+    outline-offset: -2px;
+  }
+  #sourcesPanel #preferencesNav a:active {
+    background: #ffffff12;
+  }
+  #sourcesPanel .preferencePane {
+    padding-top: 12px;
+    scroll-padding-block: 10px 24px;
+  }
+  #sourcesPanel .searchHead {
+    margin: 0 0 13px;
+  }
+  #sourcesPanel .searchHead p {
+    color: #d2d3da;
+    font-size: 0.92rem;
+  }
+  #sourcesPanel #checkedOn {
+    color: #f2f2f5;
+    white-space: nowrap;
+    font-weight: 510;
+  }
+  #sourcesPanel :is(#sourceRows h3, .dateGroup) {
+    margin: 20px 0 7px;
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    font-weight: 580;
+    font-size: 1.06rem;
+    color: #f5f5f7;
+    letter-spacing: -0.02em;
+  }
+  #sourcesPanel :is(#sourceRows h3, .dateGroup)::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #ffffff20;
+  }
+  #sourcesPanel .dateGroup span {
+    font-size: 0.875rem;
+    letter-spacing: 0;
+    margin: 0;
+    color: #ccced4;
+  }
+  #sourcesPanel #legend {
+    gap: 10px 14px;
+    padding-block: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #sourcesPanel #legend .accessMark {
+    font-size: 0.89rem;
+    gap: 6px;
+    white-space: normal;
+  }
+  #sourcesPanel .accessMark .icon {
+    width: 17px;
+    height: 17px;
+    flex: none;
+  }
+  /* O domínio abre o detalhe. A seta externa tem a sua própria área de toque. */
+  #sourcesPanel :is(.siteCard, .searchRow) {
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 9px;
+  }
+  #sourcesPanel .siteCard.needsCheck {
+    padding: 1px 10px 1px 14px;
+    margin: 9px -3px;
+  }
+  #sourcesPanel .siteCard.needsCheck::before {
+    box-shadow: inset 0 1px #ffffff12;
+    background: #ffffff0f;
+  }
+  #sourcesPanel :is(.siteCard, .searchRow) .sourceLink {
+    min-width: 44px;
+    min-height: 44px;
+    gap: 0;
+    padding: 0;
+    margin: 12px 0 0;
+    font-size: 0;
+    border-radius: 50%;
+    background: #ffffff0b;
+    box-shadow:
+      inset 0 1px 1px #ffffff26,
+      inset 0 -1px 1px #ffffff0f;
+    color: #ebedf1;
+  }
+  #sourcesPanel :is(.siteCard, .searchRow) .sourceLink .icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+  #sourcesPanel :is(.siteCard, .searchRow) .sourceLink:active {
+    background-color: #ffffff21;
+  }
+  #sourcesPanel .siteCard :is(details > summary, .sitePlain) {
+    grid-template-columns: minmax(0, 1fr) max-content 17px;
+    min-height: 70px;
+    padding: 13px 0;
+    gap: 5px 8px;
+    align-items: baseline;
+  }
+  #sourcesPanel .siteCard .siteName {
+    grid-area: 1 / 1;
+    font-weight: 580;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  #sourcesPanel .siteCard time {
+    grid-area: 1 / 2;
+    color: #c5c8d0;
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+  #sourcesPanel .siteCard .siteBrief {
+    grid-area: 2 / 1 / 3 / -1;
+    font-size: 0.94rem;
+    line-height: 1.4;
+  }
+  #sourcesPanel :is(.siteCard, .searchRow) summary > .icon {
+    align-self: start;
+    margin-top: 2px;
+  }
+  #sourcesPanel .searchRow :is(summary, .historyPlain) {
+    grid-template-columns: 17px auto minmax(0, 1fr) max-content 16px;
+    min-height: 70px;
+    gap: 5px 7px;
+    padding: 13px 0;
+    align-items: start;
+  }
+  #sourcesPanel .searchRow .historyStatus {
+    grid-area: 1 / 1;
+    margin-top: 2px;
+  }
+  #sourcesPanel .searchRow .historyText {
+    display: contents;
+  }
+  #sourcesPanel .searchRow .historyText strong {
+    grid-area: 1 / 2 / 2 / -2;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  #sourcesPanel .searchRow .historyText > span {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    white-space: normal;
+    margin: 0;
+    grid-area: 2 / 3;
+    align-self: center;
+    font-size: 0.865rem;
+    line-height: 1.28;
+    color: #c5c7ce;
+  }
+  #sourcesPanel .searchRow time {
+    grid-area: 2 / 2;
+    align-self: center;
+    font-size: 0.865rem;
+  }
+  #sourcesPanel .searchRow time[aria-label] {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  #sourcesPanel .searchRow time[aria-label] + .historyText > span {
+    grid-column: 2/4;
+  }
+  #sourcesPanel .searchRow .outcome {
+    grid-area: 2 / 4 / 3 / -1;
+    align-self: center;
+    line-height: 1.28;
+    font-size: 0.865rem;
+    color: #e4e6ec;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: #ffffff0e;
+  }
+  #sourcesPanel .siteNotes,
+  #sourcesPanel .searchRow p {
+    margin: 0 -53px 0 0;
+    padding: 4px 0 15px;
+    line-height: 1.5;
+    font-size: 0.957rem;
+  }
+  #sourcesPanel .searchRow p {
+    margin-left: 24px;
+  }
+  #sourcesPanel .siteNotes > div + div {
+    padding-top: 10px;
+    border-top: 1px solid #ffffff17;
+  }
+  #sourcesPanel .siteNotes .changes > summary {
+    min-height: 44px;
+  }
+  #sourcesPanel #pageNav {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  #sourcesPanel #pageLine {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 535px) and (max-width: 850px) {
+  #sourcesPanel #preferencesNav .icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+  #sourcesPanel #legend {
+    display: flex;
+    justify-content: space-between;
+  }
+  #sourcesPanel #legend .accessMark {
+    gap: 5px;
+  }
+  #sourcesPanel .siteCard.needsCheck {
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 357px) {
+  #sourcesPanel .siteCard.needsCheck {
+    padding-inline: 10px 7px;
+  }
+  #sourcesPanel .siteCard :is(details > summary, .sitePlain) {
+    gap: 5px;
+  }
+  #sourcesPanel .siteCard .siteName {
+    font-size: 0.943rem;
+  }
+  #sourcesPanel .siteCard time {
+    font-size: 0.82rem;
+  }
+  #sourcesPanel .searchRow .outcome {
+    padding-inline: 6px;
+  }
+  #sourcesPanel #legend {
+    gap: 8px;
+  }
+}
+@media (max-width: 850px) and (max-height: 490px) {
+  #sourcesPanel #preferencesNav {
+    margin-block: 4px;
+  }
+  #sourcesPanel .preferencePane {
+    padding-top: 6px;
+  }
+  #sourcesPanel :is(#sourceRows h3, .dateGroup) {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 850px) and (prefers-reduced-motion: no-preference) {
+  #sourcesPanel #preferencesNav::before {
+    transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.24, 1.04);
+  }
+}
+@media (max-width: 850px) and (forced-colors: active) {
+  #sourcesPanel #preferencesNav a[aria-current],
+  #sourcesPanel .sourceLink {
+    outline: 1px solid ButtonText;
+    outline-offset: -2px;
+  }
+}

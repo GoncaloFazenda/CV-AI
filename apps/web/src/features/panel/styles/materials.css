@@ -1,0 +1,571 @@
+/* O vidro é uma camada irmã. A lista e a barra de deslocação ficam
+   no retângulo definitivo desde o primeiro quadro. */
+.pop.glass[role='menu'] {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  isolation: isolate;
+  overflow-x: hidden;
+  scrollbar-color: #ffffff64 transparent;
+  scrollbar-width: thin;
+}
+.pop.glass[role='menu']::before,
+.pop.glass[role='menu']::after {
+  content: none;
+}
+.pop[hidden] + .menuGlass {
+  display: none;
+}
+.pop :is(button, a) {
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .menuGlass,
+  .queryShell:before {
+    background: #242427;
+    backdrop-filter: none;
+  }
+}
+@supports not (backdrop-filter: blur(1px)) {
+  .menuGlass {
+    background: #202024;
+  }
+}
+@media (forced-colors: active) {
+  .menuGlass {
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}
+#decisionReceipt {
+  position: fixed;
+  z-index: 25;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(220px, calc(100vw - 24px));
+  padding: 10px 15px 10px 11px;
+  border-radius: 20px;
+  color: #fafafd;
+  line-height: 1.24;
+  letter-spacing: -0.009em;
+  --signal: #efeff2;
+  --halo: #ffffff17;
+  background: linear-gradient(145deg, #38393c, #202125);
+  border: 1px solid #ffffff26;
+  box-shadow:
+    inset 0 1px 1px #ffffff22,
+    0 8px 26px -6px #000b,
+    0 2px 6px #0003;
+}
+#decisionReceipt[data-saved='true'] {
+  padding-inline: 15px 11px;
+}
+body:not(.monoUI) #decisionReceipt[data-saved='false'] {
+  --signal: #baddff;
+  --halo: #8bc4ff20;
+}
+body:not(.monoUI) #decisionReceipt[data-saved='true'] {
+  --signal: #ffdb87;
+  --halo: #ffcd6121;
+}
+#decisionReceipt div {
+  min-width: 0;
+}
+#decisionReceipt b {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 625;
+}
+#decisionReceipt span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 1px;
+  font-size: 0.82rem;
+  color: #d4d4d9;
+}
+#decisionReceipt .icon {
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  flex: none;
+  color: var(--signal);
+  background: var(--halo);
+  border-radius: 50%;
+}
+#decisionReceipt[data-saved='true'] .icon {
+  fill: currentColor;
+  order: 1;
+}
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-reduced-transparency: no-preference) and (forced-colors: none) {
+    #decisionReceipt {
+      background: linear-gradient(153deg, #ffffff12, transparent 58%), #18191deb;
+      backdrop-filter: blur(18px) saturate(135%);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pop :is(button, a),
+  .quickTech b,
+  #decisionDock .icon {
+    transition: none !important;
+  }
+}
+/* As superfícies deixam perceber o plano inferior sem misturar o seu texto. */
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-reduced-transparency: no-preference) and (forced-colors: none) {
+    .cardFace {
+      background:
+        radial-gradient(ellipse at 4% -24%, #ffffff1d, transparent 58%),
+        linear-gradient(142deg, #ffffff0c, transparent 49%, #ffffff09), #17191c64;
+      backdrop-filter: blur(13px) saturate(128%) brightness(0.78);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff25,
+        inset 0 -1px 2px #ffffff0e,
+        0 6px 16px -11px #000b;
+    }
+    .item.current .cardFace {
+      background-color: #67696f70;
+      box-shadow:
+        inset 0 13px 32px -23px #fff3,
+        0 5px 16px -10px #000c;
+    }
+    .item.lida:not(.current) .cardFace {
+      background-color: #07080a95;
+    }
+    #stream .triage {
+      background-color: #0f35406b;
+      backdrop-filter: blur(15px) saturate(125%) brightness(0.79);
+    }
+    #stream .triage.lida {
+      background-color: #091a2099;
+    }
+    #stream .triage:has([aria-current='true']) {
+      background-color: #29627499;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .item:hover:not(:has(.pick:active)) .cardFace {
+        background-color: #46494e77;
+      }
+      .item.current:hover:not(:has(.pick:active)) .cardFace {
+        background-color: #75788079;
+      }
+      .item.lida:not(.current):hover:not(:has(.pick:active)) .cardFace {
+        background-color: #23252791;
+      }
+      #stream .triage:not(:has([aria-current='true'])):hover {
+        background-color: #21566883;
+      }
+    }
+  }
+}
+.queryShell:before {
+  inset: 1px 0;
+  border-radius: 24px;
+  background: linear-gradient(130deg, #17171a80, #09090a52), #ffffff0d;
+  backdrop-filter: blur(19px);
+  box-shadow:
+    inset 0 0 0 1px #ffffff25,
+    inset 0 2px 6px #0002,
+    inset 0 -1px 2px #ffffff0a;
+}
+.queryShell #offerQuery {
+  font-size: 0.955rem;
+  letter-spacing: -0.012em;
+}
+.queryShell #offerQuery::placeholder {
+  color: #c1c1c6;
+}
+@media (max-width: 850px) {
+  header .queryShell #offerQuery {
+    font-size: 1rem;
+  }
+}
+/* Ligar o anúncio ao cargo, sem depender da largura do texto. */
+#detail #jobHero #jobHead:has(#jobTerms:not([hidden])) {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) var(--meter-size);
+  align-items: center;
+  gap: 0 clamp(11px, 1.3cqw, 18px);
+}
+#detail #jobHero #jobHead #listingOpen {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: center;
+  justify-self: start;
+  margin: 0;
+}
+#detail #jobHero #jobHead #listingOpen a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  min-width: 44px;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  font-size: 0;
+  padding: 0;
+  box-shadow:
+    inset 0 1px 1px #ffffff24,
+    inset 0 -1px 1px #ffffff0c,
+    0 4px 10px -6px #000b;
+  transition:
+    background-color 0.19s ease,
+    box-shadow 0.24s ease;
+}
+#detail #jobHero #listingOpen a .icon {
+  width: 19px;
+  height: 19px;
+  transition: transform 0.28s var(--spring);
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #detail #jobHero #listingOpen a:hover .icon {
+    transform: translate(1.3px, -1.3px);
+  }
+}
+#detail #jobHero #jobHead #detailTitle {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+#detail #jobHero #jobHead #headerFit {
+  grid-column: 3;
+  grid-row: 1;
+  position: relative;
+  inset: auto;
+  align-self: center;
+}
+#detail #jobHero #jobHead #jobTerms {
+  grid-column: 1/-1;
+  grid-row: 2;
+  padding-right: 0;
+}
+#detail #jobHero #jobTerms .payGroup {
+  text-align: right;
+  padding-right: 0;
+  transform-origin: top right;
+}
+#detail #jobHero #jobTerms .originGroup dd,
+#detail #jobHero #jobTerms .modeGroup dd {
+  font-size: clamp(1.18rem, 1.88cqw, 1.43rem);
+  font-weight: 620;
+  letter-spacing: -0.025em;
+}
+@media (max-width: 850px) {
+  #detail #jobHero #jobHead:has(#jobTerms:not([hidden])) {
+    gap: 6px 10px;
+  }
+  #detail #jobHero #jobHead:has(#jobTerms:not([hidden])) #identity {
+    grid-column: 1/3;
+    grid-row: 1;
+    margin: 0;
+  }
+  #detail #jobHero #jobHead #listingOpen {
+    grid-row: 2;
+  }
+  #detail #jobHero #jobHead #detailTitle {
+    grid-column: 2/-1;
+    grid-row: 2;
+  }
+  #detail #jobHero #jobHead #jobTerms {
+    grid-row: 3;
+  }
+  #detail #jobHero.compact #jobHead:has(#jobTerms:not([hidden])) {
+    row-gap: 4px;
+  }
+}
+@container (max-width:570px) {
+  #detail #jobHero #jobTerms .originGroup dd,
+  #detail #jobHero #jobTerms .modeGroup dd {
+    font-size: 1.07rem;
+    overflow-wrap: anywhere;
+  }
+  #detail #jobHero #jobTerms .payGroup {
+    min-height: 0;
+  }
+}
+@container (max-width:365px) {
+  #detail #jobHero #jobTerms .originGroup dd,
+  #detail #jobHero #jobTerms .modeGroup dd {
+    font-size: 1.017rem;
+  }
+}
+/* Correspondências na ficha. O cartão conserva as etiquetas simples. */
+#content .techSection {
+  margin-top: clamp(17px, 2.1cqw, 24px);
+}
+.techSection .techLabels {
+  gap: 8px;
+  align-items: center;
+}
+.techSection .techTag,
+.quickTech span {
+  background: linear-gradient(162deg, #ffffff12, #ffffff03 57%, #ffffff07), #ffffff0a;
+  box-shadow:
+    inset 0 1px 1px #ffffff23,
+    inset 0 -1px 1px #ffffff09,
+    0 2px 5px -2px #0005;
+}
+.techSection .techTag {
+  padding: 7px 12px;
+  font-size: 0.96rem;
+  font-weight: 470;
+}
+.techSection .techMatch,
+.quickTech .familiar {
+  background: linear-gradient(166deg, #ccffe01c, #70dca105 48%, #84dfbd0e), #37ae771c;
+  color: #c0f5db;
+  box-shadow:
+    inset 0 1px 1px #cfffe939,
+    inset 0 -1px 1px #9fffd51a,
+    0 3px 7px -3px #0007;
+}
+.techSection .techMatch {
+  font-size: 1.02rem;
+  gap: 6px;
+  font-weight: 510;
+  padding: 8px 13px;
+}
+.techSection .techMatch .icon {
+  width: 15px;
+  height: 15px;
+}
+@container (max-width:570px) {
+  .techSection .techLabels {
+    gap: 7px 6px;
+  }
+  .techSection .techTag {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+  }
+  .techSection .techMatch {
+    font-size: 0.955rem;
+    padding: 7px 11px;
+    gap: 4px;
+  }
+}
+#content > .description {
+  padding-block: clamp(34px, 4.2cqw, 53px) clamp(27px, 3.8cqw, 46px);
+}
+#insights {
+  margin-top: clamp(16px, 2.15cqw, 29px);
+}
+#insights #balanceArea:not([hidden]) {
+  padding-top: clamp(25px, 3cqw, 38px);
+  border-top: 1px solid #ffffff20;
+}
+#insights #balanceArea:not([hidden]) + #localCosts:not([hidden]) {
+  margin-top: clamp(25px, 3cqw, 38px);
+}
+
+#detailBar #views.group .lens {
+  backdrop-filter: none;
+  isolation: isolate;
+  transform-style: flat;
+}
+#detailBar #views button {
+  position: relative;
+  z-index: 2;
+  transform: none;
+}
+#detailBar #views {
+  isolation: isolate;
+}
+/* Marcar a última decisão sem mudar o segmento selecionado, o texto
+   nem o espaço dos contadores. A linha desaparece só depois da pausa. */
+#filters [data-filter='saved'] {
+  --arrival: 255 214 132;
+}
+#filters [data-filter='read'] {
+  --arrival: 170 215 255;
+}
+body.monoUI #filters button {
+  --arrival: 240 240 244;
+}
+#filters :is([data-filter='read'], [data-filter='saved']) > span:first-child {
+  position: relative;
+}
+#filters :is([data-filter='read'], [data-filter='saved']) > span:first-child::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  bottom: -6px;
+  left: 8%;
+  width: 84%;
+  height: 2px;
+  background: rgb(var(--arrival));
+  border-radius: 3px;
+  box-shadow: 0 0 7px rgb(var(--arrival) / 0.45);
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition:
+    opacity 0.48s ease,
+    transform 0.52s ease;
+}
+#filters [data-arrival] > span:first-child::after {
+  opacity: 1;
+  transform: scaleX(1);
+  transition:
+    opacity 0.18s ease,
+    transform 0.35s cubic-bezier(0.15, 0.83, 0.3, 1.19);
+}
+#filters :is([data-filter='read'], [data-filter='saved']) .n {
+  transition:
+    box-shadow 0.45s ease,
+    background-color 0.42s ease,
+    color 0.34s ease;
+}
+#filters [data-arrival] .n {
+  background-color: rgb(var(--arrival));
+  color: #141519;
+  box-shadow:
+    0 0 0 3px rgb(var(--arrival) / 0.12),
+    0 0 13px rgb(var(--arrival) / 0.34);
+  transition-duration: 0.18s;
+}
+@media (prefers-reduced-motion: reduce) {
+  #filters :is([data-filter='read'], [data-filter='saved']) > span:first-child::after,
+  #filters :is([data-filter='read'], [data-filter='saved']) .n {
+    transition: none !important;
+  }
+}
+#filters:has([data-arrival])
+  :is([data-filter='read'], [data-filter='saved']):not([data-arrival])
+  :is(.n, span:first-child),
+#filters:has([data-arrival]) button:not([data-arrival]) > span:first-child::after {
+  transition: none;
+}
+@media (forced-colors: active) {
+  #filters [data-arrival] .n {
+    outline: 2px solid Highlight;
+    outline-offset: 1px;
+  }
+}
+.departing {
+  position: fixed;
+  z-index: 13;
+  pointer-events: none;
+  overflow: clip;
+  transform-origin: center;
+  isolation: isolate;
+  background: linear-gradient(145deg, #1d2026, #0d1016);
+  will-change: transform, clip-path, opacity;
+}
+.saveFlight {
+  position: fixed;
+  z-index: 12;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #302817eb;
+  color: #ffda82;
+  box-shadow:
+    inset 0 1px 1.5px #ffe2a05e,
+    0 5px 16px #0006;
+}
+.saveFlight svg.icon {
+  fill: currentColor;
+  width: 18px;
+  height: 18px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .departing,
+  .saveFlight {
+    display: none;
+  }
+}
+
+/* Mesmo critério do valor mostrado no cartão, sem mínimos ou conversões. */
+#app[data-section='inbox'] .filters:has(.originPicker:not([hidden])) {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr) 44px minmax(0, 1.23fr);
+}
+.filters #salaryOnly {
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 45px;
+  padding: 0;
+  gap: 5px;
+  font-size: 0.9rem;
+  justify-content: center;
+  scale: none;
+}
+#salaryOnly span {
+  display: none;
+}
+#salaryOnly .icon {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.75;
+}
+.filters #salaryOnly[aria-pressed='true'] {
+  color: #13161a;
+  background: linear-gradient(155deg, #fff, #e1e3e8ec);
+  box-shadow:
+    inset 0 1px 2px #ffffffe8,
+    0 3px 10px #0003;
+}
+@media (min-width: 1590px) {
+  #app[data-section='inbox'] .filters:has(.originPicker:not([hidden])) {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.9fr) 90px minmax(0, 1.24fr);
+  }
+  #salaryOnly span {
+    display: inline;
+  }
+  #salaryOnly .icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (max-width: 1250px) {
+  #app[data-section='inbox'] .filters #sortOffers {
+    font-size: 0.83rem;
+    padding-inline: 3px;
+    white-space: normal;
+  }
+  #app[data-section='inbox'] #sortOffers > .icon:first-child {
+    display: none;
+  }
+  #app[data-section='inbox'] .filters #originGlyph:has(.icon) {
+    display: none;
+  }
+  #app[data-section='inbox'] .filters :is(#scope, #origin) {
+    font-size: 0.828rem;
+    gap: 3px;
+    padding-inline: 3px;
+  }
+}
+@media (max-width: 365px) {
+  #app[data-section='inbox'] .filters :is(#scope, #origin, #sortOffers) {
+    font-size: 0.787rem;
+  }
+}
+
+#app[data-section='find'] .filters:has(.originPicker:not([hidden])) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr) 92px;
+}
+#app[data-section='find'] #salaryOnly span {
+  display: inline;
+}
+@media (max-width: 415px) {
+  #app[data-section='find'] .filters:has(.originPicker:not([hidden])) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) 44px;
+  }
+  #app[data-section='find'] #salaryOnly span {
+    display: none;
+  }
+}

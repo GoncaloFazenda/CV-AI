@@ -1,0 +1,124 @@
+/* Public semantic values. Override after importing styles.css. */
+:root {
+  --ui-font: -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI', sans-serif;
+  --ui-text: #f7fbff;
+  --ui-muted: #c2cdd8;
+  --ui-quiet: #abbac9;
+  --ui-ink: #0c1620;
+  --ui-accent: #8cebcf;
+  --ui-accent-ink: #071e1c;
+  --ui-emphasis: #a4d3ff;
+  --ui-danger: #ffc0b7;
+  --ui-focus: #abdeff;
+  --ui-glass: rgb(8 10 14 / 27%);
+  --ui-reading: rgb(9 10 14 / 43%);
+  --ui-modal: rgb(8 19 29 / 86%);
+  --ui-control-fill: rgb(15 16 21 / 23%);
+  --ui-dim: rgb(9 15 24 / 43%);
+  --ui-active-card: rgb(31 65 80 / 62%);
+  --ui-overlay: rgb(15 25 36 / 83%);
+  --ui-embedded: rgb(225 244 255 / 6%);
+  --ui-selected: rgb(225 244 255 / 16%);
+  --ui-edge: rgb(230 246 255 / 15%);
+  --ui-highlight: rgb(244 252 255 / 32%);
+  --ui-sheen:
+    radial-gradient(ellipse at 2% -34%, #ffffff24, transparent 58%),
+    linear-gradient(136deg, rgb(255 255 255 / 8%), rgb(232 248 255 / 1%) 48%, rgb(255 255 255 / 3%));
+  --ui-glint: inset 0 1px 1.5px #ffffff38, inset 0 -1px 1.5px #ffffff17;
+  --ui-shadow: 0 8px 26px rgb(1 5 13 / 16%), 0 2px 6px rgb(0 0 0 / 8%);
+  --ui-lift: 0 16px 54px rgb(0 4 14 / 40%), 0 4px 12px rgb(0 0 0 / 22%);
+  --ui-blur: blur(2.6px) saturate(130%) brightness(0.79);
+  --ui-card-blur: blur(2.4px) saturate(130%) brightness(0.78);
+  --ui-diffuse: blur(18px) saturate(141%) brightness(0.82);
+  --ui-space-xs: 4px;
+  --ui-space-sm: 8px;
+  --ui-space-md: 12px;
+  --ui-space-lg: 16px;
+  --ui-space-xl: 24px;
+  --ui-space-section: 32px;
+  --ui-space-block: 48px;
+  --ui-radius-tag: 10px;
+  --ui-radius-field: 14px;
+  --ui-radius-panel: 22px;
+  --ui-radius-sheet: 30px;
+  --ui-radius-pill: 999px;
+  --ui-control: 44px;
+  --ui-ease: cubic-bezier(0.18, 0.77, 0.26, 1);
+  --ui-spring: cubic-bezier(0.25, 1.3, 0.4, 1);
+  --ui-ease-out: cubic-bezier(0.38, 0, 0.74, 0.49);
+  --ui-quick: 150ms;
+  --ui-reveal: 220ms;
+  --ui-settle: 360ms;
+  --ui-layer-panel: 20;
+  --ui-layer-float: 40;
+}
+
+[data-ui-neutral='true'] {
+  --ui-text: #fafafa;
+  --ui-muted: #d1d1d1;
+  --ui-quiet: #b7b7b7;
+  --ui-accent: #f3f3f3;
+  --ui-accent-ink: #111;
+  --ui-emphasis: #e0e0e0;
+  --ui-danger: #f6f6f6;
+  --ui-focus: white;
+  --ui-ink: #151515;
+  --ui-glass: rgb(14 14 14 / 30%);
+  --ui-reading: rgb(16 16 16 / 47%);
+  --ui-overlay: rgb(22 22 22 / 83%);
+}
+:root[data-ui-material='solid'] {
+  --ui-glass: #121e2a;
+  --ui-reading: #101b25;
+  --ui-overlay: #17232e;
+  --ui-modal: #0d1924;
+  --ui-control-fill: #16232e;
+  --ui-dim: #0e1925;
+  --ui-active-card: #233b47;
+  --ui-blur: none;
+  --ui-card-blur: none;
+  --ui-diffuse: none;
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root:not([data-ui-material='glass'], [data-ui-material='solid']) {
+    --ui-glass: rgb(12 13 16 / 46%);
+    --ui-reading: rgb(9 10 13 / 58%);
+    --ui-overlay: rgb(16 17 20 / 90%);
+    --ui-modal: #111216;
+    --ui-control-fill: rgb(17 18 21 / 42%);
+    --ui-dim: rgb(11 12 16 / 54%);
+    --ui-active-card: rgb(76 78 85 / 65%);
+    --ui-blur: blur(3.6px) saturate(118%) brightness(0.84);
+    --ui-card-blur: var(--ui-blur);
+    --ui-diffuse: blur(21px) saturate(114%) brightness(0.8);
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root:root {
+    --ui-glass: #13202c;
+    --ui-reading: #101b25;
+    --ui-overlay: #1b2634;
+    --ui-modal: #101b25;
+  }
+}
+@media (prefers-contrast: more) {
+  :root:root {
+    --ui-glass: #101b25;
+    --ui-reading: #0f1822;
+    --ui-overlay: #14202d;
+    --ui-modal: #0f1822;
+    --ui-blur: none;
+    --ui-card-blur: none;
+    --ui-diffuse: none;
+    --ui-edge: #8799ac;
+    --ui-muted: #e6edf5;
+    --ui-quiet: #dbe4ee;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ui-quick: 0ms;
+    --ui-reveal: 0ms;
+    --ui-settle: 0ms;
+  }
+}

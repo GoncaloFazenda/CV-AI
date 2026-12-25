@@ -1,0 +1,1390 @@
+{
+  "darwin-react-3413441408714": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto.",
+      "Familiaridade com Jest."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Domínio avançado de React, tipos genéricos, gestão de estado, testes e inglês fluente."
+      ],
+      ["Por confirmar", "Taxa e horário para os seis meses."]
+    ],
+    "verdict": "Vale a pena avaliar o nível técnico.",
+    "reason": "Um exemplo de um problema de desempenho que mediste e resolveste seria mais útil do que uma lista de ferramentas."
+  },
+  "arc-logistics-q5lvex2lpm": {
+    "strengths": [
+      "Experiência de projeto em Next.js e prática profissional de TypeScript.",
+      "Contacto com NestJS e TypeORM numa aplicação de teste."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Percurso full-stack de pelo menos três anos, filas de tarefas e testes de ponta a ponta."
+      ],
+      ["Por confirmar", "Horas em comum com a equipa na América Latina e valor do contrato."]
+    ],
+    "verdict": "Confirmaria primeiro o horário.",
+    "reason": "A revisão de código é um ponto positivo. Num contrato de oito semanas, importa saber quanta autonomia no backend esperam logo à entrada."
+  },
+  "mixrank-junior-fnwsojk": {
+    "strengths": [
+      "TypeScript em contexto profissional e conhecimentos de Git.",
+      "O nível júnior e a mentoria correspondem ao objetivo de progressão."
+    ],
+    "checks": [
+      ["Por confirmar", "Prática com Python, PostgreSQL e Linux."],
+      ["Por confirmar", "Valor bruto aplicável em Portugal e horário diário."]
+    ],
+    "verdict": "Uma alternativa para diversificar.",
+    "reason": "Faz sentido se quiseres aprofundar outras áreas de engenharia. Para continuar sobretudo em React, daria prioridade a outras vagas."
+  },
+  "ytech-4502520056": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto.",
+      "Conhecimentos de CSS e Git."
+    ],
+    "checks": [
+      ["Obrigatório", "Comprovar os três anos profissionais e o inglês B2."],
+      ["Por confirmar", "Frequência de deslocação a Lisboa."]
+    ],
+    "verdict": "Esclareceria a experiência exigida.",
+    "reason": "O trabalho de projeto em Next.js é relevante, mas a Ytech pede experiência profissional. Confirma como a contabilizam."
+  },
+  "bairesdev-4502198179": {
+    "strengths": ["Experiência profissional com React."],
+    "checks": [
+      [
+        "Obrigatório",
+        "Três anos de trabalho full-stack e prática de backend em Python, ainda por demonstrar."
+      ],
+      ["Por confirmar", "País de contratação e horário."]
+    ],
+    "verdict": "Daria prioridade a outras vagas.",
+    "reason": "A experiência de backend em Node.js não demonstra, por si só, a autonomia em Python que esta função pode exigir."
+  },
+  "smartclip-8872136": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência de projeto em Next.js e conhecimentos de Tailwind CSS."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar autonomia em produção e capacidade de verificar o código de agentes de IA."
+      ],
+      ["Por confirmar", "Idioma da equipa, contratação em Portugal e disponibilidade para viajar."]
+    ],
+    "verdict": "Confirmaria o idioma e a localização.",
+    "reason": "Se ambos forem compatíveis, procura um exemplo concreto de uma decisão técnica em que corrigiste uma sugestão de IA."
+  },
+  "complete-solution-frontend-nextjs": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto.",
+      "Conhecimentos confirmados de Tailwind CSS."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Comprovar três anos comerciais em React e prática com App Router, formulários e acessibilidade."
+      ],
+      ["Preferencial", "Testes com Playwright."]
+    ],
+    "verdict": "A opção de frontend é a mais próxima.",
+    "reason": "Entre as duas vagas da Complete Solution, esta aproveita melhor o teu percurso. O mínimo de anos em React continua a ser decisivo."
+  },
+  "complete-solution-fullstack-typescript": {
+    "strengths": [
+      "Experiência profissional com TypeScript e uso de Next.js em projeto.",
+      "Utilização de NestJS e TypeORM numa aplicação de teste."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar pelo menos três anos de trabalho full-stack, prática em PostgreSQL e bom inglês escrito."
+      ]
+    ],
+    "verdict": "Manteria esta opção em avaliação.",
+    "reason": "A experiência de teste não demonstra ainda a autonomia necessária para manter o backend de um produto."
+  },
+  "act-digital-4502472118": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Conhecimentos de Git e familiaridade com Jest."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar como automatizaste testes unitários, de integração e de ponta a ponta."
+      ],
+      ["Por confirmar", "Inglês de nível B2 ou superior."]
+    ],
+    "verdict": "Daria prioridade a esta vaga.",
+    "reason": "Se tiveres um exemplo concreto, explica que falha evitaste com os testes e o que implementaste pessoalmente."
+  },
+  "musixmatch-c372f5da-da29-4ab8-9f4d-c4124734807e": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto.",
+      "Conhecimentos de CSS e Git."
+    ],
+    "checks": [
+      ["Por confirmar", "Se a equipa aceita trabalho remoto em Portugal."],
+      [
+        "Obrigatório",
+        "Comprovar os dois anos de experiência, a prática de testes e o inglês escrito e falado."
+      ]
+    ],
+    "verdict": "Esclareceria a localização primeiro.",
+    "reason": "O perfil de frontend justifica uma segunda leitura se o trabalho em Portugal for possível."
+  },
+  "visor-ai-8790752": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Uso de Node.js em contexto profissional e experiência num produto de gestão de clientes."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar prática em NoSQL, testes e CI/CD."],
+      [
+        "Por confirmar",
+        "Experiência a gerir serviços em produção com AWS, Docker e infraestrutura como código."
+      ]
+    ],
+    "verdict": "Manteria esta vaga em avaliação.",
+    "reason": "O ponto decisivo é o apoio da equipa nas tarefas de infraestrutura e operação."
+  },
+  "buzzvel-front-end-developer": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto.",
+      "Conhecimentos confirmados de Tailwind CSS e Git."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar 1 a 2 anos em frontend e trabalho com App Router, CMS headless e Core Web Vitals."
+      ],
+      ["Preferencial", "Storybook e publicação de aplicações."]
+    ],
+    "verdict": "Vale a pena avançar.",
+    "reason": "Se tiveres um exemplo de otimização de uma interface, mostra como mediste o resultado."
+  },
+  "ashby-design-eu-188cc71b": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "A vaga permite trabalhar remotamente a partir de Portugal."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar competências de design e engenharia e dois anos contínuos numa das áreas, sem contar estágios."
+      ],
+      ["Preferencial", "Autonomia no backend."]
+    ],
+    "verdict": "Avança se puderes mostrar o processo de design.",
+    "reason": "Mostra como passaste de uma decisão de interface à implementação."
+  },
+  "canonical-web-5150422": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência profissional com Svelte e SvelteKit e conhecimentos de CSS."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar utilização de Linux e domínio profissional do inglês."],
+      ["Por confirmar", "Frequência das viagens obrigatórias e disponibilidade para os encontros."]
+    ],
+    "verdict": "Confirma primeiro as deslocações.",
+    "reason": "Se forem viáveis, reúne os dados académicos e redige todas as respostas sem IA."
+  },
+  "nexorlio-junior-full-stack-developer": {
+    "strengths": [
+      "React em contexto profissional e Next.js em projeto.",
+      "Uso de Node.js em contexto profissional e conhecimentos de Git e CSS."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar inglês C1–C2, bases de backend e integração de APIs REST."],
+      ["Por confirmar", "Divisão entre frontend e backend, horário e valor por hora."]
+    ],
+    "verdict": "Boa alternativa se o inglês corresponder ao pedido.",
+    "reason": "A orientação técnica pode ajudar a aprofundar Node.js."
+  },
+  "act-digital-4502987315": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Comprovar três anos profissionais em React e Next.js e inglês B2 ou superior."
+      ],
+      ["Por confirmar", "Disponibilidade para ir ao escritório em Lisboa duas vezes por semana."]
+    ],
+    "verdict": "Deixaria esta vaga em segundo plano.",
+    "reason": "A experiência em projeto com Next.js não comprova os três anos profissionais pedidos."
+  },
+  "sosafe-iam-79785e29": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "A equipa usa programação a pares."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar experiência profissional full-stack, testes e entrega contínua."],
+      ["Por confirmar", "Peso do backend e número de dias no escritório em Lisboa."]
+    ],
+    "verdict": "Confirma se ainda aceitam candidaturas.",
+    "reason": "O trabalho a pares pode ajudar a aprofundar Node.js. Esclarece que responsabilidades terias em produção desde o início."
+  },
+  "spacelift-react-7097984": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "A função é de frontend remoto na União Europeia."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Comprovar cinco anos em JavaScript e cinco anos de prática em React, com autonomia nas decisões técnicas."
+      ],
+      ["Por confirmar", "Hora de início em Portugal."]
+    ],
+    "verdict": "Acima do nível procurado.",
+    "reason": "Daria prioridade a funções de nível júnior ou intermédio."
+  },
+  "occ-secretaria-virtual-20261204": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Uso de Node.js no trabalho e de NestJS e TypeORM numa aplicação de teste."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar autonomia no backend, testes automatizados e diagnóstico de problemas em produção."
+      ],
+      ["Preferencial", "Dois a quatro anos de experiência."]
+    ],
+    "verdict": "Uma alternativa full-stack a considerar.",
+    "reason": "A experiência num CRM é relevante para a gestão de pedidos. Confirma quanta autonomia esperam no backend."
+  },
+  "olx-frontend-himalayas-484653615": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência com Next.js em projeto."
+    ],
+    "checks": [
+      ["Fonte secundária", "A publicação refere testes automatizados e manutenção em produção."],
+      ["Por confirmar", "Contratação em Portugal e canal oficial de candidatura."]
+    ],
+    "verdict": "Esperaria por confirmação da OLX.",
+    "reason": "O perfil técnico é promissor, mas as indicações sobre o país de trabalho são contraditórias."
+  },
+  "dge-trading-junior-frontend-developer": {
+    "strengths": [
+      "Experiência profissional com TypeScript e React.",
+      "Conhecimentos confirmados de CSS e Git."
+    ],
+    "checks": [
+      ["Por confirmar", "Enquadramento na faixa de 0 a 2 anos e prática com DevTools."],
+      ["Condições", "Vínculo e hora de início em Portugal."]
+    ],
+    "verdict": "Uma boa opção para manter o foco em frontend.",
+    "reason": "Dá prioridade a um projeto que mostre como construíste e depuraste uma interface."
+  },
+  "dge-trading-junior-software-developer": {
+    "strengths": [
+      "Prática profissional de TypeScript e conhecimentos de Git.",
+      "Contacto com MySQL numa aplicação de teste e familiaridade com Jest."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar conhecimentos de bases de dados relacionais."],
+      ["Por confirmar", "Peso de frontend e enquadramento no nível júnior."]
+    ],
+    "verdict": "Vale a pena se quiseres alargar o trabalho para além da interface.",
+    "reason": "A função júnior de frontend da mesma empresa está mais próxima da tua preferência por React."
+  },
+  "act-4050c60f-44ad-4af3-88e4-d8fbd3653680": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Experiência em interfaces para um CRM."
+    ],
+    "checks": [
+      ["Obrigatório", "Pelo menos três anos de experiência em frontend."],
+      ["Por confirmar", "Exemplos de acessibilidade e sincronização de dados em tempo real."]
+    ],
+    "verdict": "Daria prioridade a esta vaga se cumprires o mínimo de experiência.",
+    "reason": "O trabalho de produto corresponde ao teu foco e a empresa confirma Portugal como local de trabalho remoto."
+  },
+  "tether-frontend-desktop-engineer": {
+    "strengths": ["Prática profissional com React e TypeScript.", "Familiaridade com Jest."],
+    "checks": [
+      ["Obrigatório", "Gestão de estado, testes em produção e interesse ou experiência em P2P."],
+      ["Preferencial", "Experiência em desktop e WebRTC."]
+    ],
+    "verdict": "Uma possibilidade para explorar interfaces de desktop.",
+    "reason": "Se quiseres trabalhar com P2P, não precisas de ter experiência prévia nessa área para cumprir este ponto."
+  },
+  "peekmed-fullstack-260830": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Utilização de Node.js em contexto profissional."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar dois anos profissionais e prática com Webpack e Express ou Koa."],
+      ["Por confirmar", "Frequência de presença em Braga e disponibilidade para a deslocação."]
+    ],
+    "verdict": "Vale a pena esclarecer a componente de backend.",
+    "reason": "React satisfaz a alternativa no frontend. Perguntaria quanto trabalho em Node.js terias de assumir desde o início."
+  },
+  "transperfect-frontend-vuejs-lisbon-1": {
+    "strengths": ["Experiência profissional em React, uma das opções aceites pela TransPerfect."],
+    "checks": [
+      ["Obrigatório", "Comprovar pelo menos três anos de desenvolvimento de software."],
+      [
+        "Por confirmar",
+        "Disponibilidade para trabalhar regularmente em Lisboa e usar Vue ou Angular no dia a dia."
+      ]
+    ],
+    "verdict": "Consideraria esta vaga se quiseres mudar de tecnologia.",
+    "reason": "Se a prioridade continuar a ser React em regime remoto, outras vagas respondem melhor a essas duas preferências."
+  },
+  "freeday-frontend-developer-2": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Em contexto profissional, participaste em reuniões com clientes e colegas dos Países Baixos."
+    ],
+    "checks": [
+      ["Preferencial", "Apresentar exemplos de decisões de design e de trabalho de UI/UX."],
+      ["Por confirmar", "Número de dias em Roterdão e condições do intervalo salarial anunciado."]
+    ],
+    "verdict": "A localização é o primeiro ponto a esclarecer.",
+    "reason": "Se a presença em Roterdão for viável, um exemplo de uma melhoria de usabilidade ajuda a mostrar como ligas design e implementação."
+  },
+  "here-web-developer-85273": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Utilização de Next.js em projeto, uma competência valorizada."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Comprovar três anos de experiência, trabalho com CMS headless e bom domínio do inglês."
+      ],
+      ["Por confirmar", "Local de trabalho contratual e presença exigida."]
+    ],
+    "verdict": "Confirmaria primeiro o regime da vaga.",
+    "reason": "Se a localização for compatível, o ponto técnico decisivo é o trabalho que consegues demonstrar com um CMS headless."
+  },
+  "koda-tech-react-4495173407": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Conhecimentos de Jest, uma das ferramentas de teste referidas."
+    ],
+    "checks": [
+      [
+        "Por confirmar",
+        "Experiência com Redux Toolkit, RTK Query, Vitest, React Testing Library e Storybook."
+      ],
+      ["Preferencial", "React Native, RxJS e microfrontends são competências adicionais."]
+    ],
+    "verdict": "Consideraria a vaga se a presença em Gent for viável.",
+    "reason": "Para a parte técnica, escolhe um exemplo que mostre como geriste o estado de uma interface e como testaste o seu comportamento."
+  },
+  "rock-estate-frontend-brussels": {
+    "strengths": ["Experiência profissional com React, uma das tecnologias aceites."],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar pelo menos três anos em React ou Vue e experiência com arquiteturas complexas."
+      ],
+      ["Por confirmar", "Dias no escritório em Bruxelas e adaptação ao uso diário de Vue."]
+    ],
+    "verdict": "Vale a pena se quiseres trabalhar mais com Vue.",
+    "reason": "Se a presença em Bruxelas for viável, um projeto que mostre decisões de arquitetura é o exemplo mais útil para avaliar esta candidatura."
+  },
+  "mendix-junior-f3e656f5-cb47-4c35-9e7a-00bce29c6a2d": {
+    "strengths": [
+      "Experiência profissional com TypeScript.",
+      "React satisfaz uma das preferências técnicas da Mendix."
+    ],
+    "checks": [
+      ["Por confirmar", "Repartição das tarefas e acompanhamento disponível na função júnior."],
+      ["Por confirmar", "Dias no escritório em Roterdão e viabilidade dessa presença."]
+    ],
+    "verdict": "A localização é a principal decisão.",
+    "reason": "Se trabalhar em Roterdão for viável, esclarece quanto tempo passarias a desenvolver interfaces em TypeScript."
+  },
+  "dge-trading-medior-full-stack-developer": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e uso de Node.js no trabalho.",
+      "Experiência num produto de gestão de clientes."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar trabalho continuado em frontend e backend, incluindo APIs e dados relacionais."
+      ],
+      [
+        "Por confirmar",
+        "Experiência com o processo de publicação de software e condições contratuais."
+      ]
+    ],
+    "verdict": "Consideraria primeiro as duas funções júnior da DGE.",
+    "reason": "Para esta função intermédia, convém distinguir o que desenvolveste no backend do trabalho em que tiveste apoio da equipa."
+  },
+  "webility-full-stack-developer": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Uso de Next.js em projeto e familiaridade com SQL."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Mostrar projetos entregues e explicar o teu contributo em autenticação e integração de APIs."
+      ],
+      ["Por confirmar", "Possibilidade de trabalhar a partir de Portugal."]
+    ],
+    "verdict": "Esclareceria a localização antes do prazo.",
+    "reason": "Se Portugal for aceite, escolhe um projeto entregue em que consigas explicar tanto a interface como o acesso aos dados."
+  },
+  "profitpath-frontend-17038825": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e uso de Next.js em projeto.",
+      "Conhecimentos de Tailwind CSS e familiaridade com React Native."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar autonomia em interfaces web e móveis e trabalho com um sistema de design."
+      ],
+      ["Por confirmar", "Se o inglês é aceite como idioma de trabalho."]
+    ],
+    "verdict": "Avaliaria a componente móvel.",
+    "reason": "Saber quanto trabalho diário envolve Expo e React Native ajuda a perceber se o teu percurso em frontend web é suficiente."
+  },
+  "cyberarrow-front-end-developer-reactjs": {
+    "strengths": [
+      "Experiência profissional com React e conhecimentos de CSS.",
+      "Portugal está entre os países aceites."
+    ],
+    "checks": [
+      [
+        "Obrigatório",
+        "Licenciatura ainda não comprovada. O anúncio não prevê explicitamente equivalência por experiência."
+      ],
+      ["Por confirmar", "Autonomia em produção com estado complexo e integração de APIs."]
+    ],
+    "verdict": "Esclareceria primeiro o requisito académico.",
+    "reason": "O trabalho de frontend corresponde ao teu percurso, mas a experiência em React não garante que o empregador aceite uma alternativa à licenciatura."
+  },
+  "entrust-r004459": {
+    "strengths": ["Experiência profissional com React e TypeScript."],
+    "checks": [
+      [
+        "Obrigatório",
+        "Demonstrar pelo menos quatro anos de frontend e verificar o grau académico pedido."
+      ],
+      [
+        "Por confirmar",
+        "Experiência a desenvolver um SDK para a web e aplicação da condição geográfica."
+      ]
+    ],
+    "verdict": "Acima do nível procurado.",
+    "reason": "Daria prioridade a vagas de frontend júnior ou intermédio enquanto não estiverem comprovados os requisitos desta função sénior."
+  },
+  "unistack-senior-react-developer": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e utilização de Next.js em projeto."
+    ],
+    "checks": [
+      ["Obrigatório", "Demonstrar os quatro anos pedidos e experiência com sistemas de design."],
+      [
+        "Por confirmar",
+        "Trabalho desde Portugal e compatibilidade com as janelas de horário indicadas."
+      ]
+    ],
+    "verdict": "Uma alternativa sénior de menor prioridade.",
+    "reason": "As referências à UE e aos Emirados Árabes Unidos dizem respeito ao horário. Não confirmam onde a equipa pode contratar."
+  },
+  "mayrian-junior-frontend-engineer": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript.",
+      "Conhecimentos de CSS, Git e Tailwind CSS e experiência com Next.js em projeto."
+    ],
+    "checks": [
+      [
+        "Por confirmar",
+        "Contratação em Portugal e disponibilidade atual da função publicada em outubro."
+      ],
+      ["Por confirmar", "Como a equipa enquadra o teu percurso no intervalo de zero a dois anos."]
+    ],
+    "verdict": "Uma das opções júnior a esclarecer primeiro.",
+    "reason": "A aceitação de projetos e a mentoria combinam com o teu percurso. Confirmaria a localização antes de investir tempo na preparação."
+  },
+  "codeimpact-remote-frontend-2": {
+    "strengths": ["Experiência profissional com React e TypeScript e conhecimentos de CSS e Git."],
+    "checks": [
+      ["Experiência", "É preciso comprovar dois anos de trabalho na área."],
+      [
+        "A esclarecer",
+        "Remoto na Europa. Confirma a disponibilidade do projeto, a taxa e a hora de início."
+      ]
+    ],
+    "verdict": "Boa correspondência técnica.",
+    "reason": "A página ainda consta da lista da empresa, mas é antiga. Confirma que continuam a recrutar antes de preparar a candidatura."
+  },
+  "powertalent-4c41b3f4": {
+    "strengths": ["React e TypeScript no trabalho, Next.js em projeto e conhecimentos de Git."],
+    "checks": [
+      ["Experiência", "Os três anos de frontend e a profundidade em Next.js estão por demonstrar."],
+      ["A esclarecer", "Dois dias semanais em Lisboa. Vínculo e compensação por confirmar."]
+    ],
+    "verdict": "O ponto decisivo é Next.js.",
+    "reason": "Avalia se consegues mostrar o uso de Next.js em contexto de entrega e se a deslocação é viável."
+  },
+  "explicio-senior-frontend": {
+    "strengths": ["Experiência profissional de desenvolvimento de interfaces em React."],
+    "checks": [
+      ["Experiência", "Nível sénior. É preciso demonstrar autonomia em visualização interativa."],
+      [
+        "A esclarecer",
+        "Portugal está incluído. A empresa só comunica o intervalo salarial antes da primeira conversa."
+      ]
+    ],
+    "verdict": "Acima do nível procurado.",
+    "reason": "Só daria prioridade a esta oportunidade com exemplos sólidos de visualizações complexas."
+  },
+  "clearwatt-product-3": {
+    "strengths": ["Experiência em produto com React e TypeScript e uso de Next.js em projeto."],
+    "checks": [
+      ["Experiência", "É preciso mostrar entregas reais e explicar decisões de produto e UI."],
+      [
+        "A esclarecer",
+        "Londres em regime híbrido. Dias de presença e periodicidade do valor por confirmar."
+      ]
+    ],
+    "verdict": "A componente de produto é central.",
+    "reason": "Se a localização for possível, reúne exemplos em que decidiste como a interface devia funcionar."
+  },
+  "euphoric-4a2e6a4d": {
+    "strengths": ["React e TypeScript em contexto profissional."],
+    "checks": [
+      ["Experiência", "Faltam exemplos de IA entregue em produção e a confirmação dos dois anos."],
+      ["A esclarecer", "Portugal confirmado. Periodicidade da base e horário por esclarecer."]
+    ],
+    "verdict": "O critério decisivo é a IA em produção.",
+    "reason": "Usar um assistente para escrever código não demonstra que entregaste uma funcionalidade de IA aos utilizadores."
+  },
+  "codekeeper-xkcrtbczis": {
+    "strengths": ["React e TypeScript no trabalho e conhecimento de CSS e Tailwind CSS."],
+    "checks": [
+      [
+        "Experiência",
+        "Os mínimos de cinco anos e de prática com GraphQL e Apollo estão acima do perfil demonstrado."
+      ],
+      [
+        "A esclarecer",
+        "Europa com diferença máxima de uma hora em relação a CET. Sem valor publicado confirmado."
+      ]
+    ],
+    "verdict": "Exigência elevada de experiência.",
+    "reason": "As ferramentas de testes visuais são exemplos possíveis. A barreira principal são os anos de prática exigidos."
+  },
+  "agileactors-1232a20c9e": {
+    "strengths": ["React e TypeScript no trabalho, Git e familiaridade com Jest e React Native."],
+    "checks": [
+      ["Experiência", "Não ficou confirmado um mínimo de anos."],
+      ["A esclarecer", "Trabalho híbrido em Atenas. Frequência por confirmar."]
+    ],
+    "verdict": "Boa componente de aprendizagem.",
+    "reason": "O acompanhamento é interessante se trabalhar presencialmente em Atenas for viável."
+  },
+  "mendix-frontend-c0de3331": {
+    "strengths": ["Experiência profissional de interfaces com React e TypeScript."],
+    "checks": [
+      ["Experiência", "Sem mínimo de anos confirmado. Falta demonstrar experiência com BFF."],
+      ["A esclarecer", "Presença em Roterdão com frequência por confirmar."]
+    ],
+    "verdict": "Avalia a experiência com BFF.",
+    "reason": "O requisito de BFF distingue esta função da vaga júnior da mesma empresa."
+  },
+  "restream-709f87d2": {
+    "strengths": ["React e TypeScript profissionais e utilização de Node.js no trabalho."],
+    "checks": [
+      ["Experiência", "Senioridade e autonomia em infraestrutura por demonstrar."],
+      ["A esclarecer", "A região é a Europa, sem referência explícita a Portugal."]
+    ],
+    "verdict": "Função sénior com componente operacional.",
+    "reason": "O interesse pela edição de vídeo deve ser ponderado com o grau de autonomia operacional esperado."
+  },
+  "quantco-56ca02ab": {
+    "strengths": ["Experiência profissional com as duas tecnologias centrais."],
+    "checks": [
+      ["Experiência", "Faltam confirmar três anos de prática com React e TypeScript."],
+      [
+        "A esclarecer",
+        "Cidade, frequência de presença e possibilidade de trabalhar em Portugal em aberto."
+      ]
+    ],
+    "verdict": "O primeiro passo é esclarecer a localização.",
+    "reason": "Esclarece o escritório de referência antes de investir tempo nesta oportunidade."
+  },
+  "itrtech-4483490160": {
+    "strengths": [
+      "React, TypeScript e Node.js no trabalho, Tailwind CSS e contacto com NestJS e TypeORM em teste."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "O intervalo júnior é adequado, mas convém demonstrar prática de serviços e autenticação."
+      ],
+      [
+        "A esclarecer",
+        "Dois dias por semana no Porto ou em Gaia, a recibos verdes ou por unipessoal."
+      ]
+    ],
+    "verdict": "Nível interessante com acompanhamento.",
+    "reason": "A orientação em backend é uma vantagem. Avalia se a taxa por hora trabalhada compensa os dois dias no escritório."
+  },
+  "wisepirates-frontend": {
+    "strengths": ["React e TypeScript no trabalho e familiaridade com Figma."],
+    "checks": [
+      [
+        "Experiência",
+        "Adequada ao início de carreira, mas é preciso demonstrar experiência em lojas online."
+      ],
+      ["A esclarecer", "Cidade e frequência de presença em Portugal por esclarecer."]
+    ],
+    "verdict": "O comércio eletrónico é essencial.",
+    "reason": "Dá prioridade se tiveres um exemplo concreto de implementação em Shopify ou WordPress."
+  },
+  "jumpseller-fullstack-2026": {
+    "strengths": ["Experiência em React e desenvolvimento de produto."],
+    "checks": [
+      ["Experiência", "Não estão comprovados o mestrado e a prática avançada de Ruby."],
+      [
+        "A esclarecer",
+        "Porto. A descrição fala de trabalho remoto e a ficha assinala também híbrido."
+      ]
+    ],
+    "verdict": "A barreira principal é Ruby.",
+    "reason": "Confirma a formação requerida e se a equipa admite trabalho totalmente remoto."
+  },
+  "dev2grow-frontend-react-angular": {
+    "strengths": ["Experiência em React e utilização de Node.js."],
+    "checks": [
+      ["Experiência", "Quatro anos e a prática com Angular estão por demonstrar."],
+      ["A esclarecer", "Faltam confirmar o escritório e os dias presenciais."]
+    ],
+    "verdict": "Exigem também Angular.",
+    "reason": "A experiência em React só cobre uma das bibliotecas pedidas."
+  },
+  "conkord-4488409233": {
+    "strengths": [
+      "React satisfaz uma das alternativas, com prática de TypeScript e conhecimentos de CSS e Git."
+    ],
+    "checks": [
+      ["Experiência", "O mínimo de quatro anos excede o nível procurado."],
+      [
+        "A esclarecer",
+        "A base é presencial em Lisboa ou no Porto. São possíveis até três dias remotos por semana."
+      ]
+    ],
+    "verdict": "O mínimo de experiência pesa.",
+    "reason": "Confirma a margem sobre os anos exigidos antes de preparar a candidatura."
+  },
+  "24mag-ad1dd82f": {
+    "strengths": [
+      "React e TypeScript profissionais, Next.js em projeto e familiaridade com Figma."
+    ],
+    "checks": [
+      ["Experiência", "É preciso mostrar animações e trabalho visual em produção."],
+      ["A esclarecer", "Tempo inteiro e remoto mundial. Falta esclarecer o horário."]
+    ],
+    "verdict": "O portefólio é decisivo.",
+    "reason": "Vale a pena se tiveres exemplos de movimentos e interações em sites publicados."
+  },
+  "trading212-ba789615": {
+    "strengths": ["Experiência em React e familiaridade com React Native."],
+    "checks": [
+      ["Experiência", "O nível júnior é adequado ao objetivo."],
+      ["A esclarecer", "A função é híbrida em Sófia. Presença semanal por confirmar."]
+    ],
+    "verdict": "Bom nível de entrada.",
+    "reason": "Só avançaria se uma mudança para Sófia for viável."
+  },
+  "cleo-fe1b064e": {
+    "strengths": ["React no trabalho e familiaridade com React Native."],
+    "checks": [
+      ["Experiência", "A profundidade exigida em desenvolvimento móvel não foi confirmada."],
+      ["A esclarecer", "A equipa indica o Reino Unido. Frequência de presença por confirmar."]
+    ],
+    "verdict": "A localização limita esta opção.",
+    "reason": "Confirma a viabilidade geográfica antes de avaliar o trabalho móvel."
+  },
+  "finsolutia-7407649": {
+    "strengths": ["React e TypeScript em contexto profissional e familiaridade com SQL."],
+    "checks": [
+      ["Experiência", "O grau e o domínio de C# e .NET estão por comprovar."],
+      ["A esclarecer", "Lisboa em regime híbrido. Presença por confirmar."]
+    ],
+    "verdict": "O backend é obrigatório.",
+    "reason": "A componente de interface é relevante, mas a função também exige experiência prática em .NET."
+  },
+  "finsolutia-7409297": {
+    "strengths": ["Conhecimentos de CSS e familiaridade com JavaScript e Figma."],
+    "checks": [
+      ["Experiência", "Faltam demonstrar três anos e experiência com ASP.NET MVC e Kendo UI."],
+      ["A esclarecer", "Frequência de presença em Lisboa por confirmar."]
+    ],
+    "verdict": "Menor afinidade tecnológica.",
+    "reason": "A stack publicada difere bastante do teu foco em React."
+  },
+  "action1-7402d7d25d": {
+    "strengths": [
+      "Experiência profissional com React, TypeScript e Node.js e uso de MySQL em teste."
+    ],
+    "checks": [
+      ["Experiência", "O mínimo de três anos em software precisa de confirmação."],
+      ["A esclarecer", "Portugal em regime remoto. Horário e remuneração em aberto."]
+    ],
+    "verdict": "Alternativa com Node.js.",
+    "reason": "Perguntaria quanto trabalho em PHP e infraestrutura é preciso assumir desde o início."
+  },
+  "boi-7cc49d6079": {
+    "strengths": ["Experiência profissional com React e TypeScript."],
+    "checks": [
+      ["Experiência", "Python, FastAPI e IA em produção estão por demonstrar."],
+      ["A esclarecer", "Aceitam vínculo permanente ou prestação de serviços em Portugal."]
+    ],
+    "verdict": "Exige autonomia em Python.",
+    "reason": "A abertura ao tipo de contrato é útil, mas a autonomia no backend é o fator decisivo."
+  },
+  "ace-frontend-react-typescript": {
+    "strengths": ["React e TypeScript em contexto profissional e Next.js em projeto."],
+    "checks": [
+      ["Experiência", "Falta demonstrar três anos de React em produção."],
+      ["A esclarecer", "A janela exata das quatro horas de sobreposição não foi publicada."]
+    ],
+    "verdict": "Confirma o horário.",
+    "reason": "Confirma a hora de início em Portugal antes de contar com a compatibilidade do horário."
+  },
+  "remotepeople-5079428101": {
+    "strengths": ["React e TypeScript em contexto profissional e conhecimentos de CSS."],
+    "checks": [
+      [
+        "Experiência",
+        "Os três anos em ambas as vertentes e a prática de Java ou Python estão por validar."
+      ],
+      ["A esclarecer", "O anúncio abrange EMEA. País de contratação e horário por confirmar."]
+    ],
+    "verdict": "Há duas vias de backend.",
+    "reason": "A experiência com Node.js não substitui automaticamente as alternativas de backend indicadas."
+  },
+  "gaming1-1022": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e familiaridade com React Native."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "O ponto a demonstrar é a gestão de estado assíncrono em aplicações grandes."
+      ],
+      ["A esclarecer", "Em Lisboa com até metade do trabalho à distância."]
+    ],
+    "verdict": "Boa base técnica em frontend.",
+    "reason": "Se a deslocação for viável, escolhe um exemplo de gestão de dados assíncronos e respetivos testes."
+  },
+  "bunch-a33ff608": {
+    "strengths": [
+      "Experiência profissional em React, TypeScript, Svelte e SvelteKit e contacto com NestJS em teste."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "O mínimo de cinco anos refere-se ao nível sénior. É preciso confirmar qual o nível disponível."
+      ],
+      [
+        "A esclarecer",
+        "Trabalho remoto em Portugal, com viagens a Berlim em média uma vez por trimestre."
+      ]
+    ],
+    "verdict": "A experiência com SvelteKit é útil.",
+    "reason": "Perguntaria se aceitam um perfil intermédio e qual é o peso de backend no dia a dia."
+  },
+  "datasmart-frontend-js": {
+    "strengths": ["React e TypeScript profissionais e conhecimentos de Git."],
+    "checks": [
+      ["Experiência", "Os dois mínimos de experiência publicados são diferentes."],
+      ["A esclarecer", "Há quatro cidades possíveis. Falta a frequência presencial."]
+    ],
+    "verdict": "Os requisitos de experiência divergem.",
+    "reason": "Esclarece qual dos mínimos se aplica e qual seria a tua base."
+  },
+  "ytech-4492626227": {
+    "strengths": ["Experiência profissional de React e TypeScript."],
+    "checks": [
+      ["Experiência", "É necessário demonstrar três anos profissionais de frontend."],
+      [
+        "A esclarecer",
+        "A publicação indica Lisboa e exige residência em Portugal. Regime não publicado."
+      ]
+    ],
+    "verdict": "Falta saber o regime.",
+    "reason": "Esclarece se admitem trabalho remoto e qual a frequência de presença."
+  },
+  "pictet-4495975759": {
+    "strengths": ["Experiência de desenvolvimento de interfaces em React e TypeScript."],
+    "checks": [
+      [
+        "Experiência",
+        "Faltam comprovar a licenciatura, os anos e a visualização de dados complexos."
+      ],
+      ["A esclarecer", "Lisboa, com algumas viagens. Regime por confirmar."]
+    ],
+    "verdict": "Há requisitos académicos específicos.",
+    "reason": "Verifica a formação e a modalidade de trabalho antes de preparar exemplos de interfaces com muitos dados."
+  },
+  "searchapi-597a1f05": {
+    "strengths": ["Conhecimento de Tailwind CSS e familiaridade com Figma."],
+    "checks": [
+      ["Experiência", "O anúncio pede experiência forte na combinação de engenharia e design."],
+      ["A esclarecer", "Portugal incluído no regime remoto. Hora de início por confirmar."]
+    ],
+    "verdict": "O design tem peso próprio.",
+    "reason": "Avalia se tens exemplos de design de painéis e renderização no servidor fora do ecossistema React."
+  },
+  "trading212-bd9e8f64": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e familiaridade com React Native."
+    ],
+    "checks": [
+      ["Experiência", "Nível intermédio. Autonomia em aplicações móveis por comprovar."],
+      ["A esclarecer", "Presença em Sófia. Frequência não confirmada."]
+    ],
+    "verdict": "A localização é determinante.",
+    "reason": "Compara com a vaga júnior apenas se a localização for viável."
+  },
+  "imaginarycloud-8897208": {
+    "strengths": ["React e TypeScript profissionais e uso de Node.js no trabalho."],
+    "checks": [
+      ["Experiência", "O nível sénior, os cinco anos e a formação académica exigem validação."],
+      ["A esclarecer", "A publicação indica regime totalmente remoto com base em Portugal."]
+    ],
+    "verdict": "Acima do nível procurado.",
+    "reason": "A lista de ferramentas descreve o ambiente da empresa. O mínimo de experiência é o obstáculo mais claro."
+  },
+  "clearops-2890612": {
+    "strengths": ["Experiência profissional em React e TypeScript."],
+    "checks": [
+      ["Experiência", "Faltam comprovar cinco anos em full-stack e os requisitos de backend."],
+      ["A esclarecer", "Permanente a tempo inteiro, remoto em Portugal."]
+    ],
+    "verdict": "Exigência alta no backend.",
+    "reason": "O peso de Java ou Kotlin e Python torna esta uma opção distante do teu foco atual."
+  },
+  "brainco-d8b1b928": {
+    "strengths": [
+      "Experiência em React e TypeScript e participação em reuniões com clientes internacionais."
+    ],
+    "checks": [
+      ["Experiência", "É preciso demonstrar dois anos e entrega de soluções de IA a clientes."],
+      ["A esclarecer", "Só estão indicados Abu Dhabi, Dubai e Doha em regime híbrido."]
+    ],
+    "verdict": "Exige mudança de país.",
+    "reason": "Só faria sentido com disponibilidade para mudar de país e exemplos de IA entregue a clientes."
+  },
+  "act-c49f40ea": {
+    "strengths": ["Uso de Node.js no trabalho e de Next.js em projeto."],
+    "checks": [
+      ["Experiência", "Faltam exemplos de agentes e RAG em produção."],
+      ["A esclarecer", "Portugal remoto. Horário e remuneração em aberto."]
+    ],
+    "verdict": "O principal desafio está nos sistemas de IA.",
+    "reason": "Dentro da Act, a vaga de frontend está mais próxima do teu percurso."
+  },
+  "carwow-e5dfb8cd": {
+    "strengths": ["Experiência com produto automóvel e utilização de JavaScript."],
+    "checks": [
+      ["Experiência", "Falta avaliar a experiência de engenharia esperada no nível SDE 3."],
+      ["A esclarecer", "Portugal incluído no regime remoto. Horário por confirmar."]
+    ],
+    "verdict": "O domínio do produto é relevante.",
+    "reason": "O conhecimento de produto automóvel pode ajudar se quiseres passar para uma função menos centrada em React."
+  },
+  "alongside-d0474ae211": {
+    "strengths": ["React e Node.js em contexto profissional e Next.js em projeto."],
+    "checks": [
+      ["Obrigatório", "É preciso confirmar o grau superior e os critérios do IEFP."],
+      ["A esclarecer", "Presença no Porto com frequência por confirmar."]
+    ],
+    "verdict": "A elegibilidade é decisiva.",
+    "reason": "Verifica primeiro se cumpres os critérios de acesso ao programa."
+  },
+  "bjak-92fe422f": {
+    "strengths": ["Experiência em React e produto, com Next.js em projeto."],
+    "checks": [
+      [
+        "Experiência",
+        "Falta confirmar a profundidade de backend esperada. Não foi indicado um mínimo de anos."
+      ],
+      ["A esclarecer", "Remoto em Portugal. Salário e horário por confirmar."]
+    ],
+    "verdict": "Bom ponto de partida em frontend.",
+    "reason": "Um exemplo de produto entregue, incluindo o tratamento de erros de API, ajudaria a demonstrar autonomia."
+  },
+  "riseup-743999960668235": {
+    "strengths": ["Experiência profissional com React e Svelte, ambos aceites."],
+    "checks": [
+      ["Experiência", "É preciso demonstrar PHP em produção com um dos frameworks pedidos."],
+      [
+        "A esclarecer",
+        "A empresa admite trabalho remoto sem especificar a frequência presencial em Lisboa."
+      ]
+    ],
+    "verdict": "O backend é o principal obstáculo.",
+    "reason": "A afinidade com Svelte é útil, mas a experiência em PHP é obrigatória."
+  },
+  "featurebase-product-engineer": {
+    "strengths": [
+      "Experiência com TypeScript e Node.js, Next.js em projeto e conhecimento de Tailwind CSS."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Os três anos numa stack semelhante e a prática de MongoDB e Redis estão por confirmar."
+      ],
+      ["A esclarecer", "Regime remoto flexível. A oferta depende da localização."]
+    ],
+    "verdict": "Bom cruzamento entre produto e frontend.",
+    "reason": "Dá prioridade a um projeto que tenhas acompanhado desde a primeira decisão até à utilização real."
+  },
+  "amass-frontend-portugal-12m": {
+    "strengths": ["React e TypeScript profissionais e experiência em interfaces de CRM."],
+    "checks": [
+      ["Experiência", "O anúncio valoriza evidência de trabalho comercial em produção."],
+      ["A esclarecer", "Remoto em Portugal por 12 meses. Valor e horário por confirmar."]
+    ],
+    "verdict": "Confirma se ainda aceitam candidaturas.",
+    "reason": "O trabalho com painéis de dados aproxima-se da tua experiência. Antes de preparar exemplos, verifica se o projeto continua disponível."
+  },
+  "profidata-8150279": {
+    "strengths": ["Experiência com React, TypeScript e Node.js e conhecimentos de Tailwind CSS."],
+    "checks": [
+      [
+        "Experiência",
+        "Faltam confirmar três anos e exemplos num projeto TypeScript de grande dimensão."
+      ],
+      ["A esclarecer", "80–100% é a carga de trabalho. Dias presenciais por confirmar."]
+    ],
+    "verdict": "Foco técnico alinhado.",
+    "reason": "Confirma a base em Porto Salvo e mostra como organizaste componentes para lidar com dados dinâmicos."
+  },
+  "seltime-69c6116ed2fc931ef643": {
+    "strengths": ["React e Node.js no trabalho, Next.js em projeto e conhecimentos de Git."],
+    "checks": [
+      ["Experiência", "Falta comprovar o período de experiência full-stack."],
+      [
+        "A esclarecer",
+        "O regime é remoto. Não há confirmação de residência em Portugal ou de trabalho em inglês."
+      ]
+    ],
+    "verdict": "Acesso a partir de Portugal em aberto.",
+    "reason": "Confirma primeiro os países aceites e o idioma da equipa."
+  },
+  "panel-b8f8162e82689353c346": {
+    "strengths": ["React e Node.js são alternativas aceites nas duas vertentes."],
+    "checks": [
+      ["Experiência", "Faltam validar os anos de trabalho full-stack e a experiência em NoSQL."],
+      ["A esclarecer", "Exige residência em Espanha, espanhol e três dias presenciais em Valência."]
+    ],
+    "verdict": "Não cumpre as preferências atuais.",
+    "reason": "Só faria sentido com mudança de residência e domínio do espanhol."
+  },
+  "invoin-2a2d1286f2c3d30a0e40": {
+    "strengths": ["React e Node.js em contexto profissional e familiaridade com JavaScript."],
+    "checks": [
+      ["Experiência", "É preciso demonstrar experiência e validar a equivalência da formação."],
+      ["A esclarecer", "Só um dia de trabalho remoto. Exige residência na província de Madrid."]
+    ],
+    "verdict": "Exige mudança para Madrid.",
+    "reason": "Esta vaga implicaria mudar de residência para trabalhar em Alcobendas."
+  },
+  "techrivo-full-stack-react-node": {
+    "strengths": [
+      "Experiência com React, TypeScript e Node.js em contexto profissional e conhecimentos de CSS."
+    ],
+    "checks": [
+      ["Experiência", "Falta demonstrar prática com Express e Mongoose."],
+      ["A esclarecer", "Peso do backend, horário e remuneração."]
+    ],
+    "verdict": "Abertura por reconfirmar.",
+    "reason": "Confirma se a empresa ainda procura este perfil antes de preparar a candidatura."
+  },
+  "hivex-qx8w4x6y": {
+    "strengths": [
+      "Experiência em React, TypeScript e Node.js e contacto com NestJS e MySQL numa aplicação de teste."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Os três anos de experiência full-stack com esta combinação de tecnologias não estão demonstrados."
+      ],
+      ["A esclarecer", "Autonomia em NestJS e Redux, nível de inglês e hora de início em Portugal."]
+    ],
+    "verdict": "O principal obstáculo é a experiência full-stack.",
+    "reason": "A flexibilidade é útil. Confirmaria primeiro se a experiência em serviços Node.js corresponde ao nível que a equipa procura."
+  },
+  "present-technologies-258778": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript, conhecimentos de CSS e Git e familiaridade com Jest."
+    ],
+    "checks": [
+      ["Experiência", "Os três anos de frontend profissional com React precisam de confirmação."],
+      ["A esclarecer", "Frequência de presença em Coimbra."]
+    ],
+    "verdict": "O foco em React é uma vantagem.",
+    "reason": "Se conseguires demonstrar os três anos em React, vale a pena esclarecer os dias em Coimbra. Um exemplo de componentes reutilizáveis com testes seria útil."
+  },
+  "volkswagen-group-services-28979": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript e contacto com produto automóvel."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Os cinco anos mínimos excedem o nível procurado. Falta comprovar experiência em arquitetura e serviços AWS."
+      ],
+      ["A esclarecer", "Experiência com autenticação e AWS e presença em Lisboa."]
+    ],
+    "verdict": "Acima do nível procurado.",
+    "reason": "O contexto automóvel é relevante, mas a autonomia técnica e o nível de experiência tornam esta vaga mais exigente do que o título sugere."
+  },
+  "volkswagen-group-services-26395": {
+    "strengths": [
+      "Experiência em TypeScript e React, o framework de frontend preferido, e conhecimento do setor automóvel."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Nível intermédio sem mínimo de anos publicado. Falta demonstrar experiência em sistemas distribuídos."
+      ],
+      ["A esclarecer", "Prática com Java ou Kotlin e disponibilidade para ir a Lisboa."]
+    ],
+    "verdict": "Avalia primeiro a componente de backend.",
+    "reason": "O produto aproxima-se do teu percurso. A principal questão é se tens a experiência necessária com serviços e eventos no backend."
+  },
+  "dewarmte-4d7959fe": {
+    "strengths": ["React e TypeScript em contexto profissional e Next.js em projeto."],
+    "checks": [
+      ["Experiência", "Falta perceber a experiência esperada em Django."],
+      ["A esclarecer", "A presença nos Países Baixos e o idioma de trabalho estão por esclarecer."]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "Se a localização for viável, confirma a frequência das tarefas de backend antes de avançar."
+  },
+  "thoughtlabs-react-next": {
+    "strengths": ["React e TypeScript profissionais, Next.js em projeto e conhecimentos de CSS."],
+    "checks": [
+      ["Experiência", "Os quatro anos com React em produção ainda não estão demonstrados."],
+      ["A esclarecer", "É necessário trabalhar em Bruxelas parte da semana."]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "Dá prioridade a esta vaga apenas se puderes demonstrar o tempo exigido em produção e assegurar a presença em Bruxelas."
+  },
+  "azeti-2933822": {
+    "strengths": ["React e TypeScript em contexto profissional e conhecimentos de Git."],
+    "checks": [
+      [
+        "Experiência",
+        "É preciso comprovar três anos de experiência específica e prática de testes."
+      ],
+      ["A esclarecer", "O anúncio exige residência na Alemanha."]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "Só faria sentido com mudança para a Alemanha. A possibilidade de trabalho remoto está limitada pela residência."
+  },
+  "iolabs-fullstack": {
+    "strengths": ["React e TypeScript profissionais correspondem à componente de interface."],
+    "checks": [
+      ["Experiência", "Não está demonstrado o domínio pedido de C#, .NET, Entity Framework e SQL."],
+      ["A esclarecer", "A empresa admite trabalho a partir de qualquer país e horário flexível."]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "A componente .NET pesa na decisão. Só avançaria com exemplos concretos desse trabalho."
+  },
+  "ddb-spain-5469700008": {
+    "strengths": ["O foco inicial é React e TypeScript, ambos com experiência profissional."],
+    "checks": [
+      ["Experiência", "Confirma a duração dos projetos profissionais em React."],
+      [
+        "A esclarecer",
+        "O número de dias em Barcelona e a possibilidade de trabalhar em inglês ficam por confirmar."
+      ]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "Há margem para desenvolver competências de backend. Esclarece primeiro o idioma e as deslocações."
+  },
+  "amass-3085767": {
+    "strengths": ["React e TypeScript profissionais e experiência de interfaces com dados de CRM."],
+    "checks": [
+      ["Experiência", "Falta demonstrar prática de AWS e contacto com serviços em Java ou Kotlin."],
+      [
+        "A esclarecer",
+        "A descrição pede um dia no Porto por semana e viagens ocasionais ao Reino Unido. O cabeçalho indica apenas 20% de trabalho remoto."
+      ]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "Confirma a frequência no escritório antes de contar com quatro dias remotos. O projeto começa em janeiro de 2027."
+  },
+  "hivex-LR46YR6X": {
+    "strengths": ["React, TypeScript e Node.js no trabalho e conhecimentos de Git e CSS."],
+    "checks": [
+      [
+        "Experiência",
+        "Os dois anos pedidos são de desenvolvimento full-stack. A duração dessa experiência está por demonstrar."
+      ],
+      [
+        "A esclarecer",
+        "Trabalho remoto mundial, com horário flexível. O cliente e a contratação em Portugal estão por esclarecer."
+      ]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "O ponto decisivo é demonstrar o trabalho de frontend e de backend no mesmo projeto."
+  },
+  "hivex-QW986836": {
+    "strengths": ["Experiência profissional em React e TypeScript e conhecimentos de CSS e Git."],
+    "checks": [
+      ["Experiência", "Confirma três anos focados em React e experiência na gestão de estado."],
+      [
+        "A esclarecer",
+        "O horário é flexível. O cliente e o contrato para residentes em Portugal não foram identificados."
+      ]
+    ],
+    "verdict": "Avalia o ponto decisivo.",
+    "reason": "Um exemplo de gestão de estado numa interface complexa ajuda a avaliar o encaixe. Confirma o contrato antes de avançar."
+  },
+  "border-innovation-4502532119": {
+    "strengths": [
+      "TypeScript e Node.js no trabalho e contacto com NestJS, TypeORM e Jest em teste."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "O nível júnior admite projetos entregues como alternativa ao curso. Falta comprovar o uso de agentes em projetos."
+      ],
+      ["A esclarecer", "Modelo híbrido em Lisboa. A frequência de presença não foi indicada."]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "A mentoria é interessante se quiseres passar de React para Angular. Convém conseguir explicar decisões e detetar erros em código gerado."
+  },
+  "hometree-5059884101": {
+    "strengths": [
+      "React e TypeScript em contexto profissional, Next.js em projeto e conhecimentos de Git."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "A equipa aceita experiência concentrada numa das áreas. Convém identificar um projeto entregue com pelo menos um ano de prática relevante."
+      ],
+      [
+        "A esclarecer",
+        "A possibilidade de trabalho remoto refere-se ao Reino Unido. A presença em Londres precisa de confirmação."
+      ]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "É a mais acessível das duas funções da Hometree para desenvolver competências de backend. Primeiro esclarece as condições de trabalho no Reino Unido."
+  },
+  "hometree-5059909101": {
+    "strengths": ["React, TypeScript e Node.js profissionais e Next.js em projeto."],
+    "checks": [
+      [
+        "Experiência",
+        "Falta demonstrar três anos de entrega de aplicações completas, incluindo serviços de backend."
+      ],
+      [
+        "A esclarecer",
+        "O trabalho remoto está limitado ao Reino Unido e o anúncio refere dois dias em Londres."
+      ]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "A função júnior parece mais próxima do perfil. Para esta, seriam importantes exemplos de decisões autónomas em backend."
+  },
+  "qualio-8204705003": {
+    "strengths": [
+      "A equipa usa React, TypeScript e Node.js e admite percursos noutras linguagens."
+    ],
+    "checks": [
+      ["Experiência", "Há que comprovar três anos profissionais e experiência suficiente com AWS."],
+      [
+        "A esclarecer",
+        "A vaga exige trabalhar a partir da Irlanda. Não há indicação de apoio ao visto."
+      ]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "Só vale a pena aprofundar se a base na Irlanda for viável e conseguires demonstrar autonomia em serviços de cloud."
+  },
+  "sandbox-interactive-8759334": {
+    "strengths": [
+      "A componente de interfaces coincide com a experiência em React e TypeScript e com os conhecimentos de CSS."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Além da duração pedida nas duas áreas, falta comprovar experiência prática com Java e Spring Boot."
+      ],
+      ["A esclarecer", "É uma função híbrida em Berlim. Falta confirmar a frequência de presença."]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "O trabalho de interface é relevante, mas a exigência de Java e Spring Boot pesa mais do que a familiaridade com outras ferramentas."
+  },
+  "entangl-r7ad2cB": {
+    "strengths": [
+      "A experiência em interfaces de produto e Node.js é relevante para o trabalho transversal. As tecnologias da equipa não estão publicadas."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "O nível admite recém-graduados. Convém mostrar um produto entregue e explicar a contribuição pessoal."
+      ],
+      [
+        "A esclarecer",
+        "A base é Singapura. A indicação sobre vistos dos EUA não esclarece a autorização de trabalho local."
+      ]
+    ],
+    "verdict": "O nível é acessível, a autonomia é elevada.",
+    "reason": "O nível permite uma conversa exploratória. Antes de investir na prova, confirma o regime, o apoio ao visto e a tecnologia usada no dia a dia."
+  },
+  "mindfi-NW3k5c1": {
+    "strengths": [
+      "React e TypeScript profissionais e Next.js em projeto correspondem à componente de interface."
+    ],
+    "checks": [
+      ["Experiência", "Faltam comprovar três anos full-stack e prática de Python e Flask."],
+      [
+        "A esclarecer",
+        "Singapura é uma das bases permitidas para trabalho remoto. Portugal não está incluído."
+      ]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "É uma opção se a mudança para Singapura for viável e conseguires demonstrar experiência relevante em Python."
+  },
+  "ziina-fba4d650": {
+    "strengths": [
+      "O trabalho no CRM aproxima-se das ferramentas internas da Ziina. React, TypeScript e Node.js também fazem parte do percurso profissional."
+    ],
+    "checks": [
+      [
+        "Experiência",
+        "Há que comprovar quatro anos full-stack e domínio de NestJS e de bases de dados relacionais."
+      ],
+      ["A esclarecer", "A presença no Dubai exige mudança. O apoio ao visto está por confirmar."]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "O paralelo com o CRM é um bom ponto de partida. A decisão depende sobretudo da profundidade exigida em backend e da mudança."
+  },
+  "analog-14ed4069": {
+    "strengths": [
+      "React é a opção preferida e tens experiência profissional nessa tecnologia e em TypeScript, além de conhecimentos de CSS e Git."
+    ],
+    "checks": [
+      ["Experiência", "O mínimo de seis anos de frontend excede a experiência demonstrada."],
+      [
+        "A esclarecer",
+        "É necessário trabalhar presencialmente em Abu Dhabi. O apoio ao visto não está indicado."
+      ]
+    ],
+    "verdict": "Antes de avançar.",
+    "reason": "O requisito de senioridade torna esta uma opção de menor prioridade, mesmo havendo disponibilidade para mudar de país."
+  },
+  "runna-4a3eaa39": {
+    "strengths": ["React e TypeScript profissionais, com experiência adicional em Node.js."],
+    "checks": [
+      [
+        "Experiência",
+        "Apesar do mínimo de dois anos full-stack, a vaga é sénior. É preciso demonstrar resultados em produto e conversão."
+      ],
+      [
+        "A esclarecer",
+        "Presença habitual de três dias por semana em Vauxhall. Não há confirmação de patrocínio de visto."
+      ]
+    ],
+    "verdict": "Pondera a presença no escritório.",
+    "reason": "Daria prioridade a esta vaga se tiveres um exemplo concreto de melhoria de um percurso de utilizador, com resultados medidos."
+  },
+  "ark47-react-8607727": {
+    "strengths": [
+      "Experiência profissional com React e TypeScript na web.",
+      "Desenvolvimento de interfaces para um cliente real num projeto do setor automóvel."
+    ],
+    "checks": [
+      [
+        "Requisito",
+        "Documentar 3 anos de React e TypeScript na web e apresentar exemplos de trabalho."
+      ],
+      ["Preferência", "Experiência com interfaces da direita para a esquerda por confirmar."]
+    ],
+    "verdict": "A mais próxima das duas funções em Riade.",
+    "reason": "Começaria por reunir um exemplo de interface em produção e outro de integração com uma API. O exercício ao vivo pode exigir explicar as decisões de implementação."
+  },
+  "ark47-native-8610601": {
+    "strengths": [
+      "Trabalho com React Native em duas equipas.",
+      "Experiência profissional em TypeScript."
+    ],
+    "checks": [
+      ["Requisito", "Confirmar 3 anos de desenvolvimento móvel em React Native."],
+      [
+        "Publicação",
+        "Distinguir desenvolvimento da aplicação de experiência a publicar nas duas lojas."
+      ]
+    ],
+    "verdict": "A experiência de lançamento é decisiva.",
+    "reason": "Se o envio para as lojas ficou a cargo de outros colegas, daria prioridade à vaga web da mesma empresa."
+  },
+  "nemuru-timup-93458584": {
+    "strengths": [
+      "React e TypeScript em contexto profissional e Next.js em projeto.",
+      "Entrega de um produto a um cliente do setor automóvel com SvelteKit."
+    ],
+    "checks": [
+      [
+        "Requisito",
+        "Demonstrar a duração da experiência e domínio de testes, arquitetura e CI/CD."
+      ],
+      ["A esclarecer", "Inglês fluente com clientes e dias presenciais em Barcelona."]
+    ],
+    "verdict": "Um bom caso para mostrar decisões de produto.",
+    "reason": "Usaria o projeto com cliente real para explicar uma decisão de interface e como validaste a entrega. PHP e Symfony são opcionais."
+  },
+  "scandiscript-fullstack-react-climate-tech": {
+    "strengths": [
+      "Experiência profissional com React, TypeScript e React Native.",
+      "Utilização de Node.js em produção."
+    ],
+    "checks": [
+      ["Experiência", "Comprovar a profundidade em React Native e integração com serviços."],
+      ["A esclarecer", "País de contratação, idioma da equipa e período da remuneração."]
+    ],
+    "verdict": "O peso do trabalho móvel faz a diferença.",
+    "reason": "Perguntaria quanto do trabalho é em React Native e quem assume a manutenção dos serviços. Isso ajuda a perceber se o foco continua a ser a interface."
+  },
+  "lightdash-5HFvO5EmG": {
+    "strengths": [
+      "React e TypeScript no trabalho e utilização de Node.js em produção.",
+      "Contacto com um cliente real num projeto do setor automóvel."
+    ],
+    "checks": [
+      ["Por confirmar", "Se o processo remoto no YC continua disponível para Portugal."],
+      [
+        "Experiência",
+        "Mostrar uma funcionalidade entregue de ponta a ponta, incluindo testes e publicação."
+      ]
+    ],
+    "verdict": "Confirmaria primeiro a localização.",
+    "reason": "Se o recrutamento remoto estiver ativo, vale a pena apresentar um fluxo de dados completo, da consulta SQL à interface."
+  }
+}

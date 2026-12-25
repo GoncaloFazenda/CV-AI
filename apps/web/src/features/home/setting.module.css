@@ -1,0 +1,132 @@
+.setting {
+  --halo: #8bffd9;
+  --ring: clamp(0, var(--detail) * 1.6 - 0.34 - var(--record) * 1.55, 1);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.setting[data-tone='low'] {
+  --halo: #ffb1a2;
+}
+.setting[data-tone='mid'] {
+  --halo: #ffd481;
+}
+:global([data-ui-neutral='true']) .setting {
+  --halo: #e2edff;
+}
+.setting[data-tone='empty'] .corona {
+  display: none;
+}
+.gauge {
+  position: absolute;
+  inset: -45% -50% -4%;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 7%,
+    black calc(100% - 130px),
+    transparent calc(100% - 72px)
+  );
+}
+.corona {
+  width: min(77%, 682px);
+  aspect-ratio: 1;
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  color: var(--halo);
+  translate: -50% -50%;
+  transform: scale(calc(0.72 + var(--ring) * 0.28)) rotate(calc((var(--ring) - 1) * 55deg));
+  opacity: var(--ring);
+}
+:global([data-guided]:not([data-away])) .corona {
+  will-change: transform;
+}
+.corona svg {
+  width: 100%;
+  overflow: visible;
+}
+.arc,
+.haze {
+  transform-origin: center;
+  transform: rotate(-90deg);
+  stroke-dasharray: 1;
+  stroke-linecap: round;
+  stroke-dashoffset: calc(1 - var(--portion) * var(--ring));
+}
+.haze {
+  filter: blur(11px);
+  opacity: 0.63;
+}
+.head {
+  transform-origin: center;
+  transform: rotate(calc(var(--portion) * var(--ring) * 360deg));
+  filter: drop-shadow(0 0 5px currentColor);
+}
+.daybreak {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 185%;
+  height: 180%;
+  opacity: var(--record);
+  background:
+    radial-gradient(ellipse at 60% 51%, #9260fa34 3%, #745ebd38 28%, transparent 57%),
+    radial-gradient(ellipse at 37% 67%, #ffb18d30 1%, transparent 47%);
+}
+.light {
+  position: absolute;
+  width: clamp(1430px, 130vw, 2400px);
+  top: 50%;
+  left: 48%;
+  translate: -71% -50%;
+  stroke: #d4cbff;
+  filter: drop-shadow(0 0 6px #b187ff);
+  mask-image: radial-gradient(ellipse at 68% 50%, #000 19%, transparent 68%);
+  opacity: calc(0.74 * var(--record));
+}
+.light path {
+  stroke-dasharray: 1;
+  stroke-width: 1.55;
+  stroke-dashoffset: calc(1 - var(--record) * 0.86 - var(--progress) * 0.07);
+}
+.light path:last-child {
+  opacity: 0.42;
+  stroke-width: 1;
+}
+:global([data-seeking]) :is(.corona, .arc, .haze, .head, .daybreak, .light, .light path) {
+  transition:
+    transform 0.65s var(--ui-ease),
+    opacity 0.38s,
+    stroke-dashoffset 0.73s var(--ui-ease);
+}
+@media (max-width: 900px) {
+  .gauge {
+    mask-image: linear-gradient(to bottom, transparent 30%, black 35%, black 82%, transparent 90%);
+  }
+  .corona {
+    width: 71%;
+  }
+  .light {
+    width: 1200px;
+  }
+}
+@media (max-width: 500px) {
+  .corona {
+    width: 72.5%;
+    top: 61%;
+  }
+  .corona svg {
+    transform: scaleX(0.88);
+  }
+  .light {
+    width: 1000px;
+  }
+}
+@media (forced-colors: active), (prefers-contrast: more) {
+  .setting {
+    display: none;
+  }
+}

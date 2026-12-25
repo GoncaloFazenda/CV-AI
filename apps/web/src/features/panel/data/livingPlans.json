@@ -1,0 +1,221 @@
+{
+  "ark47-react-8607727": {
+    "cities": ["ruh"],
+    "tax": "sa",
+    "annual": [180000, 264000],
+    "note": "Cenário para um trabalhador português com residência fiscal apenas na Arábia Saudita. Pressupõe o pagamento integral em dinheiro, já com subsídios, e seguro de saúde da empresa. Confirma a composição do pacote, os descontos contratuais e a tua situação fiscal em Portugal antes de contar com esta poupança."
+  },
+  "ark47-native-8610601": {
+    "cities": ["ruh"],
+    "tax": "sa",
+    "annual": [180000, 264000],
+    "note": "Cenário para um trabalhador português com residência fiscal apenas na Arábia Saudita. Pressupõe o pagamento integral em dinheiro, já com subsídios, e seguro de saúde da empresa. Confirma a composição do pacote, os descontos contratuais e a tua situação fiscal em Portugal antes de contar com esta poupança."
+  },
+  "nemuru-timup-93458584": {
+    "cities": ["bcn"],
+    "note": "A Timup indica 45 000–50 000 € sem esclarecer o período ou se o valor é bruto ou líquido. Até haver confirmação, os valores abaixo mostram quanto precisas de receber por mês para cobrir as despesas em Barcelona."
+  },
+  "act-digital-4502987315": {
+    "cities": ["lis"]
+  },
+  "sosafe-iam-79785e29": {
+    "cities": ["lis"]
+  },
+  "musixmatch-c372f5da-da29-4ab8-9f4d-c4124734807e": {
+    "cities": ["bol"],
+    "note": "Cenário de residência em Bolonha. Falta confirmar se é possível trabalhar de Portugal, a presença exigida e a remuneração."
+  },
+  "ytech-4502520056": {
+    "cities": ["lis"]
+  },
+  "peekmed-fullstack-260830": {
+    "cities": ["bra"]
+  },
+  "transperfect-frontend-vuejs-lisbon-1": {
+    "cities": ["lis"]
+  },
+  "freeday-frontend-developer-2": {
+    "cities": ["rot"],
+    "tax": "nl",
+    "annual": [51000, 71280],
+    "note": "Cenário de salário bruto anual. Não se descontou a pensão do plano da empresa nem se contou o apoio às viagens. O anúncio situa o escritório a cerca de cinco minutos da estação central."
+  },
+  "here-web-developer-85273": {
+    "cities": ["ams", "ein", "ber"],
+    "note": "O regime híbrido e a lista de escritórios precisam de confirmação. Berlim surge numa fonte secundária. Não há salário anunciado."
+  },
+  "koda-tech-react-4495173407": {
+    "cities": ["gen"]
+  },
+  "rock-estate-frontend-brussels": {
+    "cities": ["bru"]
+  },
+  "mendix-junior-f3e656f5-cb47-4c35-9e7a-00bce29c6a2d": {
+    "cities": ["rot"]
+  },
+  "powertalent-4c41b3f4": {
+    "cities": ["lis"]
+  },
+  "clearwatt-product-3": {
+    "cities": ["lon"],
+    "note": "A ClearWatt indica 40 000–65 000 £, sem explicitar o período. Falta a cadência para calcular o bruto mensal e a poupança."
+  },
+  "agileactors-1232a20c9e": {
+    "cities": ["ath"]
+  },
+  "mendix-frontend-c0de3331": {
+    "cities": ["rot"],
+    "tax": "nl",
+    "annual": [60000, 75000],
+    "note": "Cenário em que o intervalo anual é bruto. Não inclui incentivos nem descontos de pensão da empresa."
+  },
+  "quantco-56ca02ab": {
+    "cities": [],
+    "note": "Faltam a cidade de trabalho e o valor da remuneração. Sem a cidade, não há referência local para renda, transportes ou salário líquido necessário."
+  },
+  "itrtech-4483490160": {
+    "cities": ["por", "gai"],
+    "note": "11–14,28 € brutos por hora trabalhada, a recibos verdes ou por unipessoal. Faltam horas faturáveis, férias, enquadramento fiscal e contributivo. Confirma o escritório para os dois dias presenciais."
+  },
+  "wisepirates-frontend": {
+    "cities": [],
+    "note": "Faltam a cidade de trabalho e o valor da remuneração. Sem a cidade, não há referência local para renda, transportes ou salário líquido necessário."
+  },
+  "jumpseller-fullstack-2026": {
+    "cities": ["por"],
+    "tax": "pt",
+    "annual": [16800, 27600],
+    "note": "Cenário condicional no Porto. A vaga refere trabalho remoto e híbrido. Para simular, consideram-se 12 mensalidades brutas de 1 400 a 2 300 €. Confirma a base, o número de pagamentos e os subsídios antes de comparar."
+  },
+  "dev2grow-frontend-react-angular": {
+    "cities": ["lis", "set"]
+  },
+  "conkord-4488409233": {
+    "cities": ["lis", "por"]
+  },
+  "trading212-ba789615": {
+    "cities": ["sof"]
+  },
+  "cleo-fe1b064e": {
+    "cities": [],
+    "note": "Faltam a cidade de trabalho e o valor da remuneração. Sem a cidade, não há referência local para renda, transportes ou salário líquido necessário."
+  },
+  "finsolutia-7407649": {
+    "cities": ["lis"]
+  },
+  "finsolutia-7409297": {
+    "cities": ["lis"]
+  },
+  "gaming1-1022": {
+    "cities": ["lis"]
+  },
+  "datasmart-frontend-js": {
+    "cities": ["lis", "por", "coi", "bra"]
+  },
+  "ytech-4492626227": {
+    "cities": ["lis"],
+    "note": "Simulação apenas para o caso de ser preciso viver em Lisboa. A presença no escritório e a remuneração não estão confirmadas."
+  },
+  "pictet-4495975759": {
+    "cities": ["lis"],
+    "note": "Simulação apenas para o caso de ser preciso viver em Lisboa. A presença no escritório e a remuneração não estão confirmadas."
+  },
+  "trading212-bd9e8f64": {
+    "cities": ["sof"]
+  },
+  "brainco-d8b1b928": {
+    "cities": ["ad", "du", "doha"]
+  },
+  "alongside-d0474ae211": {
+    "cities": ["por"]
+  },
+  "riseup-743999960668235": {
+    "cities": ["lis"],
+    "note": "Simulação apenas para o caso de ser preciso viver em Lisboa. A presença no escritório e a remuneração não estão confirmadas."
+  },
+  "profidata-8150279": {
+    "cities": ["oei", "zur"]
+  },
+  "panel-b8f8162e82689353c346": {
+    "cities": ["val"],
+    "note": "O teto de 45 000 € brutos por ano equivale no máximo a 3 750 €/mês em 12 meses. Inclui variável. Sem o salário fixo não há uma sobra regular defensável."
+  },
+  "invoin-2a2d1286f2c3d30a0e40": {
+    "cities": ["alc"]
+  },
+  "present-technologies-258778": {
+    "cities": ["coi"],
+    "tax": "pt",
+    "annual": [30000, 55000],
+    "note": "O anúncio dá valores anuais sem dizer se são brutos. A simulação assume que são brutos."
+  },
+  "volkswagen-group-services-28979": {
+    "cities": ["lis"],
+    "tax": "pt",
+    "annual": [29505, 57225],
+    "note": "Intervalo bruto anual publicado. O equivalente mensal reparte o total por 12, independentemente do calendário de pagamentos."
+  },
+  "volkswagen-group-services-26395": {
+    "cities": ["lis"],
+    "tax": "pt",
+    "annual": [29505, 57225],
+    "note": "Intervalo bruto anual publicado. O equivalente mensal reparte o total por 12, independentemente do calendário de pagamentos."
+  },
+  "dewarmte-4d7959fe": {
+    "cities": ["haa", "utr"],
+    "tax": "nl",
+    "annual": [60000, 84000],
+    "note": "Base publicada de 5 000–7 000 € brutos por mês a tempo inteiro, projetada a 12 meses. Sem acrescentar subsídios ou bónus."
+  },
+  "thoughtlabs-react-next": {
+    "cities": ["bru"]
+  },
+  "azeti-2933822": {
+    "cities": ["ber"]
+  },
+  "ddb-spain-5469700008": {
+    "cities": ["bcn"]
+  },
+  "amass-3085767": {
+    "cities": ["por"],
+    "note": "35–40 €/h durante seis meses. Faltam horas faturáveis, férias e enquadramento fiscal. A frequência presencial é contraditória. Deslocações ao Reino Unido não incluídas."
+  },
+  "border-innovation-4502532119": {
+    "cities": ["lis"]
+  },
+  "hometree-5059884101": {
+    "cities": ["lon"],
+    "note": "Não há salário publicado. O anúncio refere trabalho remoto no Reino Unido e dois dias em Londres. Confirma a presença e o direito de trabalho no país."
+  },
+  "hometree-5059909101": {
+    "cities": ["lon"],
+    "note": "Não há salário publicado. O anúncio refere trabalho remoto no Reino Unido e dois dias em Londres. Confirma a presença e o direito de trabalho no país."
+  },
+  "sandbox-interactive-8759334": {
+    "cities": ["ber"]
+  },
+  "entangl-r7ad2cB": {
+    "cities": ["sg"],
+    "refs": ["ent"],
+    "note": "Cenário de mudança. A publicação da Entangl no LinkedIn confirma o período anual de $120K–$160K. A moeda continua ambígua. Participação no capital excluída e regime de trabalho por confirmar."
+  },
+  "mindfi-NW3k5c1": {
+    "cities": ["sg"],
+    "note": "Cenário de mudança para uma das bases permitidas para trabalho remoto. O intervalo $35K–$45K não explicita a moeda nem o período. Não se pressupõe trabalho presencial."
+  },
+  "ziina-fba4d650": {
+    "cities": ["du"],
+    "note": "Cenário de mudança para trabalho presencial. Não há salário indicado. Confirma o visto e a cobertura do seguro pela empresa."
+  },
+  "analog-14ed4069": {
+    "cities": ["ad"],
+    "note": "Cenário de mudança para trabalho presencial. Não há salário indicado. Confirma o visto e a cobertura do seguro pela empresa."
+  },
+  "runna-4a3eaa39": {
+    "cities": ["lon"],
+    "tax": "uk",
+    "annual": [70000, 85000],
+    "refs": ["tube", "runna", "hmrc26"],
+    "note": "Cenário de 70 000 a 85 000 £ brutos por ano. Mínimo a confirmar. O cabeçalho indica 70 mil £, mas o valor inicial no texto tem uma gralha. Não se contam ações. Em Vauxhall há ligação à linha Victoria e o anúncio prevê três dias no escritório."
+  }
+}

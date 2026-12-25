@@ -1,0 +1,17 @@
+.main {
+  width: min(92%, 1200px);
+  margin: clamp(18px, 3vh, 42px) auto 80px;
+}
+.main h1 {
+  font-size: clamp(2rem, 3vw, 2.55rem);
+  text-align: center;
+  letter-spacing: -0.048em;
+}
+.main > p {
+  color: var(--ui-muted);
+  font-size: 1rem;
+  max-width: 56ch;
+  margin: 10px auto 32px;
+  text-align: center;
+  text-wrap: balance;
+}

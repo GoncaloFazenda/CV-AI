@@ -1,0 +1,691 @@
+/* A luz atravessa o vidro. A cor da interface nunca filtra o papel de parede. */
+:is(#wallField, .edgeWall),
+.wallLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+:is(#wallField, .edgeWall) {
+  overflow: hidden;
+  isolation: isolate;
+  background: #090909;
+}
+.wallLayer {
+  background: var(--art);
+  opacity: 0;
+}
+[data-art='carbon'] {
+  --art:
+    radial-gradient(ellipse at 85% 0, #70819575, transparent 58%),
+    linear-gradient(135deg, #10263f, #5581a3 33%, #152133 34%, #06090e 58%, #463957);
+}
+[data-art='tide'] {
+  --art:
+    radial-gradient(
+      ellipse 96% 76% at 91% -8%,
+      #072238 8%,
+      #0b5b79 52%,
+      #44b9bd 60%,
+      #9adde4 60.25%,
+      #124c67 60.6%,
+      transparent 86%
+    ),
+    radial-gradient(
+      ellipse 96% 109% at -20% 3%,
+      #041425 22%,
+      #07676d 70%,
+      #57b9ab 77%,
+      #173b47 77.3%,
+      #0b293b 84%,
+      transparent 91%
+    ),
+    radial-gradient(
+      ellipse 90% 66% at 101% 115%,
+      #050e20 45%,
+      #096281 70%,
+      #256d8a 71%,
+      #041328 85%,
+      #061724
+    );
+}
+[data-art='iris'] {
+  --art:
+    radial-gradient(
+      ellipse 56% 110% at 108% -27%,
+      #100e36 26%,
+      #39368d 68%,
+      #6150c9 82%,
+      #a48bf7 88%,
+      #524cbe 88.4%,
+      transparent 98%
+    ),
+    radial-gradient(
+      ellipse 60% 82% at 13% 108%,
+      #0b0c1c 49%,
+      #49337f 72%,
+      #9261a2 78%,
+      #f0abce 78.25%,
+      #832e79 79%,
+      transparent 95%
+    ),
+    radial-gradient(ellipse at 13% -30%, #843c88, #342356 33%, #14162e 55%, #0c1026 77%, #372352);
+}
+[data-art='dusk'] {
+  --art:
+    radial-gradient(
+      ellipse 100% 72% at 78% 114%,
+      #0c1123 42%,
+      #552c47 68%,
+      #ac545c 82%,
+      #f08e72 89%,
+      #b0424e 89.4%,
+      transparent 97%
+    ),
+    radial-gradient(
+      ellipse 55% 130% at -3% 112%,
+      #190f26 48%,
+      #84363f 84%,
+      #c77d57 89%,
+      #eb9f78 90%,
+      #362034 90.4%,
+      transparent 94%
+    ),
+    linear-gradient(143deg, #321925, #25152a 28%, #0d1021 58%, #813f52 94%, #d18d6a);
+}
+:is(#wallField, .edgeWall) .wallpaper {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+}
+/* The homepage and the demo are different documents. The saved
+   wallpaper must be present even while the JS bundle is loading.
+   Once mounted, the panel controls the same layers with data-art. */
+:root[data-ui-backdrop='tide'] #wallField[data-shared]:not([data-art]) [data-art='tide'],
+:root[data-ui-backdrop='orchid'] #wallField[data-shared]:not([data-art]) [data-art='iris'],
+:root[data-ui-backdrop='amber'] #wallField[data-shared]:not([data-art]) [data-art='dusk'] {
+  opacity: 1;
+}
+:root:not([data-ui-backdrop-neutral='false']) #wallField[data-shared]:not([data-art]),
+#wallField:not([data-shared], [data-art]) {
+  filter: grayscale(1);
+}
+:root[data-ui-backdrop='graphite'][data-ui-backdrop-neutral='false']
+  #wallField[data-shared]:not([data-art])
+  .wallpaper,
+:is(#wallField, .edgeWall)[data-art='carbon'] .wallpaper {
+  opacity: 0.82;
+  mix-blend-mode: luminosity;
+}
+:is(#wallField, .edgeWall).monochrome[data-art='carbon'] .wallpaper {
+  opacity: 1;
+  mix-blend-mode: normal;
+}
+:is(#wallField, .edgeWall).monochrome,
+.monochrome .swatch {
+  filter: grayscale(1);
+}
+:root[data-ui-backdrop]:not([data-ui-backdrop='graphite'])
+  #wallField[data-shared]:not([data-art])
+  .wallpaper,
+:is(#wallField, .edgeWall)[data-art]:not([data-art='carbon']) .wallpaper {
+  opacity: 0;
+}
+:root[data-ui-backdrop]:not([data-ui-backdrop='graphite'])
+  #wallField[data-shared]:not([data-art])::after,
+:is(#wallField, .edgeWall)[data-art]:not([data-art='carbon'])::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(172deg, #0509193d, #08071519 52%, #03010b40);
+}
+:root[data-ui-backdrop='graphite'][data-ui-backdrop-neutral='false']
+  #wallField[data-shared]:not([data-art])::before,
+:is(#wallField, .edgeWall)[data-art='carbon']:not(.monochrome)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(149deg, #276c9e, #392764 70%, #3c7d91);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wallLayer,
+  .wallpaper {
+    transition: opacity 0.48s cubic-bezier(0.22, 0.62, 0.22, 1);
+  }
+  :is(#wallField, .edgeWall),
+  .swatch {
+    transition: filter 0.36s ease;
+  }
+}
+#appearanceButton .icon {
+  width: 22px;
+  height: 22px;
+  transition: rotate 0.48s var(--spring);
+}
+#appearanceButton[aria-expanded='true'] .icon {
+  rotate: 180deg;
+}
+#appearanceButton[aria-expanded='true'] {
+  background-color: #ffffff20;
+}
+#appearance {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  width: min(338px, 100vw - 24px);
+  max-height: calc(100dvh - var(--look-y, 80px) - 12px);
+  padding: 12px 19px 13px;
+  border: 1px solid #ffffff2d;
+  border-top-color: #ffffff55;
+  border-radius: 28px;
+  color: #fafafa;
+  background: linear-gradient(139deg, #ffffff15, transparent 46%, #ffffff04), #111217a6;
+  backdrop-filter: blur(32px) saturate(155%) brightness(0.74);
+  box-shadow:
+    0 18px 56px #0009,
+    inset 0 1px 2px #ffffff18,
+    inset 0 -2px 6px #ffffff09;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  transform-origin: top right;
+}
+.lookHead,
+.lookSwitch,
+#sceneChoice,
+#sceneOptions button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  gap: 10px;
+  justify-content: space-between;
+}
+#appearanceTitle {
+  font-size: 1.28rem;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.lookHead .round {
+  margin-right: -8px;
+  color: #dedee4;
+}
+.lookHead .round .icon {
+  width: 17px;
+}
+.lookSwitch {
+  font-size: 0.98rem;
+  min-height: 55px;
+  letter-spacing: -0.016em;
+  font-weight: 510;
+}
+.lookSwitch span {
+  position: relative;
+  width: 45px;
+  height: 27px;
+  border-radius: 22px;
+  background: #ffffff28;
+  flex-shrink: 0;
+  box-shadow:
+    inset 0 1px 3px #0003,
+    inset 0 0 0 1px #ffffff10;
+}
+.lookSwitch span:before {
+  content: '';
+  position: absolute;
+  inset: 3px auto auto 3px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #fafafa;
+  box-shadow: 0 1px 6px #0005;
+}
+.lookSwitch[aria-checked='true'] span {
+  background: #eee;
+}
+.lookSwitch[aria-checked='true'] span:before {
+  background: #202125;
+  transform: translateX(18px);
+}
+.lookWall {
+  margin: 4px 0 7px;
+  border-block: 1px solid #ffffff20;
+  padding: 14px 0 17px;
+}
+#sceneLabel {
+  display: block;
+  color: #ceced3;
+  font-size: 0.866rem;
+  margin-bottom: 8px;
+  font-weight: 550;
+}
+#sceneChoice,
+#sceneOptions button {
+  padding: 7px 12px 7px 8px;
+  min-height: 52px;
+  font-weight: 520;
+  font-size: 1rem;
+  border-radius: 17px;
+  justify-content: flex-start;
+}
+#sceneChoice {
+  background: #ffffff12;
+  box-shadow: inset 0 1px 1px #fff2;
+}
+#sceneChoice > .icon {
+  margin-left: auto;
+  width: 17px;
+}
+#sceneChoice[aria-expanded='true'] > .icon {
+  rotate: 180deg;
+}
+#sceneOptions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 8px;
+}
+#sceneOptions button {
+  min-width: 0;
+  font-size: 0.92rem;
+  gap: 7px;
+  padding: 7px;
+}
+#sceneOptions [aria-selected='true'] {
+  background: #ffffff1a;
+  box-shadow: inset 0 0 0 1px #ffffff61;
+}
+.swatch {
+  width: 49px;
+  flex: none;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--art);
+  box-shadow:
+    inset 0 0 0 1px #fff3,
+    0 2px 4px #0004;
+}
+#sceneOptions .swatch {
+  width: 36px;
+  height: 32px;
+}
+@media (hover: hover) and (pointer: fine) {
+  #sceneChoice:hover,
+  #sceneOptions button:hover,
+  .lookHead .round:hover {
+    background-color: #fff2;
+  }
+  .lookSwitch:hover span {
+    box-shadow: 0 0 0 4px #ffffff12;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #appearance button,
+  .lookSwitch span,
+  #sceneChoice > .icon {
+    transition:
+      background-color 0.19s ease,
+      rotate 0.32s var(--spring),
+      box-shadow 0.19s ease;
+  }
+  .lookSwitch span:before {
+    transition:
+      transform 0.32s cubic-bezier(0.19, 0.85, 0.23, 1.19),
+      background-color 0.2s ease;
+  }
+  #appearance:popover-open {
+    animation: lookIn 0.32s both;
+  }
+
+  @keyframes lookIn {
+    from {
+      opacity: 0;
+      clip-path: inset(0 0 77% 42% round 25px);
+      animation-timing-function: cubic-bezier(0.18, 0.75, 0.22, 1);
+    }
+    65% {
+      opacity: 1;
+      clip-path: inset(-8px -15px -15px -12px round 28px);
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(-55px round 28px);
+    }
+  }
+}
+@media (max-width: 520px) {
+  header .identity:has(.queryBox:not([hidden])) .environment {
+    display: none;
+  }
+}
+@media (max-width: 412px) {
+  header .tools {
+    gap: 3px;
+  }
+}
+@media (max-width: 374px) {
+  header:has(.queryBox:not([hidden])) {
+    gap: 3px;
+  }
+  header .identity:has(.queryBox:not([hidden])) #pagesButton > .icon {
+    display: none;
+  }
+  header .identity:has(.queryBox:not([hidden])) #pagesButton {
+    padding-inline: 0;
+  }
+  header .identity:has(.queryBox:not([hidden])) {
+    gap: 3px;
+  }
+  header .tools {
+    gap: 0;
+  }
+  header .queryShell #offerQuery {
+    padding-left: 6px;
+    padding-right: 2px;
+    font-size: 0.91rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #appearanceButton .icon {
+    transition: none;
+  }
+}
+
+/* Só a superfície recebe a luz da paisagem. Evitar filtrar os antepassados
+   dos vidros, pois isso interrompe o desfoque do plano de fundo. */
+:root[data-ui-neutral='true']
+  #wallField[data-shared]:not([data-art])
+  ~ .app
+  :is(#activityButton, #appearanceButton, #showCv, #preferencesNav)
+  .icon {
+  color: inherit;
+}
+body:not(.monoUI) #activityButton .icon {
+  color: #c7d8f6;
+}
+body:not(.monoUI) #appearanceButton .icon {
+  color: #dacffc;
+}
+body:not(.monoUI) #showCv .icon {
+  color: #c9e6de;
+}
+body:not(.monoUI) #stream .workGroup[data-lane='0'] h2 .icon {
+  color: #bed4f5;
+}
+body:not(.monoUI) #stream .workGroup[data-lane='1'] h2 .icon {
+  color: #f3d09e;
+}
+body:not(.monoUI) #stream .workGroup[data-lane='2'] h2 .icon {
+  color: #9edbba;
+}
+body:not(.monoUI) #preferencesNav [aria-current] .icon {
+  color: #bfdcf5;
+}
+body.monoUI
+  :is(
+    .icon,
+    [data-flag],
+    .miniFit,
+    .estimate,
+    .fitGauge,
+    .techTag,
+    .familiar,
+    .advice,
+    .accessMark,
+    .status,
+    .signal,
+    .costHeadline,
+    .progressLine,
+    .saveFlight,
+    .mark,
+    .feedBody,
+    #scoreValue,
+    .logItem time,
+    .detailState,
+    .fitOptions button,
+    .fitBalance
+  ) {
+  filter: grayscale(1);
+}
+body.monoUI #stream .triage {
+  background: linear-gradient(140deg, #ffffff16, transparent 58%), #18191bb0;
+}
+body.monoUI #stream .triage.lida {
+  background-color: #0a0a0cb8;
+}
+body.monoUI #stream .triage:has([aria-current='true']) {
+  background-color: #4c4c4cbc;
+}
+body.monoUI #stream .triage:hover {
+  background-color: #49494999;
+}
+.monoUI .star[aria-pressed='true'] .icon {
+  fill: #fff;
+  stroke: #fff;
+}
+.monoUI #decisionReceipt {
+  border-color: #ffffff30;
+  color: #fff;
+}
+.monoUI .originFact,
+.monoUI .feedTail,
+.monoUI .cardPay {
+  color: #ddd;
+}
+@supports (backdrop-filter: blur(1px)) {
+  @media (prefers-reduced-transparency: no-preference) and (forced-colors: none) and (prefers-contrast: no-preference) {
+    .wallLight #detail.sheet {
+      background: linear-gradient(135deg, #ffffff0f, transparent 35%, #07070915), #0b0c11a3;
+      backdrop-filter: blur(34px) saturate(133%) brightness(0.84);
+    }
+    .wallLight #detail.sheet.expanded,
+    .wallLight #detail.sheet.fromBoard {
+      background-color: #0c0d12ba;
+      backdrop-filter: blur(52px) saturate(125%);
+    }
+    .wallLight #detailShade {
+      background-color: #03040855;
+      backdrop-filter: blur(12px);
+    }
+    .wallLight #app #sourcesPanel,
+    .wallLight [data-section='tasks'] #stream .workGroup,
+    .wallLight [data-section='log'] #stream {
+      background: linear-gradient(135deg, #ffffff0e, transparent 44%), #0f1015a6;
+      backdrop-filter: blur(34px) saturate(128%) brightness(0.78);
+      box-shadow:
+        inset 0 1px 1.5px #ffffff30,
+        inset 0 -1px 1px #ffffff13,
+        0 13px 32px -10px #0005;
+    }
+    .wallLight #list .cardFace {
+      backdrop-filter: blur(22px) saturate(155%) brightness(0.73);
+    }
+    .wallLight .menuGlass,
+    .wallLight #queryPreview {
+      background: linear-gradient(139deg, #ffffff18, transparent 55%, #ffffff07), #12131983;
+      backdrop-filter: blur(32px) saturate(165%) brightness(0.72);
+    }
+    .wallLight .filters .glass:not(.pop),
+    .wallLight .tools .glass,
+    .wallLight #views {
+      --material:
+        linear-gradient(153deg, #ffffff1d, #ffffff07 46%, #00000012 74%, #ffffff09), #15172068;
+      backdrop-filter: blur(19px) saturate(140%) brightness(0.77);
+    }
+    .wallLight .filters button[aria-expanded='true'] {
+      background-color: #ffffff1a;
+    }
+    .wallLight #detailBar::before {
+      background: linear-gradient(180deg, #0d0e1524, transparent);
+    }
+    .wallLight .dateRule,
+    .wallLight header .name,
+    .wallLight h1 {
+      text-shadow: 0 1px 8px #0009;
+      color: #fafafa;
+    }
+    .wallLight #detail #decisionDock {
+      background: linear-gradient(110deg, #161821b8, #151619b3);
+      backdrop-filter: blur(28px) saturate(135%);
+    }
+    .wallLight .departing {
+      background: linear-gradient(140deg, var(--wash, #181920), #121318 76%);
+    }
+    .wallLight .queryShell:before {
+      background: #0b0d1666;
+      backdrop-filter: blur(18px) saturate(140%);
+    }
+    .wallLight #offerQuery::placeholder {
+      color: #e0e0e5;
+    }
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  #appearance {
+    background: #1d1d1f;
+    backdrop-filter: none;
+  }
+}
+@media (forced-colors: active) {
+  :is(#wallField, .edgeWall) {
+    display: none;
+  }
+  #appearance {
+    background: Canvas;
+    color: CanvasText;
+  }
+  #sceneOptions [aria-selected='true'],
+  .lookSwitch span {
+    outline: 1px solid CanvasText;
+  }
+  .lookSwitch span:before {
+    background: ButtonText;
+  }
+}
+
+/* Sem suporte para desfoque, usar uma base opaca com as cores do fundo. */
+@supports not (backdrop-filter: blur(1px)) {
+  @media (prefers-reduced-transparency: reduce) and (prefers-contrast: no-preference) and (forced-colors: none) {
+    .wallLight :is(#appearance, .menuGlass, #queryPreview) {
+      background:
+        linear-gradient(130deg, color-mix(in srgb, var(--wash) 85%, white 10%), #19191e), #19191e;
+      backdrop-filter: none;
+    }
+    .wallLight #list .cardFace {
+      background-color: color-mix(in srgb, var(--wash), #111215 24%);
+    }
+    .wallLight #list .lida .cardFace {
+      background-color: color-mix(in srgb, var(--wash), #0b0b0d 60%);
+    }
+    .wallLight #list .current .cardFace {
+      background-color: color-mix(in srgb, var(--wash), #818187 33%);
+    }
+    .wallLight
+      :is(
+        #detail.sheet,
+        #sourcesPanel,
+        [data-section='tasks'] #stream .workGroup,
+        [data-section='log'] #stream
+      ) {
+      background: linear-gradient(
+        138deg,
+        color-mix(in srgb, var(--wash), #101015 30%),
+        #131316 78%
+      );
+      backdrop-filter: none;
+    }
+    .wallLight :is(.filters, .tools) .glass:not(.pop) {
+      --material: linear-gradient(156deg, color-mix(in srgb, var(--wash), white 12%), var(--wash));
+    }
+    .wallLight .filters :is(.glass:hover, .glass[aria-expanded='true']) {
+      box-shadow:
+        inset 0 1px 2px #fff5,
+        inset 0 0 20px #ffffff12,
+        0 6px 12px #0003;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .wallLight #list .item:hover .cardFace {
+        background-color: color-mix(in srgb, var(--wash), #aaaab4 21%);
+      }
+      .wallLight #list .item.current:hover .cardFace {
+        background-color: color-mix(in srgb, var(--wash), #aaaab4 34%);
+      }
+    }
+  }
+}
+@media (min-height: 540px) and (max-width: 374px) {
+  header:has(.queryBox:not([hidden])) .tools {
+    gap: 4px;
+  }
+  header .identity:has(.queryBox:not([hidden])) #pagesButton > .icon {
+    display: block;
+  }
+  header .identity:has(.queryBox:not([hidden])) {
+    gap: 6px;
+  }
+}
+@media (prefers-contrast: more) {
+  :is(#wallField, .edgeWall) {
+    opacity: 0.22;
+  }
+}
+
+.monoUI #stream .triage {
+  border-color: #ffffff2e;
+}
+.monoUI #stream .triageFoot,
+.monoUI #sourcesPanel .siteBrief {
+  color: #dcdcdf;
+}
+.wallLight #list .current .cardFace {
+  box-shadow:
+    inset 0 1px 2px #ffffff38,
+    inset 0 -2px 6px #0001,
+    0 6px 16px -10px #0008;
+}
+.wallLight #list .current :is(.loc, .readLabel, .techStack, .status, .signal) {
+  color: #f5f5f6;
+}
+.wallLight #list .current .cardFace::before {
+  opacity: 0.42;
+}
+#sceneOptions {
+  overflow: clip;
+  overflow-clip-margin: 4px;
+}
+#sceneOptions [role='option']:focus-visible {
+  outline-offset: -1px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lookSwitch:active span:before {
+    scale: 0.93;
+  }
+  .lookSwitch span:before {
+    transition:
+      transform 0.32s cubic-bezier(0.19, 0.85, 0.23, 1.19),
+      background-color 0.2s ease,
+      scale 0.14s ease;
+  }
+  .lookHead .round .icon {
+    transition: rotate 0.35s var(--spring);
+  }
+  .lookHead .round:hover .icon {
+    rotate: 9deg;
+  }
+  #sceneOptions button:active .swatch {
+    scale: 0.935;
+  }
+  #sceneOptions button .swatch {
+    transition:
+      scale 0.16s var(--spring),
+      filter 0.3s ease;
+  }
+}
+@media (prefers-reduced-transparency: no-preference) {
+  .wallLight #list .item.current .cardFace {
+    background-color: #37373d85;
+    backdrop-filter: blur(20px) saturate(135%) brightness(0.66);
+  }
+  .wallLight #list .item.current:hover .cardFace {
+    background-color: #51515b94;
+  }
+}

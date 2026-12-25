@@ -1,0 +1,1350 @@
+{
+  "darwin-react-3413441408714": {
+    "publisher": "Darwin Recruitment",
+    "channel": "Formulário",
+    "requiredLanguages": ["en"],
+    "language": "Inglês fluente.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio da agência para um cliente SaaS não identificado."],
+    "form": ["available", "Formulário público visível no anúncio. Envio não testado."],
+    "searchNote": "Cliente SaaS não identificado. Contrato freelance de seis meses na Europa, com formulário público visível."
+  },
+  "arc-logistics-q5lvex2lpm": {
+    "publisher": "Arc",
+    "channel": "Portal Arc",
+    "requiredLanguages": ["en"],
+    "language": "Inglês obrigatório, sem nível confirmado.",
+    "vacancy": "open",
+    "read": [
+      "available",
+      "A Arc indicava recrutamento ativo para um cliente canadiano não identificado."
+    ],
+    "form": ["unknown", "A candidatura passa pela Arc. Os campos não foram verificados."],
+    "searchNote": "A Arc indicava recrutamento ativo para um cliente canadiano. A idade relativa do anúncio não confirma a data de publicação."
+  },
+  "mixrank-junior-fnwsojk": {
+    "publisher": "Y Combinator",
+    "channel": "Portal YC",
+    "language": "Requisito de idioma por confirmar.",
+    "vacancy": "open",
+    "read": ["available", "Recrutamento contínuo no quadro da MixRank na Y Combinator."],
+    "form": ["login", "A candidatura exige uma conta na Y Combinator."],
+    "searchNote": "Recrutamento contínuo no quadro da MixRank. O anúncio é público e a candidatura requer uma conta YC."
+  },
+  "ytech-4502520056": {
+    "publisher": "LinkedIn",
+    "channel": "LinkedIn",
+    "requiredLanguages": ["en"],
+    "language": "Inglês de nível B2.",
+    "vacancy": "open",
+    "read": [
+      "available",
+      "Anúncio da Ytech para Lisboa. Número de dias no escritório por confirmar."
+    ],
+    "form": ["unknown", "Destino e campos da candidatura por confirmar."],
+    "searchNote": "Anúncio da Ytech para Lisboa. Falta confirmar o número de dias de presença."
+  },
+  "bairesdev-4502198179": {
+    "publisher": "LinkedIn",
+    "channel": "LinkedIn",
+    "language": "Requisito de idioma por confirmar.",
+    "vacancy": "open",
+    "read": ["available", "A BairesDev indica Lisboa e trabalho remoto."],
+    "form": ["login", "É preciso iniciar sessão no LinkedIn para avançar com a candidatura."],
+    "searchNote": "A publicação indica Lisboa e trabalho remoto. O LinkedIn pede início de sessão para a candidatura."
+  },
+  "smartclip-8872136": {
+    "publisher": "Carreiras da smartclip",
+    "channel": null,
+    "language": "Não está confirmado se o inglês é suficiente. O idioma do anúncio, por si só, não torna o alemão obrigatório.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio oficial com encontros ocasionais em Berlim."],
+    "form": ["unknown", "Formulário por verificar."],
+    "check": "Confirmar o idioma e o trabalho a partir de Portugal.",
+    "searchNote": "O anúncio refere encontros em Berlim. Falta confirmar se a equipa admite trabalho em Portugal e se o inglês é suficiente."
+  },
+  "complete-solution-frontend-nextjs": {
+    "publisher": "Complete Solution",
+    "channel": null,
+    "requiredLanguages": ["en"],
+    "language": "Inglês escrito.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio de frontend na página de carreiras da empresa."],
+    "form": ["unknown", "Frontend Developer · Formulário por verificar."],
+    "searchNote": "Publicado a 26/11/2026. Perfil de frontend em React e Next.js, com contrato B2B."
+  },
+  "complete-solution-fullstack-typescript": {
+    "publisher": "Complete Solution",
+    "channel": null,
+    "requiredLanguages": ["en"],
+    "language": "Bom domínio do inglês escrito.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio full-stack na página de carreiras da empresa."],
+    "form": ["unknown", "Fullstack TypeScript Developer · Formulário por verificar."],
+    "searchNote": "Publicado a 26/11/2026. Função distinta de full-stack com TypeScript, Next.js e NestJS."
+  },
+  "act-digital-4502472118": {
+    "publisher": "LinkedIn",
+    "channel": "LinkedIn",
+    "requiredLanguages": ["en"],
+    "language": "Inglês de nível B2, no mínimo.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio da empresa com opção de candidatura visível."],
+    "form": [
+      "login",
+      "O LinkedIn pede início de sessão para avançar. Os campos e a possibilidade de concluir a candidatura não foram verificados."
+    ],
+    "searchNote": "Opção de candidatura visível no LinkedIn. O envio pede sessão e os campos não foram verificados. Data de publicação por confirmar."
+  },
+  "musixmatch-c372f5da-da29-4ab8-9f4d-c4124734807e": {
+    "publisher": "Lever",
+    "channel": null,
+    "requiredLanguages": ["en"],
+    "language": "Inglês escrito e falado.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio oficial na Lever. Os metadados indicam regime híbrido."],
+    "form": ["available", "O formulário pergunta pela elegibilidade para trabalhar em Itália."],
+    "check": "Confirmar se é possível trabalhar a partir de Portugal.",
+    "searchNote": "Publicado a 07/12/2026. O formulário pergunta pela elegibilidade para trabalhar em Itália. Trabalho a partir de Portugal por confirmar."
+  },
+  "visor-ai-8790752": {
+    "publisher": "Carreiras da Visor.ai",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio aberto na página de carreiras da Visor.ai."],
+    "form": ["unknown", "Formulário de candidatura por verificar."],
+    "searchNote": "Anúncio aberto no quadro oficial da empresa, sem data de publicação. Trabalho remoto em Portugal."
+  },
+  "olx-frontend-himalayas-484653615": {
+    "publisher": "Himalayas",
+    "check": "Confirma se a vaga aceita trabalho a partir de Portugal.",
+    "channel": null,
+    "language": null,
+    "vacancy": "unknown",
+    "read": [
+      "available",
+      "Anúncio secundário na Himalayas. A publicação original da OLX não foi confirmada."
+    ],
+    "form": ["unknown", "Falta a ligação de candidatura oficial para Portugal."]
+  },
+  "occ-secretaria-virtual-20261204": {
+    "publisher": "Site da OCC",
+    "channel": "Email",
+    "requiredLanguages": ["pt"],
+    "language": "Português oral e escrito obrigatório.",
+    "vacancy": "unknown",
+    "read": [
+      "available",
+      "Anúncio da OCC e requisitos no PDF oficial. Duas posições, sem prazo indicado."
+    ],
+    "form": [
+      "manual",
+      "A OCC pede CV atualizado e carta de motivação por email. Consulta as instruções no anúncio."
+    ]
+  },
+  "buzzvel-front-end-developer": {
+    "publisher": "Site da empresa",
+    "channel": "Formulário",
+    "requiredLanguages": ["en"],
+    "language": "Inglês para comunicar com clientes internacionais.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio na página de carreiras da Buzzvel."],
+    "form": ["available", "Campos de contacto e de perfil visíveis no anúncio."]
+  },
+  "ashby-design-eu-188cc71b": {
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": null,
+    "vacancy": "open",
+    "read": [
+      "available",
+      "Vaga ativa na lista pública da Ashby. A página individual requer JavaScript."
+    ],
+    "form": [
+      "unknown",
+      "A página do formulário requer JavaScript. Não foi possível confirmar os campos."
+    ]
+  },
+  "canonical-web-5150422": {
+    "publisher": "Site da empresa",
+    "channel": "Formulário",
+    "requiredLanguages": ["en"],
+    "language": "Inglês profissional, escrito e falado.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio mundial na página de carreiras da Canonical."],
+    "form": [
+      "available",
+      "Campos obrigatórios confirmados no formulário público da Canonical no Greenhouse."
+    ]
+  },
+  "nexorlio-junior-full-stack-developer": {
+    "publisher": "Site da empresa",
+    "channel": "Formulário",
+    "requiredLanguages": ["en"],
+    "language": "Inglês C1–C2, escrito e falado.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio mundial na página de carreiras da Nexorlio."],
+    "form": ["available", "Formulário visível. O CV também pode ser entregue por email."],
+    "alternative": "O CV pode ser entregue por email. Os restantes dados são pedidos no formulário."
+  },
+  "act-digital-4502987315": {
+    "publisher": "LinkedIn",
+    "channel": null,
+    "requiredLanguages": ["en"],
+    "language": "Inglês B2 ou superior.",
+    "vacancy": "open",
+    "read": [
+      "available",
+      "Publicação da act digital no LinkedIn, com a opção de candidatura visível."
+    ],
+    "form": ["unknown", "O destino do botão de candidatura não é visível no anúncio público."]
+  },
+  "sosafe-iam-79785e29": {
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "requiredLanguages": ["en"],
+    "language": "Boa comunicação em inglês.",
+    "vacancy": "unknown",
+    "read": [
+      "available",
+      "Texto público da SoSafe consultado no índice da pesquisa. Não foi possível confirmar se a vaga ainda está aberta."
+    ],
+    "form": [
+      "unknown",
+      "O portal de recrutamento requer JavaScript. Os campos não ficaram visíveis."
+    ]
+  },
+  "spacelift-react-7097984": {
+    "publisher": "Teamtailor",
+    "channel": "Portal Teamtailor",
+    "requiredLanguages": ["en"],
+    "language": "Inglês fluente.",
+    "vacancy": "open",
+    "read": ["available", "Anúncio na página de carreiras da Spacelift com opção de candidatura."],
+    "form": [
+      "unknown",
+      "O anúncio remete para uma etapa separada. Não foi possível verificar o formulário."
+    ]
+  },
+  "dge-trading-junior-frontend-developer": {
+    "vacancy": "open",
+    "channel": null,
+    "form": [
+      "unknown",
+      "Os termos de 19/12/2026 exigem CV e carta de motivação de autoria própria. A empresa guarda os dados durante cinco anos após a candidatura. Podes pedir a eliminação nos termos da empresa. Confirma a modalidade de contrato."
+    ],
+    "publisher": "DGE Trading",
+    "language": "Inglês, sem nível indicado.",
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Vaga júnior de frontend com prazo de 31/01/2027. Sem data exata de publicação na página da empresa."
+    ],
+    "searchNote": "Vaga júnior de frontend com prazo de 31/01/2027. Sem data exata de publicação na página da empresa."
+  },
+  "dge-trading-junior-software-developer": {
+    "vacancy": "open",
+    "channel": null,
+    "form": [
+      "unknown",
+      "Os termos de 19/12/2026 exigem CV e carta de motivação de autoria própria. A empresa guarda os dados durante cinco anos após a candidatura. Podes pedir a eliminação nos termos da empresa. Confirma a modalidade de contrato."
+    ],
+    "publisher": "DGE Trading",
+    "language": "Inglês, sem nível indicado.",
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Vaga generalista distinta da de frontend. Prazo de candidatura até 31/01/2027, sem data exata de publicação."
+    ],
+    "searchNote": "Vaga generalista distinta da de frontend. Prazo de candidatura até 31/01/2027, sem data exata de publicação."
+  },
+  "act-4050c60f-44ad-4af3-88e4-d8fbd3653680": {
+    "vacancy": "open",
+    "channel": "Portal Ashby",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "publisher": "Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "read": [
+      "available",
+      "A página de carreiras da Act confirma o trabalho remoto em Portugal. A referência divulgada também como BJAK corresponde ao mesmo anúncio. Sem data de publicação."
+    ],
+    "searchNote": "A página de carreiras da Act confirma o trabalho remoto em Portugal. A referência divulgada também como BJAK corresponde ao mesmo anúncio. Sem data de publicação."
+  },
+  "tether-frontend-desktop-engineer": {
+    "vacancy": "open",
+    "channel": null,
+    "form": ["unknown", "Opção de candidatura visível. Campos por verificar."],
+    "publisher": "Recruitee",
+    "language": "Requisito de idioma por confirmar.",
+    "read": [
+      "available",
+      "A opção de candidatura continuava visível em 21/12. O anúncio já tinha sido observado em outubro e não apresenta a data de publicação original."
+    ],
+    "searchNote": "A opção de candidatura continuava visível em 21/12. O anúncio já tinha sido observado em outubro e não apresenta a data de publicação original."
+  },
+  "peekmed-fullstack-260830": {
+    "vacancy": "open",
+    "publisher": "Factorial",
+    "channel": null,
+    "language": "Português e inglês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "requiredLanguages": ["pt", "en"],
+    "read": [
+      "available",
+      "Vaga híbrida em Braga com contrato permanente a tempo inteiro. A frequência de presença não foi confirmada."
+    ],
+    "searchNote": "Vaga híbrida em Braga com contrato permanente a tempo inteiro. A frequência de presença não foi confirmada."
+  },
+  "transperfect-frontend-vuejs-lisbon-1": {
+    "vacancy": "open",
+    "publisher": "Recruitee",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A TransPerfect aceita experiência prévia em React. O trabalho é sobretudo em Vue e Angular, com presença frequente em Lisboa."
+    ],
+    "searchNote": "A TransPerfect aceita experiência prévia em React. O trabalho é sobretudo em Vue e Angular, com presença frequente em Lisboa."
+  },
+  "freeday-frontend-developer-2": {
+    "vacancy": "open",
+    "publisher": "Recruitee",
+    "channel": null,
+    "language": "Anúncio em inglês, sem exigência explícita de neerlandês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A Freeday anuncia 51 000 a 71 280 € por ano e manifesta forte preferência pelo escritório em Roterdão."
+    ],
+    "searchNote": "A Freeday anuncia 51 000 a 71 280 € por ano e manifesta forte preferência pelo escritório em Roterdão."
+  },
+  "here-web-developer-85273": {
+    "vacancy": "open",
+    "publisher": "HERE Technologies",
+    "channel": null,
+    "language": "Bom domínio do inglês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-12-11",
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Referência 85273, publicada em 11/12/2026. A indicação de regime híbrido é externa ao anúncio original. Locais aceites e presença por confirmar."
+    ],
+    "searchNote": "Referência 85273, publicada em 11/12/2026. A indicação de regime híbrido é externa ao anúncio original. Locais aceites e presença por confirmar."
+  },
+  "koda-tech-react-4495173407": {
+    "vacancy": "open",
+    "publisher": "LinkedIn",
+    "channel": "LinkedIn",
+    "language": "Inglês obrigatório, sem nível indicado.",
+    "form": ["unknown", "Destino e campos da candidatura por confirmar."],
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Anúncio da Koda Tech com recrutador ativo. Dois dias no escritório em Gent e três à distância. Data exata de publicação por confirmar."
+    ],
+    "searchNote": "Anúncio da Koda Tech com recrutador ativo. Dois dias no escritório em Gent e três à distância. Data exata de publicação por confirmar."
+  },
+  "rock-estate-frontend-brussels": {
+    "vacancy": "open",
+    "publisher": "Rock.estate",
+    "channel": "Email",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["manual", "A Rock.estate indica no anúncio como apresentar a candidatura por email."],
+    "read": [
+      "available",
+      "Anúncio no site da Rock.estate com instruções para candidatura por email. Remoto parcial em Bruxelas, sem frequência confirmada."
+    ],
+    "searchNote": "Anúncio no site da Rock.estate com instruções para candidatura por email. Remoto parcial em Bruxelas, sem frequência confirmada."
+  },
+  "mendix-junior-f3e656f5-cb47-4c35-9e7a-00bce29c6a2d": {
+    "vacancy": "open",
+    "publisher": "Lever",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Função júnior híbrida em Roterdão. Até quatro semanas de trabalho noutro país. A republicação não confirma a data original."
+    ],
+    "searchNote": "Função júnior híbrida em Roterdão. Até quatro semanas de trabalho noutro país. A republicação não confirma a data original."
+  },
+  "dge-trading-medior-full-stack-developer": {
+    "vacancy": "open",
+    "publisher": "DGE Trading",
+    "channel": null,
+    "language": "Inglês obrigatório, sem nível confirmado.",
+    "form": [
+      "unknown",
+      "Os termos de 19/12/2026 exigem CV e carta de motivação de autoria própria. A empresa guarda os dados durante cinco anos após a candidatura. Podes pedir a eliminação nos termos da empresa. Confirma a modalidade de contrato."
+    ],
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Função intermédia distinta das duas vagas júnior. Prazo até 31/01/2027. Modalidade contratual por confirmar."
+    ],
+    "searchNote": "Função intermédia distinta das duas vagas júnior. Prazo até 31/01/2027. Modalidade contratual por confirmar."
+  },
+  "webility-full-stack-developer": {
+    "vacancy": "open",
+    "publisher": "Webility",
+    "channel": "Formulário",
+    "language": "Inglês obrigatório, sem nível confirmado.",
+    "form": ["available", "Formulário público aberto na consulta."],
+    "posted": "2026-10-14",
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Publicação de 14/10/2026, com formulário aberto e prazo de 31/12/2026. A elegibilidade em Portugal não está confirmada."
+    ],
+    "searchNote": "Publicação de 14/10/2026, com formulário aberto e prazo de 31/12/2026. A elegibilidade em Portugal não está confirmada."
+  },
+  "profitpath-frontend-17038825": {
+    "vacancy": "open",
+    "publisher": "JOIN",
+    "channel": null,
+    "language": "O anúncio está em alemão e não especifica o idioma de trabalho. Falta confirmar se o inglês é suficiente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A JOIN indica trabalho remoto mundial. O anúncio em alemão não esclarece se a equipa aceita inglês. O intervalo mensal não foi convertido em salário bruto."
+    ],
+    "searchNote": "A JOIN indica trabalho remoto mundial. O anúncio em alemão não esclarece se a equipa aceita inglês. O intervalo mensal não foi convertido em salário bruto."
+  },
+  "cyberarrow-front-end-developer-reactjs": {
+    "vacancy": "open",
+    "publisher": "CyberArrow",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Portugal incluído no trabalho remoto. O anúncio pede licenciatura e não refere uma via de equivalência."
+    ],
+    "searchNote": "Portugal incluído no trabalho remoto. O anúncio pede licenciatura e não refere uma via de equivalência."
+  },
+  "entrust-r004459": {
+    "vacancy": "open",
+    "publisher": "Workday",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Anúncio ativo no Workday. Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência R004459 ativa no Workday na consulta. Não foi confirmada uma data exata de publicação."
+    ],
+    "searchNote": "Referência R004459 ativa no Workday na consulta. Não foi confirmada uma data exata de publicação."
+  },
+  "unistack-senior-react-developer": {
+    "vacancy": "open",
+    "publisher": "UNISTACK",
+    "channel": null,
+    "language": "Inglês obrigatório, sem nível confirmado.",
+    "form": [
+      "unknown",
+      "A opção de candidatura está visível na página de vagas. Campos por verificar."
+    ],
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "A página de vagas da UNISTACK inclui a função e a opção de candidatura. As janelas horárias não confirmam o país de contratação."
+    ],
+    "searchNote": "A página de vagas da UNISTACK inclui a função e a opção de candidatura. As janelas horárias não confirmam o país de contratação."
+  },
+  "mayrian-junior-frontend-engineer": {
+    "vacancy": "open",
+    "publisher": "Mayrian",
+    "channel": null,
+    "language": "Inglês obrigatório, sem nível confirmado.",
+    "form": ["unknown", "Opção de candidatura visível no anúncio. Campos por verificar."],
+    "posted": "2026-10-06",
+    "requiredLanguages": ["en"],
+    "read": [
+      "available",
+      "Publicado em 06/10/2026 e ainda com opção de candidatura em 21/12. Portugal por confirmar."
+    ],
+    "searchNote": "Publicado em 06/10/2026 e ainda com opção de candidatura em 21/12. Portugal por confirmar."
+  },
+  "codeimpact-remote-frontend-2": {
+    "vacancy": "unknown",
+    "publisher": "CodeImpact",
+    "channel": null,
+    "language": "Inglês fluente, oral e escrito.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Anúncio antigo ainda listado. Dois anos de experiência são exigidos. Um ano ou mais refere-se à duração do serviço."
+    ],
+    "searchNote": "Anúncio antigo ainda listado. Dois anos de experiência são exigidos. Um ano ou mais refere-se à duração do serviço."
+  },
+  "powertalent-4c41b3f4": {
+    "vacancy": "open",
+    "publisher": "SAPO Emprego",
+    "channel": null,
+    "language": "Inglês B2 ou superior.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-12-18",
+    "read": ["available", "Anúncio da PowerTalent no SAPO Emprego. Regime híbrido em Lisboa."],
+    "searchNote": "Anúncio da PowerTalent no SAPO Emprego. Regime híbrido em Lisboa."
+  },
+  "explicio-senior-frontend": {
+    "vacancy": "open",
+    "publisher": "Explicio",
+    "channel": "Email",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["manual", "A empresa indica no anúncio como se candidatar por email."],
+    "posted": "2026-11-01",
+    "read": [
+      "available",
+      "Anúncio de 01/11/2026 acessível. Candidatura por email, sem formulário."
+    ],
+    "searchNote": "Anúncio de 01/11/2026 acessível. Candidatura por email, sem formulário."
+  },
+  "clearwatt-product-3": {
+    "vacancy": "open",
+    "publisher": "ClearWatt",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário público visível."],
+    "read": [
+      "available",
+      "A empresa indica £40 000–65 000 conforme a experiência. Há a possibilidade de opções EMI, sem garantia."
+    ],
+    "searchNote": "A empresa indica £40 000–65 000 conforme a experiência. Há a possibilidade de opções EMI, sem garantia."
+  },
+  "euphoric-4a2e6a4d": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Remoto em Portugal. Salário base e participação no capital indicados no anúncio. A data original não foi confirmada."
+    ],
+    "searchNote": "Remoto em Portugal. Salário base e participação no capital indicados no anúncio. A data original não foi confirmada."
+  },
+  "codekeeper-xkcrtbczis": {
+    "vacancy": "open",
+    "publisher": "JazzHR",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário público visível."],
+    "read": [
+      "available",
+      "O formulário está visível. Não foram usados valores de remuneração de sites secundários."
+    ],
+    "searchNote": "O formulário está visível. Não foram usados valores de remuneração de sites secundários."
+  },
+  "agileactors-1232a20c9e": {
+    "vacancy": "open",
+    "publisher": "Workable",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O anúncio prevê acompanhamento e desenvolvimento individual. Não confirma trabalho a partir de Portugal."
+    ],
+    "searchNote": "O anúncio prevê acompanhamento e desenvolvimento individual. Não confirma trabalho a partir de Portugal."
+  },
+  "mendix-frontend-c0de3331": {
+    "vacancy": "open",
+    "publisher": "Lever",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Anúncio distinto do Junior Software Engineer. A empresa publica um intervalo anual e admite incentivos."
+    ],
+    "searchNote": "Anúncio distinto do Junior Software Engineer. A empresa publica um intervalo anual e admite incentivos."
+  },
+  "restream-709f87d2": {
+    "vacancy": "open",
+    "publisher": "Restream",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência de AI Clips no quadro da Restream. Portugal não está explícito."
+    ],
+    "searchNote": "Referência de AI Clips no quadro da Restream. Portugal não está explícito."
+  },
+  "quantco-56ca02ab": {
+    "vacancy": "open",
+    "publisher": "Lever",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Regime híbrido na Europa. Não ficou demonstrada uma base de trabalho em Portugal."
+    ],
+    "searchNote": "Regime híbrido na Europa. Não ficou demonstrada uma base de trabalho em Portugal."
+  },
+  "itrtech-4483490160": {
+    "vacancy": "open",
+    "publisher": "Recrut.ai",
+    "channel": "Portal Recrut.ai",
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "previousUrl": "https://pt.linkedin.com/jobs/view/vkd-junior-fullstack-developer-hybrid-at-itrtech-group-4483490160",
+    "read": [
+      "available",
+      "A referência oficial 6M0SYJ confirma Porto ou Vila Nova de Gaia. A taxa de 11–14,28 € é bruta por hora trabalhada. Substitui a localização contraditória do LinkedIn."
+    ],
+    "searchNote": "A referência oficial 6M0SYJ confirma Porto ou Vila Nova de Gaia. A taxa de 11–14,28 € é bruta por hora trabalhada. Substitui a localização contraditória do LinkedIn."
+  },
+  "wisepirates-frontend": {
+    "vacancy": "open",
+    "publisher": "Wise Pirates",
+    "channel": null,
+    "language": "Português e inglês fluentes.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Vaga a tempo inteiro em Portugal. A descrição não fixa a frequência presencial."
+    ],
+    "searchNote": "Vaga a tempo inteiro em Portugal. A descrição não fixa a frequência presencial."
+  },
+  "jumpseller-fullstack-2026": {
+    "vacancy": "open",
+    "publisher": "Recruitee",
+    "channel": "Formulário",
+    "language": "Português nativo e inglês profissional.",
+    "form": ["available", "Formulário visível no anúncio."],
+    "read": [
+      "available",
+      "Intervalo mensal e formulário visíveis. O cabeçalho e o corpo diferem sobre a presença."
+    ],
+    "searchNote": "Intervalo mensal e formulário visíveis. O cabeçalho e o corpo diferem sobre a presença."
+  },
+  "dev2grow-frontend-react-angular": {
+    "vacancy": "open",
+    "publisher": "Dev2Grow",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "Anúncio híbrido de Lisboa ou Setúbal, com React e Angular."],
+    "searchNote": "Anúncio híbrido de Lisboa ou Setúbal, com React e Angular."
+  },
+  "conkord-4488409233": {
+    "vacancy": "open",
+    "publisher": "LinkedIn",
+    "channel": null,
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O texto completo indica quatro anos em frontend e até três dias remotos por semana."
+    ],
+    "searchNote": "O texto completo indica quatro anos em frontend e até três dias remotos por semana."
+  },
+  "24mag-ad1dd82f": {
+    "vacancy": "open",
+    "publisher": "24-MAG",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Requisição mundial sem remuneração publicada. Não se aplicou o valor de outra vaga da agência."
+    ],
+    "searchNote": "Requisição mundial sem remuneração publicada. Não se aplicou o valor de outra vaga da agência."
+  },
+  "trading212-ba789615": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "Referência júnior de Sófia. Não confundir com a vaga intermédia."],
+    "searchNote": "Referência júnior de Sófia. Não confundir com a vaga intermédia."
+  },
+  "cleo-fe1b064e": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A página atual da Cleo identifica o Reino Unido em regime híbrido. Não foi usado o anúncio antigo da UE."
+    ],
+    "searchNote": "A página atual da Cleo identifica o Reino Unido em regime híbrido. Não foi usado o anúncio antigo da UE."
+  },
+  "finsolutia-7407649": {
+    "vacancy": "open",
+    "publisher": "Finsolutia",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário disponível na consulta."],
+    "read": [
+      "available",
+      "Referência antiga com opção de candidatura disponível. Distinta da 7409297."
+    ],
+    "searchNote": "Referência antiga com opção de candidatura disponível. Distinta da 7409297."
+  },
+  "finsolutia-7409297": {
+    "vacancy": "open",
+    "publisher": "Finsolutia",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A página da função refere jQuery, Bootstrap e Kendo UI. Não indica React como requisito."
+    ],
+    "searchNote": "A página da função refere jQuery, Bootstrap e Kendo UI. Não indica React como requisito."
+  },
+  "action1-7402d7d25d": {
+    "vacancy": "open",
+    "publisher": "Workable",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Função full-stack remota em Portugal, com manutenção de código existente."
+    ],
+    "searchNote": "Função full-stack remota em Portugal, com manutenção de código existente."
+  },
+  "boi-7cc49d6079": {
+    "vacancy": "open",
+    "publisher": "Workable",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Portugal remoto. O anúncio admite vínculo permanente ou prestação de serviços."
+    ],
+    "searchNote": "Portugal remoto. O anúncio admite vínculo permanente ou prestação de serviços."
+  },
+  "ace-frontend-react-typescript": {
+    "vacancy": "open",
+    "publisher": "Ace",
+    "channel": null,
+    "language": "Inglês oral e escrito.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A data visível varia entre consultas (18 e 21/12). Não foi fixada uma data de publicação. Quatro horas em comum com o horário de leste dos EUA."
+    ],
+    "searchNote": "A data visível varia entre consultas (18 e 21/12). Não foi fixada uma data de publicação. Quatro horas em comum com o horário de leste dos EUA."
+  },
+  "remotepeople-5079428101": {
+    "vacancy": "open",
+    "publisher": "Greenhouse",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário público visível."],
+    "read": [
+      "available",
+      "Equipa distribuída com preferência por trabalho remoto. O país e o regime exato dependem da função."
+    ],
+    "searchNote": "Equipa distribuída com preferência por trabalho remoto. O país e o regime exato dependem da função."
+  },
+  "gaming1-1022": {
+    "vacancy": "open",
+    "publisher": "Gaming1",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário disponível na consulta."],
+    "read": ["available", "Formulário acessível. Até 50% de trabalho remoto."],
+    "searchNote": "Formulário acessível. Até 50% de trabalho remoto."
+  },
+  "bunch-a33ff608": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Frequência média das viagens a Berlim confirmada. A referência mantém-se em avaliação. Sem intervalo salarial publicado."
+    ],
+    "searchNote": "Frequência média das viagens a Berlim confirmada. A referência mantém-se em avaliação. Sem intervalo salarial publicado."
+  },
+  "datasmart-frontend-js": {
+    "vacancy": "open",
+    "publisher": "DataSmart",
+    "channel": null,
+    "language": "Inglês B2.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O anúncio contém referências a 3+ e 5+ anos. Nenhuma foi tratada como equivalência."
+    ],
+    "searchNote": "O anúncio contém referências a 3+ e 5+ anos. Nenhuma foi tratada como equivalência."
+  },
+  "ytech-4492626227": {
+    "vacancy": "open",
+    "publisher": "LinkedIn",
+    "channel": null,
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência diferente da Ytech Mid ReactJS / NextJS Developer. A localização não confirma o regime."
+    ],
+    "searchNote": "Referência diferente da Ytech Mid ReactJS / NextJS Developer. A localização não confirma o regime."
+  },
+  "pictet-4495975759": {
+    "vacancy": "open",
+    "publisher": "LinkedIn",
+    "channel": null,
+    "language": "Inglês fluente. Português ou francês são vantagens.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "Vaga de Lisboa com viagens limitadas e sem regime publicado."],
+    "searchNote": "Vaga de Lisboa com viagens limitadas e sem regime publicado."
+  },
+  "searchapi-597a1f05": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A página de carreiras inclui Portugal. A preferência tecnológica é Rails com Hotwire."
+    ],
+    "searchNote": "A página de carreiras inclui Portugal. A preferência tecnológica é Rails com Hotwire."
+  },
+  "trading212-bd9e8f64": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "Referência intermédia de Sófia, independente da referência júnior."],
+    "searchNote": "Referência intermédia de Sófia, independente da referência júnior."
+  },
+  "imaginarycloud-8897208": {
+    "vacancy": "open",
+    "publisher": "Teamtailor",
+    "channel": null,
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Intervalo bruto anual confirmado. A empresa refere Coimbra e Lisboa e classifica a função como totalmente remota."
+    ],
+    "searchNote": "Intervalo bruto anual confirmado. A empresa refere Coimbra e Lisboa e classifica a função como totalmente remota."
+  },
+  "clearops-2890612": {
+    "vacancy": "open",
+    "publisher": "Personio",
+    "channel": null,
+    "language": "Bom nível de inglês oral e escrito.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "O anúncio confirma trabalho a partir de qualquer ponto de Portugal."],
+    "searchNote": "O anúncio confirma trabalho a partir de qualquer ponto de Portugal."
+  },
+  "brainco-d8b1b928": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Árabe ou outros idiomas regionais são uma vantagem.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A página oficial de carreiras liga este ID às três cidades em 21/12/2026. A referência já circulava em 2025. Publicação original por confirmar."
+    ],
+    "searchNote": "A página oficial de carreiras liga este ID às três cidades em 21/12/2026. A referência já circulava em 2025. Publicação original por confirmar."
+  },
+  "act-c49f40ea": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O quadro da Act liga Portugal a este ID. A divulgação pela BJAK é a mesma referência."
+    ],
+    "searchNote": "O quadro da Act liga Portugal a este ID. A divulgação pela BJAK é a mesma referência."
+  },
+  "carwow-e5dfb8cd": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Ligação no quadro de carreiras da Carwow. A data de publicação original não ficou confirmada."
+    ],
+    "searchNote": "Ligação no quadro de carreiras da Carwow. A data de publicação original não ficou confirmada."
+  },
+  "alongside-d0474ae211": {
+    "vacancy": "open",
+    "publisher": "Workable",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "A referência D0474AE211 é distinta da publicação encerrada de outubro."],
+    "searchNote": "A referência D0474AE211 é distinta da publicação encerrada de outubro."
+  },
+  "bjak-92fe422f": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Inglês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O título oficial é Full Stack Engineer. Esta referência da BJAK difere das duas referências da Act."
+    ],
+    "searchNote": "O título oficial é Full Stack Engineer. Esta referência da BJAK difere das duas referências da Act."
+  },
+  "riseup-743999960668235": {
+    "vacancy": "open",
+    "publisher": "SmartRecruiters",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": ["available", "O anúncio admite trabalho remoto sem quantificar a presença."],
+    "searchNote": "O anúncio admite trabalho remoto sem quantificar a presença."
+  },
+  "featurebase-product-engineer": {
+    "vacancy": "open",
+    "publisher": "Featurebase",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "O anúncio indica $45 000–80 000 e participação no capital, com condições ajustadas à localização."
+    ],
+    "searchNote": "O anúncio indica $45 000–80 000 e participação no capital, com condições ajustadas à localização."
+  },
+  "amass-frontend-portugal-12m": {
+    "vacancy": "unknown",
+    "publisher": "freelancermap",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-09-25",
+    "check": "Abertura por reconfirmar",
+    "read": [
+      "available",
+      "Referência 3052407, publicada a 25/09/2026 às 10h29. Remota, 12 meses, sem remuneração indicada. Abertura por reconfirmar pela antiguidade."
+    ],
+    "searchNote": "Referência 3052407, publicada a 25/09/2026 às 10h29. Remota, 12 meses, sem remuneração indicada. Abertura por reconfirmar pela antiguidade."
+  },
+  "profidata-8150279": {
+    "vacancy": "open",
+    "publisher": "Profidata / XLab",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A percentagem no título é a carga de trabalho, sem indicação da percentagem remota."
+    ],
+    "searchNote": "A percentagem no título é a carga de trabalho, sem indicação da percentagem remota."
+  },
+  "seltime-69c6116ed2fc931ef643": {
+    "vacancy": "open",
+    "publisher": "Tecnoempleo",
+    "channel": null,
+    "language": "Falta confirmar se o inglês é suficiente.",
+    "form": ["login", "A Tecnoempleo pede sessão para a candidatura."],
+    "posted": "2026-12-18",
+    "date": "2026-12-22",
+    "read": [
+      "available",
+      "Referência de 18/12 reconfirmada. Três postos no mesmo anúncio, com requisito FP2 ou Grado Superior. Registo anterior mantido."
+    ],
+    "searchNote": "Referência de 18/12 reconfirmada. Três postos no mesmo anúncio, com requisito FP2 ou Grado Superior. Registo anterior mantido."
+  },
+  "panel-b8f8162e82689353c346": {
+    "vacancy": "open",
+    "publisher": "Tecnoempleo",
+    "channel": null,
+    "language": "Exige inglês e espanhol. O inglês por si só não basta.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-12-10",
+    "read": [
+      "available",
+      "O anúncio consultado mostra 10/12/2026 e indica remuneração máxima com variável. Exige residência em Espanha e domínio de espanhol."
+    ],
+    "searchNote": "O anúncio consultado mostra 10/12/2026 e indica remuneração máxima com variável. Exige residência em Espanha e domínio de espanhol."
+  },
+  "invoin-2a2d1286f2c3d30a0e40": {
+    "vacancy": "open",
+    "publisher": "Tecnoempleo",
+    "channel": null,
+    "language": "Inglês B2 ou superior.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-12-18",
+    "englishAccepted": true,
+    "read": [
+      "available",
+      "A fonte indica a província como requisito, um dia remoto e contrato sem termo."
+    ],
+    "searchNote": "A fonte indica a província como requisito, um dia remoto e contrato sem termo."
+  },
+  "techrivo-full-stack-react-node": {
+    "vacancy": "unknown",
+    "publisher": "TechRivo",
+    "channel": "Formulário",
+    "language": "Inglês profissional, escrito e falado.",
+    "form": ["available", "Formulário da vaga Node/React visível. Nenhum dado submetido."],
+    "check": "Abertura por reconfirmar",
+    "read": [
+      "available",
+      "A lista de carreiras já não inclui Node/React, apesar de o anúncio e o formulário continuarem acessíveis. Abertura por reconfirmar."
+    ],
+    "searchNote": "A lista de carreiras já não inclui Node/React, apesar de o anúncio e o formulário continuarem acessíveis. Abertura por reconfirmar."
+  },
+  "hivex-qx8w4x6y": {
+    "vacancy": "open",
+    "publisher": "Careers Page",
+    "channel": null,
+    "language": "Inglês avançado.",
+    "form": ["unknown", "Opção de candidatura visível no anúncio. Campos por verificar."],
+    "read": [
+      "available",
+      "Anúncio da Hivex com opção de candidatura disponível. Remoto mundial, sem valor nem data de publicação indicados."
+    ],
+    "searchNote": "Anúncio da Hivex com opção de candidatura disponível. Remoto mundial, sem valor nem data de publicação indicados."
+  },
+  "present-technologies-258778": {
+    "vacancy": "open",
+    "publisher": "Factorial",
+    "channel": null,
+    "language": "Bom domínio do inglês.",
+    "form": ["unknown", "Opção de candidatura visível no anúncio. Campos por verificar."],
+    "read": [
+      "available",
+      "A empresa publica o intervalo anual e um contrato sem termo. A página não indica dia de publicação nem quantos dias de presença exige."
+    ],
+    "searchNote": "A empresa publica o intervalo anual e um contrato sem termo. A página não indica dia de publicação nem quantos dias de presença exige."
+  },
+  "volkswagen-group-services-28979": {
+    "vacancy": "open",
+    "publisher": "Volkswagen Group Services",
+    "channel": null,
+    "language": "Inglês fluente.",
+    "form": ["unknown", "Opção de candidatura visível no anúncio. Campos por verificar."],
+    "posted": "2026-11-28",
+    "read": [
+      "available",
+      "Referência 28979, publicada a 28/11/2026. A página indica um intervalo anual bruto e não fixa a percentagem de trabalho remoto."
+    ],
+    "searchNote": "Referência 28979, publicada a 28/11/2026. A página indica um intervalo anual bruto e não fixa a percentagem de trabalho remoto."
+  },
+  "volkswagen-group-services-26395": {
+    "vacancy": "open",
+    "publisher": "Volkswagen Group Services",
+    "channel": null,
+    "language": "Muito bom domínio de inglês oral e escrito.",
+    "form": ["unknown", "Opção de candidatura visível no anúncio. Campos por verificar."],
+    "posted": "2026-12-08",
+    "read": [
+      "available",
+      "Referência 26395, publicada a 08/12/2026. Intervalo anual bruto e até 80% de trabalho remoto. Função distinta da 28979."
+    ],
+    "searchNote": "Referência 26395, publicada a 08/12/2026. Intervalo anual bruto e até 80% de trabalho remoto. Função distinta da 28979."
+  },
+  "dewarmte-4d7959fe": {
+    "vacancy": "open",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Acesso à candidatura visível."],
+    "read": [
+      "available",
+      "Anúncio e acesso à candidatura disponíveis. Valor mensal bruto para tempo inteiro."
+    ],
+    "searchNote": "Anúncio e acesso à candidatura disponíveis. Valor mensal bruto para tempo inteiro."
+  },
+  "thoughtlabs-react-next": {
+    "vacancy": "open",
+    "publisher": "ThoughtLabs",
+    "channel": "Formulário",
+    "language": "Bom nível de inglês. Francês ou neerlandês são vantagens.",
+    "form": ["available", "Formulário visível no anúncio."],
+    "read": [
+      "available",
+      "Página da ThoughtLabs com formulário. Frequência presencial não especificada."
+    ],
+    "searchNote": "Página da ThoughtLabs com formulário. Frequência presencial não especificada."
+  },
+  "azeti-2933822": {
+    "vacancy": "open",
+    "publisher": "Personio",
+    "channel": null,
+    "language": "Inglês fluente. Alemão valorizado.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência 2933822. Híbrido em Berlim, com residência obrigatória na Alemanha."
+    ],
+    "searchNote": "Referência 2933822. Híbrido em Berlim, com residência obrigatória na Alemanha."
+  },
+  "iolabs-fullstack": {
+    "vacancy": "open",
+    "publisher": "ioLabs",
+    "channel": null,
+    "language": "Inglês no trabalho diário. Alemão valorizado.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Empresa suíça com operação checa. O anúncio aceita trabalho remoto a partir de qualquer país."
+    ],
+    "searchNote": "Empresa suíça com operação checa. O anúncio aceita trabalho remoto a partir de qualquer país."
+  },
+  "ddb-spain-5469700008": {
+    "vacancy": "open",
+    "publisher": "Greenhouse",
+    "channel": "Greenhouse",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Formulário da vaga na Greenhouse."],
+    "read": [
+      "available",
+      "Anúncio em Barcelona. A oferta não especifica o idioma de trabalho nem os dias de presença."
+    ],
+    "searchNote": "Anúncio em Barcelona. A oferta não especifica o idioma de trabalho nem os dias de presença."
+  },
+  "amass-3085767": {
+    "vacancy": "open",
+    "publisher": "freelancermap",
+    "channel": null,
+    "language": "Inglês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência 3085767. O contrato de seis meses tem uma taxa horária própria. A presença descrita diverge do cabeçalho."
+    ],
+    "searchNote": "Referência 3085767. O contrato de seis meses tem uma taxa horária própria. A presença descrita diverge do cabeçalho."
+  },
+  "hivex-LR46YR6X": {
+    "vacancy": "open",
+    "publisher": "Hivex",
+    "channel": "Formulário",
+    "language": "Inglês avançado.",
+    "form": ["available", "Formulário próprio da referência LR46YR6X."],
+    "read": [
+      "available",
+      "Referência LR46YR6X no índice da Hivex, com formulário próprio. Sem data de publicação ou valor divulgado."
+    ],
+    "searchNote": "Referência LR46YR6X no índice da Hivex, com formulário próprio. Sem data de publicação ou valor divulgado."
+  },
+  "hivex-QW986836": {
+    "vacancy": "open",
+    "publisher": "Hivex",
+    "channel": "Formulário",
+    "language": "Inglês avançado.",
+    "form": ["available", "Formulário próprio da referência QW986836."],
+    "read": [
+      "available",
+      "Referência QW986836 no índice da Hivex, com formulário próprio. Distinta das funções full-stack."
+    ],
+    "searchNote": "Referência QW986836 no índice da Hivex, com formulário próprio. Distinta das funções full-stack."
+  },
+  "border-innovation-4502532119": {
+    "vacancy": "open",
+    "publisher": "LinkedIn",
+    "channel": null,
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Publicação 4502532119 com opção de candidatura. A descrição coincide com 4493042813. Uma só ficha."
+    ],
+    "searchNote": "Publicação 4502532119 com opção de candidatura. A descrição coincide com 4493042813. Uma só ficha."
+  },
+  "hometree-5059884101": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Greenhouse",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Anúncio e formulário público disponíveis."],
+    "read": [
+      "available",
+      "Referência júnior 5059884101. O anúncio menciona trabalho remoto no Reino Unido e também dois dias em Londres. Sem data de publicação confirmada."
+    ],
+    "searchNote": "Referência júnior 5059884101. O anúncio menciona trabalho remoto no Reino Unido e também dois dias em Londres. Sem data de publicação confirmada."
+  },
+  "hometree-5059909101": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Greenhouse",
+    "channel": "Formulário",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["available", "Anúncio e formulário público disponíveis."],
+    "read": [
+      "available",
+      "Referência 5059909101, distinta da vaga júnior. A data de atualização do portal não é uma data de publicação."
+    ],
+    "searchNote": "Referência 5059909101, distinta da vaga júnior. A data de atualização do portal não é uma data de publicação."
+  },
+  "qualio-8204705003": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Greenhouse",
+    "channel": "Greenhouse",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "Referência 8204705003. Remoto na Irlanda, sem confirmação para Portugal. Sem faixa salarial ou data original confirmadas."
+    ],
+    "searchNote": "Referência 8204705003. Remoto na Irlanda, sem confirmação para Portugal. Sem faixa salarial ou data original confirmadas."
+  },
+  "sandbox-interactive-8759334": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Teamtailor",
+    "channel": "Formulário",
+    "language": "Comunicação oral e escrita em inglês.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "read": [
+      "available",
+      "A página oficial indica Berlim em regime híbrido, sem frequência confirmada. Java e Spring Boot são requisitos. PHP e Symfony são preferenciais."
+    ],
+    "searchNote": "A página oficial indica Berlim em regime híbrido, sem frequência confirmada. Java e Spring Boot são requisitos. PHP e Symfony são preferenciais."
+  },
+  "entangl-r7ad2cB": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Y Combinator",
+    "channel": "Portal YC",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Botão de candidatura visível. Campos por verificar."],
+    "read": [
+      "available",
+      "A página da empresa no YC indica Singapura. A remuneração está indicada por ano no LinkedIn, com moeda por confirmar. Sem garantia de patrocínio local."
+    ],
+    "searchNote": "A página da empresa no YC indica Singapura. A remuneração está indicada por ano no LinkedIn, com moeda por confirmar. Sem garantia de patrocínio local."
+  },
+  "mindfi-NW3k5c1": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Y Combinator",
+    "channel": "Portal YC",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Botão de candidatura visível. Campos por verificar."],
+    "read": [
+      "available",
+      "O anúncio limita o trabalho remoto a países específicos. A faixa não identifica inequivocamente a moeda nem a periodicidade."
+    ],
+    "searchNote": "O anúncio limita o trabalho remoto a países específicos. A faixa não identifica inequivocamente a moeda nem a periodicidade."
+  },
+  "ziina-fba4d650": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-08-11",
+    "read": [
+      "available",
+      "Publicada a 11/08/2026 e ainda no quadro da empresa à data da consulta. Função de ferramentas internas no Dubai."
+    ],
+    "searchNote": "Publicada a 11/08/2026 e ainda no quadro da empresa à data da consulta. Função de ferramentas internas no Dubai."
+  },
+  "analog-14ed4069": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-11-25",
+    "read": [
+      "available",
+      "Publicada a 25/11/2026. A função é presencial em Abu Dhabi. Sem valor salarial ou garantia de visto."
+    ],
+    "searchNote": "Publicada a 25/11/2026. A função é presencial em Abu Dhabi. Sem valor salarial ou garantia de visto."
+  },
+  "runna-4a3eaa39": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "publisher": "Ashby",
+    "channel": "Portal Ashby",
+    "language": "Requisito de idioma por confirmar.",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "posted": "2026-09-21",
+    "read": [
+      "available",
+      "Listada desde 21/09/2026. O resumo e o texto divergem na escrita do limite salarial inferior. Não foi normalizado."
+    ],
+    "searchNote": "Listada desde 21/09/2026. O resumo e o texto divergem na escrita do limite salarial inferior. Não foi normalizado."
+  },
+  "ark47-react-8607727": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "publisher": "ARK47",
+    "channel": "Teamtailor",
+    "language": "Inglês ou árabe, escrito e falado. Dominar ambos é uma vantagem.",
+    "read": [
+      "available",
+      "Anúncio e índice de carreiras consultados. Função web presencial em Riade. Candidaturas até 14/01/2027. A faixa mensal inclui subsídios."
+    ],
+    "searchNote": "Anúncio e índice de carreiras consultados. Função web presencial em Riade. Candidaturas até 14/01/2027. A faixa mensal inclui subsídios."
+  },
+  "ark47-native-8610601": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "publisher": "ARK47",
+    "channel": "Teamtailor",
+    "language": "Inglês ou árabe, escrito e falado. Dominar ambos é uma vantagem.",
+    "read": [
+      "available",
+      "Referência móvel distinta da vaga web. Anúncio e índice de carreiras ativos. Presencial em Riade, com prazo até 14/01/2027."
+    ],
+    "searchNote": "Referência móvel distinta da vaga web. Anúncio e índice de carreiras ativos. Presencial em Riade, com prazo até 14/01/2027."
+  },
+  "nemuru-timup-93458584": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "form": ["available", "Formulário público visível na verificação. Sem preenchimento ou envio."],
+    "englishAccepted": true,
+    "publisher": "Timup",
+    "channel": "Careers Page",
+    "language": "Inglês fluente para documentação e comunicação com clientes.",
+    "read": [
+      "available",
+      "Anúncio de recrutamento da Timup para a Nemuru e formulário público visíveis. Híbrido em Barcelona. A faixa de 45 000 a 50 000 € não indica período."
+    ],
+    "searchNote": "Anúncio de recrutamento da Timup para a Nemuru e formulário público visíveis. Híbrido em Barcelona. A faixa de 45 000 a 50 000 € não indica período."
+  },
+  "scandiscript-fullstack-react-climate-tech": {
+    "vacancy": "open",
+    "date": "2026-12-22",
+    "form": ["unknown", "Campos da candidatura por verificar."],
+    "publisher": "ScandiScript",
+    "channel": null,
+    "language": "Idioma de trabalho por confirmar.",
+    "read": [
+      "available",
+      "Anúncio da ScandiScript presente no índice. Cliente não divulgado. Escritório opcional em Estocolmo e teto de 55 000 SEK sem periodicidade."
+    ],
+    "searchNote": "Anúncio da ScandiScript presente no índice. Cliente não divulgado. Escritório opcional em Estocolmo e teto de 55 000 SEK sem periodicidade."
+  },
+  "lightdash-5HFvO5EmG": {
+    "vacancy": "unknown",
+    "date": "2026-12-22",
+    "form": ["login", "O portal YC requer conta para prosseguir."],
+    "publisher": "Y Combinator",
+    "channel": "Portal YC",
+    "language": "Comunicação clara em equipa remota. Sem nível formal indicado.",
+    "read": [
+      "available",
+      "A referência remota inclui Portugal no índice do YC. A descrição no Ashby indica Londres híbrido. A contratação remota precisa de confirmação."
+    ],
+    "searchNote": "A referência remota inclui Portugal no índice do YC. A descrição no Ashby indica Londres híbrido. A contratação remota precisa de confirmação."
+  }
+}

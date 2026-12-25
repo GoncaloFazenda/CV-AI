@@ -1,0 +1,267 @@
+/* Visualizador no telemóvel. A área branca pertence ao leitor nativo. */
+#viewer .cvLocal {
+  display: none;
+}
+#viewer .cvLocalLink {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 4px;
+  margin: 9px auto 0;
+  border-radius: 24px;
+  background: var(--ink);
+  color: #111;
+  min-height: 44px;
+  padding-inline: 18px;
+  font-size: 0.934rem;
+  text-decoration: none;
+  font-weight: 610;
+}
+#viewer .cvLocalLink .icon {
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  color: currentColor;
+}
+#viewer .cvLocalLink:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
+}
+@media (max-width: 850px) {
+  #viewer {
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+  }
+  #viewerInner {
+    --cv-gap: clamp(8px, 1.35dvh, 14px);
+    padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+    gap: var(--cv-gap);
+  }
+  #viewer .viewerTop {
+    gap: var(--cv-gap);
+    flex: none;
+    padding-inline: 3px;
+  }
+  #viewer .viewerTop h2 {
+    padding-left: 4px;
+    font-size: 1.42rem;
+    letter-spacing: -0.035em;
+  }
+  #viewer .viewerTop .tools {
+    gap: 8px;
+  }
+  #viewer .viewerTop .tools button {
+    min-height: 44px;
+    width: 44px;
+  }
+  #viewer .modes {
+    min-width: 0;
+    padding: 4px;
+  }
+  #viewer .modes .lens {
+    inset-block: 4px;
+  }
+  #viewer .modes button {
+    min-height: 44px;
+    display: inline-flex;
+    flex: 1 1 auto;
+    padding-inline: 8px;
+    font-size: clamp(0.84rem, 3.8vw, 0.98rem);
+  }
+  #viewer .viewerNote {
+    display: none;
+  }
+  #viewer .viewports {
+    gap: var(--cv-gap);
+    min-width: 0;
+    min-height: 0;
+  }
+  #viewer .version {
+    min-height: 0;
+    min-width: 0;
+    border-radius: 17px;
+  }
+  #viewer .versionHead {
+    flex: none;
+    padding: 2px 11px 2px 14px;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  #viewer .versionHead h3 {
+    line-height: 1.2;
+    font-size: 0.925rem;
+    font-weight: 595;
+    letter-spacing: -0.015em;
+  }
+  #viewer .filePick {
+    flex: none;
+    margin: 0;
+    padding: 0 12px;
+    min-height: 44px;
+    font-size: 0.9rem;
+    font-weight: 560;
+  }
+  #viewer .filePick:focus-visible {
+    outline-offset: -3px;
+  }
+  #viewer .paper {
+    overscroll-behavior: contain;
+  }
+  #viewer .paper p {
+    font-size: 0.985rem;
+    line-height: 1.33;
+    max-width: 18rem;
+    text-wrap: balance;
+    padding: 12px;
+  }
+  #viewer .paper p > .icon {
+    width: 34px;
+    height: 34px;
+    stroke-width: 1.5;
+    margin: 0 auto 12px;
+    color: #e3e5e9;
+  }
+  /* O seletor já identifica a versão. Uma única barra local liberta o topo. */
+  #viewer:not([data-mode='both']) .version {
+    border: 0;
+    background: none;
+    box-shadow: none;
+    border-radius: 0;
+    gap: var(--cv-gap);
+  }
+  #viewer:not([data-mode='both']) .versionHead {
+    order: 1;
+    border: 0;
+    box-shadow: none;
+    background: none;
+    padding: 0 2px 0 6px;
+  }
+  #viewer:not([data-mode='both']) .versionHead h3 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #viewer:not([data-mode='both']) .cvLocal {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #d0d5df;
+    font-size: 0.837rem;
+    line-height: 1.15;
+  }
+  #viewer .cvLocal .icon {
+    height: 17px;
+    width: 17px;
+  }
+  #viewer:not([data-mode='both']) .paper {
+    border-radius: 16px;
+    border: 1px solid #ffffff24;
+    box-shadow:
+      inset 0 1px 1px #ffffff19,
+      0 6px 14px -9px #0006;
+  }
+  #viewer:not([data-mode='both']) .filePick {
+    padding-inline: 16px;
+    border: 1px solid #ffffff2b;
+  }
+  #viewer.expanded:not([data-mode='both']) .version:has(iframe) .versionHead {
+    display: none;
+  }
+  #viewer.expanded:not([data-mode='both']) .paper:has(iframe) {
+    border: 0;
+    border-radius: 5px;
+  }
+  #viewer[data-mode='both'] .viewports {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: minmax(0, 1fr);
+  }
+  #viewer[data-mode='both'] .paper p {
+    font-size: 0.92rem;
+    padding: 8px 12px;
+  }
+  #viewer[data-mode='both'] .paper p > .icon {
+    width: 26px;
+    height: 26px;
+    margin: 0 auto 7px;
+  }
+}
+@media (max-width: 850px) and (orientation: portrait), (max-width: 565px) {
+  #viewer[data-mode='both'] .viewports {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(2, minmax(150px, 1fr));
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+  #viewer[data-mode='both']
+    .viewports:has(.version:first-child iframe):has(.version:last-child .paper p) {
+    grid-template-rows: minmax(150px, 1fr) clamp(160px, 24dvh, 218px);
+  }
+}
+@media (min-width: 566px) and (max-width: 850px) {
+  #viewer .viewerTop {
+    display: flex;
+  }
+  #viewer .modes {
+    flex: 1 1 auto;
+  }
+}
+@media (max-width: 850px) and (max-height: 500px) {
+  #viewerInner {
+    --cv-gap: 6px;
+    padding-block: max(5px, env(safe-area-inset-top)) max(5px, env(safe-area-inset-bottom));
+  }
+  #viewer .viewerTop h2 {
+    display: none;
+  }
+  #viewer .viewerTop {
+    display: flex;
+  }
+  #viewer .modes {
+    flex: 1;
+  }
+}
+@media (max-width: 480px) and (max-height: 500px) {
+  #viewer .viewerTop {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+  #viewer .viewerTop h2 {
+    display: block;
+  }
+}
+@media (max-width: 370px) {
+  #viewer .modes button {
+    padding-inline: 4px;
+    font-size: 0.831rem;
+  }
+  #viewer .versionHead h3 {
+    font-size: 0.87rem;
+  }
+  #viewer .filePick {
+    font-size: 0.855rem;
+  }
+  #viewer:not([data-mode='both']) .cvLocal {
+    font-size: 0.79rem;
+    gap: 5px;
+  }
+}
+@media (max-width: 850px) and (forced-colors: active) {
+  #viewer .cvLocalLink {
+    border: 1px solid LinkText;
+  }
+}
+/* O leitor só é criado a pedido. Nenhum PDF é pré-carregado. */
+#viewer[aria-busy='true'] {
+  opacity: 0.001;
+  pointer-events: none;
+}
+#viewer .paper iframe {
+  background: transparent;
+  color-scheme: dark;
+}

@@ -1,0 +1,452 @@
+/* Candidaturas e histórico no telemóvel. Cada separador conserva a sua lista. */
+.mobileFeedIcon,
+.mobileFeedHint {
+  display: none;
+}
+@media (max-width: 850px) {
+  :is([data-section='tasks'], [data-section='log']) #stream,
+  [data-section='tasks'] #stream .workList {
+    touch-action: pan-y pinch-zoom;
+  }
+  :is(#workTools, #logFilter).facets button {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
+    padding-inline: 1px;
+    font-size: clamp(0.827rem, 3.8vw, 0.98rem);
+    letter-spacing: -0.018em;
+    gap: 5px;
+  }
+  #workTools.facets button {
+    font-size: clamp(0.81rem, 3.52vw, 0.96rem);
+  }
+  #workTools.facets .n {
+    flex: none;
+    padding-inline: 4px;
+    line-height: 1;
+    height: 1.24rem;
+    min-width: 1.24rem;
+    font-size: 0.745rem;
+  }
+  /* O tempo partilha a linha da empresa, libertando espaço para o cargo. */
+  [data-section='log'] #stream {
+    --axis: 16px;
+    --gutter: 11px;
+    --inset: clamp(12px, 4vw, 23px);
+    inset: var(--mobile-top) var(--side) max(10px, env(safe-area-inset-bottom));
+    width: auto;
+    padding: 0 var(--inset) 20px;
+    scroll-padding: 14px 0 24px;
+    border-radius: 26px;
+    box-shadow:
+      inset 0 1px 1px #ffffff28,
+      inset 0 0 0 1px #ffffff0f;
+  }
+  [data-section='log'] #stream > h2.dateRule {
+    gap: 13px;
+    font-size: 1.07rem;
+    letter-spacing: -0.02em;
+    color: #f8f8fb;
+    line-height: 1.32;
+    margin: 21px 0 9px;
+    font-weight: 625;
+  }
+  [data-section='log'] #stream > h2.dateRule:first-child {
+    margin-top: 17px;
+  }
+  .logItem {
+    position: relative;
+    --node: #c7dcf8;
+    --tone: #233047;
+  }
+  .logItem[data-kind='approve'],
+  .logItem[data-kind='review'] {
+    --node: #a9ebdc;
+    --tone: #163b37;
+  }
+  .logItem[data-kind='invalidate'] {
+    --node: #f2d394;
+    --tone: #443824;
+  }
+  .logItem[data-kind='erase'],
+  body.monoUI .logItem {
+    --node: #eee;
+    --tone: #303135;
+  }
+  .logItem:before {
+    content: '';
+    position: absolute;
+    left: var(--axis);
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #ffffff25;
+    pointer-events: none;
+  }
+  .dateRule + .logItem:before {
+    top: calc(12px + var(--axis));
+  }
+  .logItem:is(:last-child, :has(+ .dateRule)):before {
+    height: calc(12px + var(--axis));
+  }
+  .dateRule + .logItem:is(:last-child, :has(+ .dateRule)):before {
+    display: none;
+  }
+  .logItem button {
+    grid-template-columns: calc(2 * var(--axis)) minmax(0, 1fr) max-content 14px;
+    grid-template-areas: 'node company time arrow' 'node role role role' 'node state version version';
+    align-items: center;
+    gap: 3px var(--gutter);
+    padding: 12px 0 13px;
+    min-height: 48px;
+    line-height: 1.3;
+    -webkit-tap-highlight-color: transparent;
+    text-align: left;
+    white-space: normal;
+  }
+  .logItem button:before {
+    display: none;
+  }
+  .logItem button:active,
+  .logItem summary:active {
+    background-color: #ffffff12;
+  }
+  .logItem :is(summary, button):focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+  }
+  .logItem button .node {
+    grid-area: node;
+    align-self: start;
+    width: calc(2 * var(--axis));
+    height: calc(2 * var(--axis));
+    color: var(--node);
+    background: linear-gradient(145deg, #ffffff15, transparent 70%), var(--tone);
+    box-shadow:
+      inset 0 1px 1px #ffffff38,
+      inset 0 0 0 1px #ffffff0f;
+  }
+  .logItem .node .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .logItem button > .icon {
+    grid-area: arrow;
+    width: 14px;
+    height: 14px;
+    color: #ceced3;
+  }
+  .logItem button time {
+    grid-area: time;
+    justify-self: end;
+    font-size: 0.815rem;
+    line-height: 1.15;
+    font-weight: 475;
+    letter-spacing: 0.002em;
+    color: #d0d1d8;
+  }
+  .logItem .eventLabel,
+  .logItem .eventLabel > span {
+    display: contents;
+  }
+  .logItem button .logCompany {
+    grid-area: company;
+    min-width: 0;
+    font-size: 1.04rem;
+    line-height: 1.21;
+    letter-spacing: -0.02em;
+    font-weight: 615;
+    color: #fff;
+    overflow-wrap: anywhere;
+  }
+  .logItem .logDot {
+    display: none;
+  }
+  .logItem .logRole {
+    grid-area: role;
+    font-size: 0.94rem;
+    line-height: 1.34;
+    font-weight: 455;
+    color: #e4e6ea;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+  }
+  .logItem button .eventLabel strong {
+    grid-area: state;
+    letter-spacing: -0.006em;
+    line-height: 1.32;
+    font-size: 0.836rem;
+    color: var(--node);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+  }
+  .logItem button .eventVersion {
+    display: block;
+    grid-area: version;
+    justify-self: end;
+    min-width: 27px;
+    border-radius: 8px;
+    line-height: 1.25;
+    font-size: 0.735rem;
+    font-weight: 550;
+    padding: 2px 6px;
+    text-align: center;
+    background: #ffffff10;
+    color: #e3e3e8;
+  }
+  .logItem:has(details) > button {
+    padding-bottom: 1px;
+  }
+  .logItem summary {
+    list-style: none;
+    gap: 5px;
+    margin-left: calc(2 * var(--axis) + var(--gutter) - 5px);
+    padding: 0 6px 0 3px;
+    min-height: 44px;
+    border-radius: 14px;
+    font-size: 0.84rem;
+    font-weight: 500;
+    letter-spacing: -0.012em;
+    color: #e5e6ed;
+  }
+  .logItem summary::-webkit-details-marker {
+    display: none;
+  }
+  .logItem summary .icon {
+    transition: transform 0.24s var(--ease);
+  }
+  .logItem details button {
+    grid-template-areas: 'node state time arrow' 'node version time arrow';
+    padding-block: 7px;
+    border-radius: 13px;
+  }
+  .logItem details button .node {
+    align-self: center;
+    justify-self: center;
+    width: 9px;
+    height: 9px;
+    background: var(--tone);
+    box-shadow: 0 0 0 1px var(--node);
+  }
+  .logItem details button .node .icon {
+    display: none;
+  }
+  .logItem details button .eventVersion {
+    justify-self: start;
+  }
+  .logItem details button .eventLabel strong {
+    color: #e4e5e8;
+  }
+  /* O vidro acompanha cada candidatura. A lista em si não cria outra caixa. */
+  [data-section='tasks'] #stream {
+    bottom: max(9px, env(safe-area-inset-bottom));
+  }
+  body #app[data-section='tasks'] #stream .workGroup {
+    background: transparent;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+  #stream .workList {
+    gap: 13px;
+    padding: 4px 0 17px;
+    mask-image: linear-gradient(transparent, black 4px, black calc(100% - 13px), transparent);
+  }
+  #stream .workUnit {
+    --card-pad: clamp(15px, 4.4vw, 21px);
+    border-radius: 24px;
+    background: linear-gradient(145deg, #ffffff0c, transparent 55%, #ffffff04), #18191deb;
+    box-shadow:
+      inset 0 1px 1px #ffffff29,
+      inset 0 0 0 1px #ffffff0c,
+      0 6px 15px -11px #000b;
+  }
+  #stream .workUnit .unitOpen {
+    padding: var(--card-pad) var(--card-pad) 0;
+    gap: 5px;
+    line-height: 1.32;
+    width: 100%;
+    margin: 0;
+  }
+  #stream .workUnit .unitOpen:active {
+    background-color: #ffffff0b;
+  }
+  #stream .unitOpen .feedTop {
+    gap: 12px;
+    line-height: 1.26;
+    margin-bottom: 6px;
+    min-width: 0;
+  }
+  #stream .unitOpen .feedTop > span:last-child {
+    min-width: 0;
+  }
+  #stream .unitOpen .feedTop strong {
+    font-size: 1.075rem;
+    font-weight: 620;
+    letter-spacing: -0.022em;
+  }
+  #stream .unitOpen .feedTop .mark {
+    width: 41px;
+    flex-shrink: 0;
+  }
+  #stream .unitOpen .feedBody {
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 535;
+  }
+  #stream .unitOpen .feedBody:before {
+    content: '';
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  body:not(.monoUI) #stream .workGroup[data-lane='0'] .feedBody {
+    color: #c3ddfd;
+  }
+  .monoUI #stream .workGroup .feedBody {
+    color: #e8e8ec;
+  }
+  #stream .unitOpen .feedTail {
+    margin: 0;
+    color: #d2d3d9;
+    font-size: 0.84rem;
+  }
+  #stream .unitLink {
+    margin-top: 7px;
+    padding: 7px 80px 7px 0;
+    min-height: 51px;
+    gap: 6px;
+    border-color: #ffffff21;
+    color: #f7f7fa;
+    font-size: 0.919rem;
+    letter-spacing: -0.012em;
+    overflow-wrap: normal;
+  }
+  #stream .unitErase {
+    min-height: 44px;
+    padding: 0 11px;
+    right: calc(var(--card-pad) - 11px);
+    bottom: 3px;
+    line-height: 1.16;
+    font-size: 0.862rem;
+    color: #d8d9de;
+  }
+  #stream .unitErase:focus-visible {
+    outline-offset: -2px;
+  }
+  #stream .unitErase:active {
+    background: #ffffff16;
+  }
+  /* Estados vazios e a ação que dá origem a cada coluna. */
+  #app[data-section='log'] #stream .feedEmpty,
+  #app[data-section='tasks'] #stream .workList > p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    padding: 20px 14px;
+    max-width: 350px;
+    text-align: center;
+    text-wrap: balance;
+    margin: auto;
+    font-size: 1.075rem;
+    color: #f7f7fa;
+    font-weight: 600;
+    letter-spacing: -0.017em;
+    line-height: 1.32;
+    border-top: none;
+    overflow-wrap: anywhere;
+  }
+  .mobileFeedIcon {
+    display: grid;
+    place-items: center;
+    order: -1;
+    width: 56px;
+    height: 56px;
+    border-radius: 20px;
+    background: linear-gradient(140deg, #ffffff18, transparent), #ffffff09;
+    box-shadow:
+      inset 0 1px 1px #ffffff25,
+      0 3px 12px #0002;
+    margin-bottom: 16px;
+    color: #ededf3;
+  }
+  .mobileFeedIcon .icon {
+    width: 25px;
+    height: 25px;
+    stroke-width: 1.65;
+  }
+  .mobileFeedHint {
+    display: block;
+    margin-top: 8px;
+    color: #c9cbd1;
+    font-size: 0.925rem;
+    font-weight: 425;
+    letter-spacing: -0.008em;
+    line-height: 1.48;
+    text-wrap: pretty;
+  }
+}
+@media (max-width: 850px) and (prefers-contrast: no-preference) and (forced-colors: none) {
+  @supports (backdrop-filter: blur(1px)) {
+    #app[data-section='tasks'] #stream .workUnit {
+      background:
+        linear-gradient(140deg, #ffffff15, transparent 56%, #ffffff04),
+        var(--glass-sheet, #18191deb);
+      backdrop-filter: var(--through);
+    }
+  }
+}
+@media (max-width: 365px) {
+  #workTools.facets button {
+    font-size: 0.772rem;
+    gap: 3px;
+  }
+  #workTools.facets .n {
+    font-size: 0.719rem;
+    height: 1.078rem;
+    min-width: 1.078rem;
+    padding-inline: 3px;
+  }
+  [data-section='log'] #stream {
+    --axis: 14px;
+    --gutter: 8px;
+  }
+  .logItem button .logCompany {
+    font-size: 1rem;
+  }
+  .logItem .logRole {
+    font-size: 0.893rem;
+  }
+  .logItem button .eventLabel strong,
+  .logItem summary {
+    font-size: 0.81rem;
+  }
+  #stream .unitLink {
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 850px) and (max-height: 480px) {
+  .mobileFeedIcon {
+    display: none;
+  }
+  #app[data-section='log'] #stream .feedEmpty,
+  #app[data-section='tasks'] #stream .workList > p {
+    padding-block: 6px;
+  }
+}
+@media (max-width: 850px) and (prefers-reduced-motion: reduce) {
+  .logItem summary .icon {
+    transition: none;
+  }
+}
+@media (max-width: 850px) and (forced-colors: active) {
+  .logItem .node,
+  #app[data-section='tasks'] #stream .workUnit {
+    border: 1px solid CanvasText;
+  }
+}
