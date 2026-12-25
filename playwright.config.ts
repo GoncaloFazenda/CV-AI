@@ -10,15 +10,16 @@ export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: false,
   workers: 1,
-  timeout: 32000,
-  expect: { timeout: 6000 },
+  // Shared runners also render the glass and motion effects in software.
+  timeout: process.env.CI ? 90_000 : 32_000,
+  expect: { timeout: process.env.CI ? 10_000 : 6_000 },
   reporter: 'list',
   use: {
     baseURL,
     locale: 'pt-PT',
     timezoneId: 'Europe/Lisbon',
     screenshot: 'only-on-failure',
-    trace: 'retain-on-failure',
+    trace: process.env.CI ? 'off' : 'retain-on-failure',
     viewport: { width: 1440, height: 900 },
     launchOptions: {
       executablePath,

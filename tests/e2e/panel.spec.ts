@@ -255,7 +255,7 @@ test('rascunho e histórico locais, sem transmissão de dados', async ({ page })
   expect(writes).toEqual([]);
 });
 
-test('aparência persistente, navegação e leitor de PDF apenas no navegador', async ({ page }) => {
+test('aparência persistente e navegação nas definições', async ({ page }) => {
   await page.locator('#appearanceButton').click();
   await page.locator('#sceneChoice').click();
   await page.locator('button[data-scene=tide]').click();
@@ -265,17 +265,6 @@ test('aparência persistente, navegação e leitor de PDF apenas no navegador', 
   await expect(page.locator('body')).toHaveClass(/monoUI/);
   await expect(page.locator('#wallField')).toHaveAttribute('data-art', 'tide');
   await expect(page.locator('#wallField')).not.toHaveClass(/monochrome/);
-  await page.locator('#showCv').click();
-  await expect(page.locator('#viewer')).toBeVisible();
-  await expect(page.locator('#viewer iframe')).toHaveCount(0);
-  await page.locator('#file-old').setInputFiles({
-    name: 'teste.pdf',
-    mimeType: 'application/pdf',
-    buffer: Buffer.from('%PDF-1.4\n%%EOF'),
-  });
-  await expect(page.locator('#viewer iframe')).toHaveAttribute('src', /^blob:/);
-  await page.locator('#cvClose').click();
-  await expect(page.locator('#viewer iframe')).toHaveCount(0);
   await page.locator('#settingsButton').click();
   await expect(page.locator('#checkedOn')).toHaveText('22/12/2026');
   await page.locator('[data-panel="searchList"]').click();
@@ -283,6 +272,42 @@ test('aparência persistente, navegação e leitor de PDF apenas no navegador', 
   await page.locator('#leaveSources').click();
   await expect(page.locator('#pageTitle')).toHaveText('Vagas');
 });
+
+for (const mode of ['nativo', 'alternativo'] as const) {
+  test('o currículo permanece no dispositivo com o modo de PDF ' + mode, async ({ page }) => {
+    // Exercise the real capability first, then simulate the opposite on
+    // a separate page. Headless Chromium and desktop Brave may differ.
+    const inline = await page.evaluate((simulateOther) => {
+      const supported = navigator.pdfViewerEnabled !== false;
+      if (!simulateOther) return supported;
+      Object.defineProperty(navigator, 'pdfViewerEnabled', { value: !supported });
+      return !supported;
+    }, mode === 'alternativo');
+    await page.locator('#showCv').click();
+    const viewer = page.locator('#viewer');
+    const frame = viewer.locator('iframe');
+    const link = viewer.getByRole('link', { name: /Abrir o PDF da versão antiga/ });
+    await expect(viewer).toBeVisible();
+    await expect(frame).toHaveCount(0);
+    await page.locator('#file-old').setInputFiles({
+      name: 'teste.pdf',
+      mimeType: 'application/pdf',
+      buffer: Buffer.from('%PDF-1.4\n%%EOF'),
+    });
+    if (inline) {
+      await expect(frame).toHaveAttribute('src', /^blob:/);
+      await expect(frame).toHaveAttribute('referrerpolicy', 'no-referrer');
+      await expect(link).toHaveCount(0);
+    } else {
+      await expect(frame).toHaveCount(0);
+      await expect(link).toHaveAttribute('href', /^blob:/);
+      await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+    await page.locator('#cvClose').click();
+    await expect(viewer.locator('iframe, .cvLocalLink')).toHaveCount(0);
+    await expect(page.locator('#file-old')).toHaveValue('');
+  });
+}
 
 test('o avião abre a página inicial e o menu continua independente', async ({ page }) => {
   for (const width of [320, 390, 1440]) {

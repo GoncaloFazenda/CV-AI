@@ -27,7 +27,9 @@ O Playwright prefere o executável definido em `PLAYWRIGHT_EXECUTABLE_PATH`. Em 
 | `pnpm build`                   | Compilação do App Router em modo de produção                      | `apps/web` e os pacotes importados                            |
 | `pnpm test:e2e`                | Percursos reais no browser sobre a compilação anterior            | `tests/e2e` e os ficheiros de diagnóstico em `test-results`   |
 
-Depois de `pnpm check`, volta a compilar antes dos testes de navegador. `pnpm exec playwright test tests/e2e/panel.spec.ts` isola os percursos do painel, incluindo gestos e movimento reduzido. O Playwright guarda um traço e uma captura quando há falhas. Abre o traço com `pnpm exec playwright show-trace caminho/trace.zip`. Estes ficheiros ficam fora do Git.
+Depois de `pnpm check`, volta a compilar antes dos testes de navegador. `pnpm exec playwright test tests/e2e/panel.spec.ts` isola os percursos do painel, incluindo gestos e movimento reduzido. Num teste local com falha, o Playwright guarda um traço e uma captura. Abre o traço com `pnpm exec playwright show-trace caminho/trace.zip`. Estes ficheiros ficam fora do Git.
+
+No GitHub Actions, os testes dispõem de mais tempo para a renderização em Linux e dispensam a gravação contínua de traços. O teste do currículo verifica o comportamento do navegador de teste e simula a capacidade oposta numa página isolada. Com leitor integrado, o PDF abre na ficha. Sem leitor, fica disponível uma ligação local para abrir o documento. Nos dois casos, fechar o visualizador remove o acesso ao ficheiro.
 
 ## Percurso manual
 
