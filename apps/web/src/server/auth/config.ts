@@ -1,8 +1,8 @@
 import 'server-only';
 
 export function authConfig() {
-  const url = process.env.SUPABASE_URL;
-  const key = process.env.SUPABASE_PUBLISHABLE_KEY;
+  const url = process.env.NEON_AUTH_BASE_URL;
+  const key = process.env.NEON_AUTH_COOKIE_SECRET;
   const origin = process.env.APP_ORIGIN;
   if (!url || !origin || !key || !process.env.DATABASE_URL) return null;
   const app = URL.parse(origin);
@@ -18,8 +18,13 @@ export function authConfig() {
     )
       return null;
   }
-  if (key.startsWith('sb_secret_')) return null;
-  return { url: auth.origin, key, origin: app.origin, secure: app.protocol === 'https:' };
+  if (key.length < 32 || auth.search || auth.hash) return null;
+  return {
+    url: auth.href.replace(/\/$/, ''),
+    key,
+    origin: app.origin,
+    secure: app.protocol === 'https:',
+  };
 }
 
 export const privateHeaders = {

@@ -123,11 +123,11 @@
         }
       },
       "foreignKeys": {
-        "jobs_owner_id_users_id_fk": {
-          "name": "jobs_owner_id_users_id_fk",
+        "jobs_owner_id_user_id_fk": {
+          "name": "jobs_owner_id_user_id_fk",
           "tableFrom": "jobs",
-          "tableTo": "users",
-          "schemaTo": "auth",
+          "tableTo": "user",
+          "schemaTo": "neon_auth",
           "columnsFrom": [
             "owner_id"
           ],
@@ -148,8 +148,8 @@
           "to": [
             "cv_ai_web"
           ],
-          "using": "\"cv_ai\".\"jobs\".\"owner_id\" = (select auth.uid())",
-          "withCheck": "\"cv_ai\".\"jobs\".\"owner_id\" = (select auth.uid())"
+          "using": "\"cv_ai\".\"jobs\".\"owner_id\" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)",
+          "withCheck": "\"cv_ai\".\"jobs\".\"owner_id\" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)"
         }
       },
       "checkConstraints": {
@@ -204,11 +204,11 @@
       },
       "indexes": {},
       "foreignKeys": {
-        "profiles_owner_id_users_id_fk": {
-          "name": "profiles_owner_id_users_id_fk",
+        "profiles_owner_id_user_id_fk": {
+          "name": "profiles_owner_id_user_id_fk",
           "tableFrom": "profiles",
-          "tableTo": "users",
-          "schemaTo": "auth",
+          "tableTo": "user",
+          "schemaTo": "neon_auth",
           "columnsFrom": [
             "owner_id"
           ],
@@ -229,8 +229,8 @@
           "to": [
             "cv_ai_web"
           ],
-          "using": "\"cv_ai\".\"profiles\".\"owner_id\" = (select auth.uid())",
-          "withCheck": "\"cv_ai\".\"profiles\".\"owner_id\" = (select auth.uid())"
+          "using": "\"cv_ai\".\"profiles\".\"owner_id\" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)",
+          "withCheck": "\"cv_ai\".\"profiles\".\"owner_id\" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)"
         }
       },
       "checkConstraints": {

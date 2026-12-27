@@ -14,24 +14,23 @@ export async function oauth(request: Request, action: 'login' | 'callback' | 'lo
       headers: { ...privateHeaders, Location: new URL(path, settings.origin).href },
     });
   try {
-    const { auth } = await serverAuth(settings);
+    const auth = serverAuth(settings);
     if (action === 'login') {
-      const { data, error } = await auth.signInWithOAuth({
+      const { data, error } = await auth.signIn.social({
         provider: 'google',
-        options: { redirectTo: settings.origin + '/auth/callback', skipBrowserRedirect: true },
+        callbackURL: settings.origin + '/vagas',
+        errorCallbackURL: settings.origin + '/inicio?login=callback',
+        disableRedirect: true,
       });
-      if (error || !data.url || new URL(data.url).origin !== settings.url)
-        return destination('/?login=unavailable');
+      if (error || !data?.url || new URL(data.url).origin !== new URL(settings.url).origin)
+        return destination('/inicio?login=unavailable');
       return destination(data.url);
     }
     if (action === 'logout') {
-      const { error } = await auth.signOut({ scope: 'local' });
+      const { error } = await auth.signOut();
       return destination(error ? '/vagas?login=logout' : '/');
     }
-    const code = new URL(request.url).searchParams.get('code');
-    if (!code || code.length > 2048) return destination('/?login=callback');
-    const { data, error } = await auth.exchangeCodeForSession(code);
-    return destination(error || !data.user ? '/?login=callback' : '/vagas');
+    return destination('/?login=callback');
   } catch {
     return destination(action === 'logout' ? '/vagas?login=logout' : '/?login=unavailable');
   }

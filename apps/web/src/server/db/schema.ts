@@ -15,8 +15,8 @@ import type { AnyPgColumn } from 'drizzle-orm/pg-core';
 
 export const space = pgSchema('cv_ai');
 const web = pgRole('cv_ai_web').existing();
-// Supabase owns this table. It must not be managed by the application's migrations.
-const users = pgSchema('auth').table('users', { id: uuid().primaryKey() });
+// Neon owns this table. It must not be managed by the application's migrations.
+const users = pgSchema('neon_auth').table('user', { id: uuid().primaryKey() });
 const owner = () =>
   uuid('owner_id')
     .notNull()
@@ -29,7 +29,7 @@ const technologies = () =>
 const location = () => varchar({ length: 120 }).notNull().default('');
 
 function ownRows(name: string, column: AnyPgColumn) {
-  const allowed = sql`${column} = (select auth.uid())`;
+  const allowed = sql`${column} = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)`;
   return pgPolicy(name, { for: 'all', to: web, using: allowed, withCheck: allowed });
 }
 

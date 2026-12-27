@@ -29,7 +29,7 @@ test('autenticação de teste, perfil, gravação, isolamento e saída', async (
   await expect(page).toHaveURL(baseURL + '/conta');
   await expect(page.getByText('A tua lista está vazia')).toBeVisible();
   expect(
-    (await page.context().cookies()).some((c) => c.name.includes('auth-token') && c.httpOnly),
+    (await page.context().cookies()).some((c) => c.name.includes('session_token') && c.httpOnly),
   ).toBe(true);
   await page.getByRole('button', { name: 'O meu perfil' }).click();
   await page.getByLabel('Nome', { exact: true }).fill('Conta A');

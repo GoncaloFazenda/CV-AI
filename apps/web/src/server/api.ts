@@ -1,8 +1,8 @@
 import 'server-only';
-import { messages, accountId, type ErrorCode } from '@cv-ai/contracts';
+import { messages, type ErrorCode } from '@cv-ai/contracts';
 import type { ZodType } from 'zod';
 import { allowedOrigin, authConfig, privateHeaders } from './auth/config';
-import { serverAuth } from './auth/server';
+import { verifiedOwner } from './auth/server';
 import { asUser } from './db';
 import type { UserStore } from './db/queries';
 
@@ -43,14 +43,10 @@ export async function handle<T>(
   if (request.method !== 'GET' && !token && !allowedOrigin(request, config.origin))
     return failure('forbidden');
   try {
-    const { auth } = await serverAuth(config, !token);
-    const { data, error } = await auth.getUser(token);
-    if (error && (!error.status || error.status >= 500) && error.name !== 'AuthSessionMissingError')
-      return failure('unavailable');
-    const id = accountId.safeParse(data.user?.id);
-    if (error || !id.success) return failure('unauthorized');
+    const id = await verifiedOwner(config, token);
+    if (!id) return failure('unauthorized');
     const run = await prepare();
-    const result = await asUser(id.data, async (store) => output.parse(await run(store)));
+    const result = await asUser(id, async (store) => output.parse(await run(store)));
     return Response.json(result, { status: success, headers: privateHeaders });
   } catch (error) {
     if (error instanceof ApiError) return failure(error.code);

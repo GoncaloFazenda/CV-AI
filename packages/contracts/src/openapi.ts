@@ -45,12 +45,14 @@ export function openapi() {
       title: 'CV AI',
       version: '1.0.0',
       description:
-        'Dados privados da conta autenticada. Na web, a sessão usa cookies SSR e a escrita requer a origem configurada. Clientes externos usam um token de acesso do Supabase.',
+        'Dados privados da conta autenticada. Na web, a sessão usa cookies SSR e a escrita requer a origem configurada. Clientes externos usam um token de sessão assinado do Better Auth.',
     },
     servers: [{ url: '/api/v1' }],
     security: [{ accessToken: [] }],
     components: {
-      securitySchemes: { accessToken: { type: 'http', scheme: 'bearer', bearerFormat: 'JWT' } },
+      securitySchemes: {
+        accessToken: { type: 'http', scheme: 'bearer', bearerFormat: 'session_token' },
+      },
     },
     paths: {
       '/profile': {

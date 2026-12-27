@@ -1,20 +1,14 @@
 import 'server-only';
-import { cache } from 'react';
-import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
+import { cache } from 'react';
 import { redirect } from 'next/navigation';
 import { authConfig } from './config';
-
-// Cache only within this render. A shared layout can outlive a session,
-// so each private page independently requests the verified identity.
+import { verifiedOwner } from './server';
 export const requirePanelOwner = cache(async () => {
-  const jar = await cookies();
+  await cookies();
   const config = authConfig();
   if (!config) redirect('/inicio?login=config');
-  const client = createServerClient(config.url, config.key, {
-    cookies: { getAll: () => jar.getAll(), setAll: () => {} },
-  });
-  const { data, error } = await client.auth.getUser();
-  if (error || !data.user) redirect('/inicio?login=session');
-  return data.user.id;
+  const id = await verifiedOwner(config).catch(() => redirect('/inicio?login=unavailable'));
+  if (!id) redirect('/inicio?login=session');
+  return id;
 });

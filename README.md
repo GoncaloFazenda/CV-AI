@@ -6,7 +6,7 @@ Compara vagas de tecnologia, vê o que explica o encaixe com o perfil e acompanh
 
 [Arquitetura](docs/arquitetura.md) · [Sistema visual](packages/ui/README.md) · [Contas](docs/contas.md) · [API](docs/openapi.json) · [Testes](docs/verificacao.md)
 
-O projeto usa Next.js, React e TypeScript. O painel local funciona sem conta nem credenciais. Para ativar contas, a aplicação usa Supabase Auth, PostgreSQL e Drizzle. O catálogo corresponde à edição de 22 de dezembro de 2026 e alguns anúncios podem já ter fechado.
+O projeto usa Next.js, React e TypeScript. O painel local funciona sem conta nem credenciais. Para ativar contas, a aplicação usa Better Auth no Neon, PostgreSQL e Drizzle. O catálogo corresponde à edição de 22 de dezembro de 2026 e alguns anúncios podem já ter fechado.
 
 ## Experimentar em três passos
 

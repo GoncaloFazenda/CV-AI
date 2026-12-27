@@ -1,5 +1,5 @@
 -- No password in migrations. A database operator enables LOGIN separately.
-CREATE ROLE cv_ai_web NOLOGIN NOINHERIT NOSUPERUSER NOCREATEDB NOCREATEROLE NOBYPASSRLS;
+CREATE ROLE cv_ai_web NOLOGIN NOINHERIT NOCREATEDB NOCREATEROLE;
 --> statement-breakpoint
 CREATE SCHEMA "cv_ai";
 --> statement-breakpoint
@@ -34,11 +34,11 @@ CREATE TABLE "cv_ai"."profiles" (
 );
 --> statement-breakpoint
 ALTER TABLE "cv_ai"."profiles" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
-ALTER TABLE "cv_ai"."jobs" ADD CONSTRAINT "jobs_owner_id_users_id_fk" FOREIGN KEY ("owner_id") REFERENCES "auth"."users"("id") ON DELETE cascade ON UPDATE no action;--> statement-breakpoint
-ALTER TABLE "cv_ai"."profiles" ADD CONSTRAINT "profiles_owner_id_users_id_fk" FOREIGN KEY ("owner_id") REFERENCES "auth"."users"("id") ON DELETE cascade ON UPDATE no action;--> statement-breakpoint
+ALTER TABLE "cv_ai"."jobs" ADD CONSTRAINT "jobs_owner_id_user_id_fk" FOREIGN KEY ("owner_id") REFERENCES "neon_auth"."user"("id") ON DELETE cascade ON UPDATE no action;--> statement-breakpoint
+ALTER TABLE "cv_ai"."profiles" ADD CONSTRAINT "profiles_owner_id_user_id_fk" FOREIGN KEY ("owner_id") REFERENCES "neon_auth"."user"("id") ON DELETE cascade ON UPDATE no action;--> statement-breakpoint
 CREATE UNIQUE INDEX "unique_source_per_owner" ON "cv_ai"."jobs" USING btree ("owner_id","url");--> statement-breakpoint
-CREATE POLICY "own_jobs" ON "cv_ai"."jobs" AS PERMISSIVE FOR ALL TO "cv_ai_web" USING ("cv_ai"."jobs"."owner_id" = (select auth.uid())) WITH CHECK ("cv_ai"."jobs"."owner_id" = (select auth.uid()));--> statement-breakpoint
-CREATE POLICY "own_profile" ON "cv_ai"."profiles" AS PERMISSIVE FOR ALL TO "cv_ai_web" USING ("cv_ai"."profiles"."owner_id" = (select auth.uid())) WITH CHECK ("cv_ai"."profiles"."owner_id" = (select auth.uid()));
+CREATE POLICY "own_jobs" ON "cv_ai"."jobs" AS PERMISSIVE FOR ALL TO "cv_ai_web" USING ("cv_ai"."jobs"."owner_id" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)) WITH CHECK ("cv_ai"."jobs"."owner_id" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid));--> statement-breakpoint
+CREATE POLICY "own_profile" ON "cv_ai"."profiles" AS PERMISSIVE FOR ALL TO "cv_ai_web" USING ("cv_ai"."profiles"."owner_id" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid)) WITH CHECK ("cv_ai"."profiles"."owner_id" = (select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid));
 --> statement-breakpoint
 ALTER TABLE cv_ai.jobs FORCE ROW LEVEL SECURITY;
 --> statement-breakpoint
@@ -48,9 +48,9 @@ REVOKE ALL ON SCHEMA cv_ai FROM PUBLIC;
 --> statement-breakpoint
 REVOKE ALL ON ALL TABLES IN SCHEMA cv_ai FROM PUBLIC;
 --> statement-breakpoint
-GRANT USAGE ON SCHEMA cv_ai, auth TO cv_ai_web;
+GRANT USAGE ON SCHEMA cv_ai TO cv_ai_web;
 --> statement-breakpoint
-GRANT EXECUTE ON FUNCTION auth.uid() TO cv_ai_web;
+GRANT USAGE ON TYPE cv_ai.work_mode TO cv_ai_web;
 --> statement-breakpoint
 GRANT SELECT, INSERT ON cv_ai.jobs, cv_ai.profiles TO cv_ai_web;
 --> statement-breakpoint

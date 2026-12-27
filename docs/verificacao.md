@@ -61,6 +61,6 @@ Para repetir os testes isolados, usa `pnpm exec playwright test tests/e2e/site.s
 
 ## Limites e manutenção
 
-A suíte de contas substitui o fornecedor externo por um serviço local. Exercita os pedidos, cookies, redirecionamentos, operações do Drizzle e políticas da base de dados. A identidade é simulada e o Postgres corre com PGlite. Antes de disponibilizar contas reais, segue a [validação de Google e Supabase](contas.md) num ambiente próprio e confirma o isolamento com dois utilizadores. Para validar toque, leitor de ecrã, teclado virtual e barras dinâmicas do browser, repete os percursos num telemóvel físico.
+A suíte de contas substitui o fornecedor externo por um serviço local. Exercita os pedidos, cookies, redirecionamentos, operações do Drizzle e políticas da base de dados. A identidade é simulada e o Postgres corre com PGlite. Antes de disponibilizar contas reais, segue a [validação de Google e Neon](contas.md) num ambiente próprio e confirma o isolamento com dois utilizadores. Para validar toque, leitor de ecrã, teclado virtual e barras dinâmicas do browser, repete os percursos num telemóvel físico.
 
 Ao atualizar dependências, revê o ficheiro de bloqueio e corre `pnpm audit`. As substituições em `pnpm-workspace.yaml` fixam versões de dependências transitivas das ferramentas de desenvolvimento. As exceções à idade de publicação estão limitadas a versões explícitas. Remove as exceções quando deixarem de ser necessárias e repete a instalação limpa, as verificações e a exportação do sistema visual.

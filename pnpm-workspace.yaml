@@ -3,6 +3,7 @@ packages:
   - packages/*
 
 allowBuilds:
+  core-js: false
   '@parcel/watcher': false
   esbuild: true
   sharp: true
@@ -18,10 +19,4 @@ overrides:
 
 minimumReleaseAgeExclude:
   - '@hookform/resolvers@7.0.25'
-  - '@supabase/auth-js@2.121.0'
-  - '@supabase/functions-js@2.121.0'
-  - '@supabase/postgrest-js@2.121.0'
-  - '@supabase/realtime-js@2.121.0'
-  - '@supabase/storage-js@2.121.0'
-  - '@supabase/supabase-js@2.121.0'
   - lucide-react@1.95.0

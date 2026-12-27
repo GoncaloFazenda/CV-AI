@@ -3,7 +3,7 @@
   "info": {
     "title": "CV AI",
     "version": "1.0.0",
-    "description": "Dados privados da conta autenticada. Na web, a sessão usa cookies SSR e a escrita requer a origem configurada. Clientes externos usam um token de acesso do Supabase."
+    "description": "Dados privados da conta autenticada. Na web, a sessão usa cookies SSR e a escrita requer a origem configurada. Clientes externos usam um token de sessão assinado do Better Auth."
   },
   "servers": [
     {
@@ -20,7 +20,7 @@
       "accessToken": {
         "type": "http",
         "scheme": "bearer",
-        "bearerFormat": "JWT"
+        "bearerFormat": "session_token"
       }
     }
   },

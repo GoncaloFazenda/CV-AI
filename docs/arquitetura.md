@@ -43,13 +43,13 @@ Os dois grupos do App Router têm documentos distintos para separar as folhas de
 
 O MVP guarda as vagas por proprietário. A mesma ligação pode ser guardada por duas pessoas sem partilhar a avaliação, a data de leitura ou o perfil. A unicidade usa o URL normalizado e o proprietário. Uma vaga sem URL é admissível. Não uses só o título e a empresa para fundir anúncios. Na futura importação, guarda identificadores por fonte e mantém os estados do utilizador em separado dos dados públicos.
 
-O [Drizzle Kit](https://orm.drizzle.team/docs/migrations) gera uma sequência de migrações. Revê o SQL e acrescenta as concessões necessárias em mudanças de esquema. O histórico e os instantâneos são guardados no repositório. A base de autenticação permanece sob controlo do Supabase.
+O [Drizzle Kit](https://orm.drizzle.team/docs/migrations) gera uma sequência de migrações. Revê o SQL e acrescenta as concessões necessárias em mudanças de esquema. O histórico e os instantâneos são guardados no repositório. A base de autenticação permanece sob controlo do Neon.
 
 Os erros esperados têm códigos estáveis e ações no próprio ecrã. Não exponhas detalhes de servidor. Os testes isolados exercitam as respostas de erro sem serviços externos. Para observabilidade futura, recolhe apenas informação técnica necessária e revista. Não registes tokens, formulários, currículos ou notas.
 
 ## Quando o problema justificar outra etapa
 
-- **Catálogo e agendamento.** Começa por fontes autorizadas e condições de utilização revistas. Podes usar Supabase Cron para rondas curtas idempotentes. Se o volume exigir tarefas demoradas e retentativas independentes, avalia um processo de trabalho separado. Não existe tarefa agendada nesta base.
+- **Catálogo e agendamento.** Começa por fontes autorizadas e condições de utilização revistas. Podes usar um agendador para rondas curtas idempotentes. Se o volume exigir tarefas demoradas e retentativas independentes, avalia um processo de trabalho separado. Não existe tarefa agendada nesta base.
 - **Aplicação móvel.** React Native com Expo pode consumir o mesmo contrato REST e as regras puras. Leva as escalas e os princípios de interação do sistema visual para controlos nativos. Evita transportar folhas CSS e gestos de rato para o ambiente móvel.
 - **Serviço dedicado.** Só justifica separar um serviço, por exemplo com NestJS, quando existirem necessidades independentes de operação ou evolução. Conserva os contratos e a fronteira por utilizador.
 - **Antes de aceitar dados de terceiros.** Confirma autorização, privacidade, retenção, eliminação de conta, limites de utilização, ambientes e recuperação operacional. Estes processos estão fora da demonstração e merecem decisão própria antes de abrir o produto ao público.

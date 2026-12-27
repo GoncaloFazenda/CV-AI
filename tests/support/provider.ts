@@ -2,71 +2,75 @@ import { createServer } from 'node:http';
 import { once } from 'node:events';
 import { alice, bob } from './postgres';
 
-// This is a local HTTP double for the provider. Never started by the app or deployed.
 export async function startProvider(appOrigin: string) {
-  const example = (id: string) => ({
-    id,
-    aud: 'authenticated',
-    role: 'authenticated',
-    email: (id === alice ? 'alice' : 'bob') + '@example.invalid',
-    app_metadata: { provider: 'google' },
-    user_metadata: {},
-    created_at: '2026-01-01T00:00:00.000Z',
-  });
   const server = createServer(async (req, res) => {
     const url = new URL(req.url ?? '/', 'http://127.0.0.1');
+    const cookie = req.headers.cookie ?? '';
+    const session = '__Secure-neon-auth.session_token';
+    const flags = '; HttpOnly; Secure; SameSite=Lax; Path=/';
     res.setHeader('content-type', 'application/json');
-    const invalid = () => {
-      res.writeHead(401);
-      res.end(JSON.stringify({ message: 'Session missing', code: 'session_not_found' }));
-    };
-    if (
-      url.pathname === '/auth/v1/authorize' &&
-      url.searchParams.get('provider') === 'google' &&
-      url.searchParams.get('redirect_to') === appOrigin + '/auth/callback' &&
-      url.searchParams.has('code_challenge')
-    ) {
-      res.writeHead(303, { location: appOrigin + '/auth/callback?code=example-alice' });
+    if (url.pathname === '/sign-in/social' && req.method === 'POST') {
+      let raw = '';
+      for await (const chunk of req) raw += chunk;
+      const body = JSON.parse(raw);
+      if (body.provider === 'google' && body.callbackURL === appOrigin + '/vagas') {
+        res.setHeader('set-cookie', '__Secure-neon-auth.session_challenge=test' + flags);
+        res.end(
+          JSON.stringify({ url: 'http://' + req.headers.host + '/authorize', redirect: false }),
+        );
+        return;
+      }
+    }
+    if (url.pathname === '/authorize') {
+      res.writeHead(302, { location: appOrigin + '/vagas?neon_auth_session_verifier=example' });
       res.end();
       return;
     }
-    if (url.pathname === '/auth/v1/token' && url.searchParams.get('grant_type') === 'pkce') {
-      let body = '';
-      for await (const chunk of req) body += chunk;
-      try {
-        const data = JSON.parse(body);
-        if (data.auth_code !== 'example-alice' || !data.code_verifier) return invalid();
-        res.end(
-          JSON.stringify({
-            access_token: 'example-alice-token',
-            token_type: 'bearer',
-            expires_in: 3600,
-            refresh_token: 'example-refresh',
-            user: example(alice),
-          }),
-        );
-      } catch {
-        invalid();
-      }
-      return;
-    }
-    if (url.pathname === '/auth/v1/user') {
+    if (url.pathname === '/get-session') {
+      const exchange =
+        url.searchParams.get('neon_auth_session_verifier') === 'example' &&
+        cookie.includes('session_challenge=test');
+      if (exchange) res.setHeader('set-cookie', session + '=example-alice-token' + flags);
       const id =
-        req.headers.authorization === 'Bearer example-alice-token'
+        exchange || cookie.includes(session + '=example-alice-token')
           ? alice
-          : req.headers.authorization === 'Bearer example-bob-token'
+          : cookie.includes(session + '=example-bob-token')
             ? bob
             : null;
-      if (!id) return invalid();
-      res.end(JSON.stringify(example(id)));
+      res.end(
+        JSON.stringify(
+          id
+            ? {
+                user: {
+                  id,
+                  createdAt: new Date(),
+                  updatedAt: new Date(),
+                  email: 'user@example.invalid',
+                  name: 'Test',
+                },
+                session: {
+                  createdAt: new Date(),
+                  updatedAt: new Date(),
+                  id: 'session',
+                  userId: id,
+                  expiresAt: new Date(Date.now() + 3600000).toISOString(),
+                },
+              }
+            : null,
+        ),
+      );
       return;
     }
-    if (url.pathname === '/auth/v1/logout') {
-      res.writeHead(204);
-      res.end();
+    if (url.pathname === '/sign-out') {
+      res.setHeader('set-cookie', [
+        session + '=' + flags + '; Max-Age=0',
+        '__Secure-neon-auth.session_data=' + flags + '; Max-Age=0',
+      ]);
+      res.end(JSON.stringify({ success: true }));
       return;
     }
-    invalid();
+    res.writeHead(401);
+    res.end('{}');
   });
   server.listen(0, '127.0.0.1');
   await once(server, 'listening');
