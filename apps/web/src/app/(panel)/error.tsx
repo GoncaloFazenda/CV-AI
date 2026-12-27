@@ -14,7 +14,7 @@ export default function PanelError({ retry }: { error: unknown; retry: () => voi
             <button type="button" className="glass pill primary" onClick={() => retry()}>
               Tentar novamente
             </button>
-            <a className="glass pill routeControl" href="/inicio">
+            <a className="glass pill routeControl" href="/home">
               Voltar ao início
             </a>
           </div>

@@ -46,7 +46,8 @@ function readEntrance(frame) {
   const back =
     first && !hash && performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
   const restored = back && history.state?.cvAiSearch;
-  const preset = base === '/demo' && readDemoSearch(typeof restored === 'string' ? restored : hash);
+  const preset =
+    base === '/explorar' && readDemoSearch(typeof restored === 'string' ? restored : hash);
   if (preset) {
     session.filter = session.boardFilters.inbox = 'all';
     session.salaryOnly = preset.salary;

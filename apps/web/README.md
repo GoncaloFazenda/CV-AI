@@ -6,15 +6,15 @@ Trabalha a partir da raiz do workspace. `pnpm dev` serve o site em http://127.0.
 
 | Rota              | Função                                                                      |
 | ----------------- | --------------------------------------------------------------------------- |
-| `/`               | Redireciona para `/demo` localmente ou `/inicio` com contas configuradas.   |
-| `/demo`           | Painel do catálogo com persistência no navegador                            |
-| `/inicio`         | Apresentação, percurso das vagas, simulador de cidades e entrada com Google |
+| `/`               | Abre `/home` sem sessão e `/vagas` com sessão válida.                       |
+| `/explorar`       | Painel do catálogo com persistência no navegador                            |
+| `/home`           | Apresentação, percurso das vagas, simulador de cidades e entrada com Google |
 | `/sistema`        | Galeria reutilizável e opções de aparência                                  |
 | `/vagas`          | Mesmo painel, com dados locais separados por conta verificada               |
 | `/conta`          | Vagas pessoais, criação de anúncios, perfil da conta e saída                |
 | `/api/v1/openapi` | Descrição das rotas e formatos de dados                                     |
 
-Os caminhos de cada área ficam dentro da respetiva base. Por exemplo, o histórico em `/demo/historico` corresponde a `/vagas/historico` com sessão. O [mapa completo](src/features/panel/README.md) inclui os quatro separadores das definições.
+Os caminhos de cada área ficam dentro da respetiva base. Por exemplo, o histórico em `/explorar/historico` corresponde a `/vagas/historico` com sessão. O [mapa completo](src/features/panel/README.md) inclui os quatro separadores das definições.
 
 No painel, escolhe **Definições → Dados** para acederes às ferramentas adicionais. Com sessão iniciada, **Gerir conta e vagas pessoais** leva-te a `/conta`. Abre o ícone de pessoa para mudar o perfil da conta ou terminar a sessão. O logótipo do painel abre a página inicial. O perfil de candidatura nas Definições do painel é independente e serve para preparar rascunhos locais.
 

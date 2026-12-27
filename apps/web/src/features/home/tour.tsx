@@ -73,7 +73,8 @@ export function Tour({
   const active = jobs[index];
   useJourneyHistory(section, initial, chosen, step, active?.id);
   if (!active) return null;
-  const jobLink = chosen && !fallback ? searchLink(chosen, active.id) : '/demo#vaga=' + active.id;
+  const jobLink =
+    chosen && !fallback ? searchLink(chosen, active.id) : '/explorar#vaga=' + active.id;
   function move(delta: number) {
     setCard((prev) => ({
       selected: jobs[(locate(prev.selected) + delta + jobs.length) % jobs.length]!.id,
@@ -160,7 +161,7 @@ export function Tour({
                 <ArrowRight />
               </IconButton>
             )}
-            <a href={step === 'track' ? '/demo/candidaturas' : jobLink}>
+            <a href={step === 'track' ? '/explorar/candidaturas' : jobLink}>
               {step === 'track' ? 'Ver candidaturas' : 'Abrir esta vaga'}{' '}
               <ArrowUpRight size={17} aria-hidden />
             </a>

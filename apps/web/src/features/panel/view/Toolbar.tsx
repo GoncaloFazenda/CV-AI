@@ -10,7 +10,7 @@ export function Toolbar() {
             <div className="pagePicker">
               <a
                 className="mark appicon"
-                href="/inicio"
+                href="/home"
                 aria-label="CV-AI, início"
                 data-tip="Página inicial"
               >

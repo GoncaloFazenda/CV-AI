@@ -1,5 +1,5 @@
 /** Paths are shared by the public links, the panel and the App Router entries. */
-export type PanelBase = '/demo' | '/vagas';
+export type PanelBase = '/explorar' | '/vagas';
 
 export const workspacePages = {
   tasks: { title: 'Candidaturas', path: '/candidaturas' },

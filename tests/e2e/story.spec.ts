@@ -3,7 +3,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test';
 async function open(page: Page, width: number, height: number) {
   await page.setViewportSize({ width, height });
   await page.emulateMedia({ reducedMotion: 'no-preference', forcedColors: 'none' });
-  await page.goto('/inicio');
+  await page.goto('/home');
   await page.locator('[data-story="ready"]').waitFor();
   await page.evaluate(() => document.fonts.ready);
 }
@@ -412,7 +412,7 @@ test('o fundo escolhido na visita está visível antes de a demonstração ficar
   const hue = page.locator('#appearanceButton .icon');
   let initialColor;
   try {
-    await page.goto('/demo', { waitUntil: 'commit' });
+    await page.goto('/explorar', { waitUntil: 'commit' });
     await expect(sea).toHaveCSS('opacity', '1');
     await expect(scene).toHaveCSS('filter', 'none');
     await expect(page.locator('#app')).not.toHaveAttribute('data-ready', 'true');

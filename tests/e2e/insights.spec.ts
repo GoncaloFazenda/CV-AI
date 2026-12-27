@@ -12,7 +12,7 @@ test('o orçamento acompanha a vaga entre vistas e repõe o foco ao fechar um n�
 }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
-  await page.goto('/demo#vaga=itrtech-4483490160');
+  await page.goto('/explorar#vaga=itrtech-4483490160');
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
   const fold = page.locator('#living-main-toggle');
   const bills = page.locator('#living-bills1-toggle');

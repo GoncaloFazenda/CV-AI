@@ -2,12 +2,12 @@ import { PageMenu, type MenuSection } from './page-menu';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export function Brand({ href = '/inicio', sections }: { href?: string; sections?: MenuSection[] }) {
+export function Brand({ href = '/home', sections }: { href?: string; sections?: MenuSection[] }) {
   const icon = <Image unoptimized src="/icon.svg" width={40} height={40} alt="" priority />;
-  if (href !== '/inicio')
+  if (href !== '/home')
     return (
       <div className="brand">
-        <Link href="/inicio" aria-label="CV-AI, início">
+        <Link href="/home" aria-label="CV-AI, início">
           {icon}
         </Link>
         <Link
@@ -27,7 +27,7 @@ export function Brand({ href = '/inicio', sections }: { href?: string; sections?
           {icon}
         </a>
       ) : (
-        <Link href="/inicio" aria-label="CV-AI, início">
+        <Link href="/home" aria-label="CV-AI, início">
           {icon}
         </Link>
       )}

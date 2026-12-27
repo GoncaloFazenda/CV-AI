@@ -37,7 +37,7 @@ test('a primeira pintura usa o fundo escolhido mesmo antes de carregar React', a
     filter: 'grayscale(1)',
   };
   try {
-    await page.goto('/inicio', { waitUntil: 'commit' });
+    await page.goto('/home', { waitUntil: 'commit' });
     await expect(page.locator('body > .ui-wallpaper')).toBeVisible();
     await expect.poll(palette).toEqual(expected);
   } finally {

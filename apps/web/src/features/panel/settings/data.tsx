@@ -36,7 +36,7 @@ export function LocalDataPage() {
       aria-label="Dados locais"
     >
       <nav aria-label="Mais no CV-AI" className="panelLinks">
-        <a href={account ? '/conta' : '/inicio'}>
+        <a href={account ? '/conta' : '/home'}>
           {account ? 'Gerir conta e vagas pessoais' : 'Início e acesso à conta'}
         </a>
         <a href="/sistema">Sistema visual</a>

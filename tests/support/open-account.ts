@@ -5,7 +5,7 @@ import { exampleJobs, exampleProfile } from './jobs';
 
 export async function openAccount(page: Page) {
   if (!page.url().endsWith('/conta')) {
-    await page.goto('/inicio');
+    await page.goto('/home');
     await page.getByRole('button', { name: 'Entrar com Google' }).click();
     await expect(page).toHaveURL(/\/vagas$/);
   }

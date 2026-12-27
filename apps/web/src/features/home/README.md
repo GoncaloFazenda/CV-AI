@@ -1,10 +1,10 @@
 # A página inicial
 
-Em `/inicio`, o avião de papel da marca conduz à escolha de tecnologias. A mesma pesquisa determina as vagas apresentadas no percurso, o cartão que se pode abrir e a ligação final à demonstração. O simulador permite comparar o impacto de uma mudança de cidade.
+Em `/home`, o avião de papel da marca conduz à escolha de tecnologias. A mesma pesquisa determina as vagas apresentadas no percurso, o cartão que se pode abrir e a ligação final à demonstração. O simulador permite comparar o impacto de uma mudança de cidade.
 
 ## Onde mexer
 
-- A página `app/(site)/inicio/page.tsx` define o título, a descrição, os acessos à demonstração e as perguntas frequentes. A entrada com Google depende da configuração do servidor. Sem configuração, o acesso direto em `/` continua a abrir o painel.
+- A página `app/(site)/home/page.tsx` define o título, a descrição, os acessos à demonstração e as perguntas frequentes. A entrada com Google depende da configuração do servidor. Sem configuração, a raiz abre a página pública.
 - `navigation.tsx` mantém o cabeçalho no mesmo sítio. As ligações a secções passam para o menu da marca quando deixam de caber. Ao navegar por teclado, a secção e o controlo focado têm de ficar visíveis abaixo do cabeçalho.
 - `page-scrollbar.tsx` sobrepõe a pega à imagem em ecrãs com rato. O deslocamento continua a pertencer ao navegador. A barra acompanha alterações de tamanho e aceita arrasto, setas, Page Up, Page Down, Home e End. Em ecrãs táteis, com contraste reforçado ou sem JavaScript, o navegador mantém a sua própria barra.
 - [Flight](flight.tsx) mantém o avião e os rastos no mesmo sistema de coordenadas. Em repouso, a inclinação acompanha o rato. Ao avançar, [flight-path.ts](flight-path.ts) calcula duas curvas até ao centro do mostrador e projeta as dobras da folha a cada inclinação. [Horizon](horizon.tsx) retoma o motivo na última chamada à ação.
@@ -36,6 +36,6 @@ Na explicação do encaixe e no simulador, `<Flyout dismissOnScroll>` fecha a no
 
 ## Imagens e partilha
 
-As ilustrações do céu, avião e cidades foram geradas para esta página e estão em WebP em `art`. As paisagens servem para identificar cada cenário. A imagem de partilha em `app/(site)/inicio` tem 1200 × 630 px e uma descrição própria. Revê ambas se mudares a marca ou o título. O endereço da imagem usa `APP_ORIGIN`, com alternativas para o domínio de produção da Vercel e para o servidor local. A indexação continua desativada neste ambiente.
+As ilustrações do céu, avião e cidades foram geradas para esta página e estão em WebP em `art`. As paisagens servem para identificar cada cenário. A imagem de partilha em `app/(site)/home` tem 1200 × 630 px e uma descrição própria. Revê ambas se mudares a marca ou o título. O endereço da imagem usa `APP_ORIGIN`, com alternativas para o domínio de produção da Vercel e para o servidor local. A indexação continua desativada neste ambiente.
 
 Ver [percursos de verificação](../../../../../docs/verificacao.md) para testar os estados, o toque e os atalhos antes de entregar.

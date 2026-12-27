@@ -29,7 +29,7 @@ O navegador usa a API versionada. Cada ação de conta é verificada no servidor
 | `apps/web/src/features` | Componentes, contratos, formulários e cliente | Segredos, consultas SQL                          |
 | `apps/web/src/server`   | Sessão verificada, contratos e base de dados  | Estado visual e conteúdo das demonstrações       |
 
-Os dois grupos do App Router têm documentos distintos para separar as folhas de estilo, as fontes e o ciclo de vida dos gestos. O catálogo em `/demo` e `/vagas` usa dados editoriais e estados locais. As vagas pessoais em `/conta` usam a API. Apenas os testes isolados usam dados fictícios.
+Os dois grupos do App Router têm documentos distintos para separar as folhas de estilo, as fontes e o ciclo de vida dos gestos. O catálogo em `/explorar` e `/vagas` usa dados editoriais e estados locais. As vagas pessoais em `/conta` usam a API. Apenas os testes isolados usam dados fictícios.
 
 ## Rotas e limites de carregamento
 

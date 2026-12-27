@@ -4,7 +4,7 @@ test('a imagem de partilha da página inicial pertence ao próprio site', async 
   page,
   baseURL,
 }) => {
-  await page.goto('/inicio');
+  await page.goto('/home');
   const social = page.locator('meta[property="og:image"]');
   await expect(social).toHaveAttribute('content', /^https?:/);
   const target = new URL((await social.getAttribute('content'))!);
@@ -20,7 +20,7 @@ test('a imagem de partilha da página inicial pertence ao próprio site', async 
 });
 
 async function showTour(page: Page) {
-  await page.goto('/inicio');
+  await page.goto('/home');
   const section = page.locator('#percurso');
   await section.evaluate(async (el) => {
     await document.fonts.ready;
@@ -56,7 +56,7 @@ for (const width of [390, 1440]) {
       await section.getByRole('button', { name: 'Acompanhar', exact: true }).click();
       await expect(section.getByRole('link', { name: 'Ver candidaturas' })).toHaveAttribute(
         'href',
-        '/demo/candidaturas',
+        '/explorar/candidaturas',
       );
       await expect.poll(() => next.boundingBox()).toEqual(position);
       await section.getByRole('button', { name: 'Comparar', exact: true }).click();
@@ -78,7 +78,7 @@ test('a simulação muda o saldo e mostra a origem das despesas sem guardar o sa
     if (message.type() === 'error') errors.push(message.text());
   });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/inicio');
+  await page.goto('/home');
   const anchor = page.getByRole('link', { name: 'Custo de vida', exact: true });
   await anchor.click();
   await expect(anchor).toHaveAttribute('aria-current', 'location');
@@ -166,7 +166,7 @@ test.describe('entrada tátil', () => {
   });
   test('o menu leva ao simulador com o título e o saldo visíveis', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.goto('/inicio');
+    await page.goto('/home');
     const menu = page.getByRole('button', { name: /Menu de navegação/ });
     await menu.tap();
     await page.getByRole('link', { name: 'Custo de vida', exact: true }).tap();
@@ -189,7 +189,7 @@ test('a barra de deslocamento deixa o cenário de margem a margem e acompanha o 
     contrast: 'no-preference',
   });
   await page.setViewportSize({ width: 320, height: 568 });
-  await page.goto('/inicio');
+  await page.goto('/home');
   const rail = page.getByRole('scrollbar', { name: 'Posição na página' });
   const area = page.locator('#inicio');
   await expect(page.getByRole('link', { name: 'Ver como funciona' })).toBeInViewport({ ratio: 1 });

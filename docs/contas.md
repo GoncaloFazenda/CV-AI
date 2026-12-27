@@ -23,7 +23,7 @@ Com a ligação direta em psql, define uma palavra-passe exclusiva com `\passwor
 
 Segue o [guia OAuth do Neon](https://neon.com/docs/auth/guides/setup-oauth). Para experimentar localmente podes usar as credenciais partilhadas de desenvolvimento. Antes de abrir a utilizadores externos, cria um cliente Web na consola Google e autoriza o endereço exato `<NEON_AUTH_BASE_URL>/callback/google`. Configura o identificador e segredo do Google apenas no fornecedor Google do Neon e autoriza a origem da aplicação nos domínios de confiança dessa branch.
 
-Reinicia o servidor. Em /inicio, «Entrar com Google» inicia o fluxo. O Neon recebe a resposta do Google. O SDK em proxy.ts troca o verificador em /vagas pela sessão. O servidor confirma a identidade junto do Neon nas páginas privadas e na API. Usa a origem configurada ao abrir o site.
+Reinicia o servidor. Em /home, «Entrar com Google» inicia o fluxo. O Neon recebe a resposta do Google. O SDK em proxy.ts troca o verificador em /vagas pela sessão. O servidor confirma a identidade junto do Neon nas páginas privadas e na API. Usa a origem configurada ao abrir o site.
 
 ## 4. Confirmar no ambiente de destino
 

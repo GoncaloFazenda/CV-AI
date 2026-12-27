@@ -20,8 +20,13 @@ test('autenticação de teste, perfil, gravação, isolamento e saída', async (
   const redirect = await request.get('/vagas', { maxRedirects: 0 });
   expect(redirect.status()).toBe(307);
   await page.goto('/');
+  await expect(page).toHaveURL(/\/home$/);
   await page.getByRole('button', { name: 'Entrar com Google' }).click();
   await expect(page).toHaveURL(baseURL + '/vagas');
+  for (const path of ['/', '/home', '/inicio']) {
+    await page.goto(path);
+    await expect(page).toHaveURL(baseURL + '/vagas');
+  }
   await expect(page.locator('#list .item')).toHaveCount(59);
   await page.locator('#settingsButton').click();
   await page.locator('[data-panel="localData"]').click();
@@ -93,7 +98,7 @@ test('autenticação de teste, perfil, gravação, isolamento e saída', async (
   await page.getByRole('button', { name: 'O meu perfil' }).click();
   await expect(page.getByLabel('Nome', { exact: true })).toHaveValue('Conta A');
   await page.getByRole('button', { name: 'Terminar sessão' }).click();
-  await expect(page).toHaveURL(baseURL + '/inicio');
+  await expect(page).toHaveURL(baseURL + '/home');
   await expect.poll(async () => (await page.request.get('/api/v1/jobs')).status()).toBe(401);
   expect(external).toEqual([]);
 });
@@ -128,6 +133,7 @@ test('uma falha da API deixa o pedido visível e preserva a edição até nova t
     return route.fulfill({ json: { profile: request.postDataJSON() } });
   });
   await page.goto('/');
+  await expect(page).toHaveURL(/\/home$/);
   await page.getByRole('button', { name: 'Entrar com Google' }).click();
   await expect(page).toHaveURL(/\/vagas$/);
   await page.goto('/conta');

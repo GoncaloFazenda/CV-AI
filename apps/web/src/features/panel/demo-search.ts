@@ -15,7 +15,7 @@ export function searchFragment({ terms, mode, salary }: DemoSearch, vacancy?: st
 }
 
 export function searchLink(preset: DemoSearch, vacancy?: string) {
-  return '/demo' + searchFragment(preset, vacancy);
+  return '/explorar' + searchFragment(preset, vacancy);
 }
 
 // A one-use fragment never sends preferences to the server. Only the six

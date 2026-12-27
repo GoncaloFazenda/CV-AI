@@ -41,7 +41,7 @@ test('as combinações de tecnologias, salário e regime chegam intactas à demo
         const query: DemoSearch = { mode, salary, terms };
         const url = new URL(searchLink(query), 'https://example.test');
         expect(url.search).toBe('');
-        expect(url.pathname).toBe('/demo');
+        expect(url.pathname).toBe('/explorar');
         expect(readDemoSearch(url.hash)).toEqual(query);
         const tokens = queryTokens(query.terms.join(' '));
         const expected = highlights.filter(

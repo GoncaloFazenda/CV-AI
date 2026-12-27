@@ -18,7 +18,7 @@ test('as rotas públicas e a ficha móvel não têm violações automáticas WCA
       )
       .toEqual([]);
   };
-  await page.goto('/inicio');
+  await page.goto('/home');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await audit('Entrada');
   await page.goto('/sistema');
@@ -35,7 +35,7 @@ test('as rotas públicas e a ficha móvel não têm violações automáticas WCA
   await page.getByRole('button', { name: /Ver Frontend Engineer em Lume/ }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await audit('Vaga móvel');
-  await page.goto('/demo');
+  await page.goto('/explorar');
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
   await audit('Painel móvel');
   await page.locator('#list .item:visible .pick').first().click();

@@ -10,7 +10,7 @@ export default async function Page({
 }) {
   const params = await searchParams;
 
-  const target = legacyPanelPath('/demo', params.secao);
+  const target = legacyPanelPath('/explorar', params.secao);
   if (target) redirect(target);
   return <JobsPage />;
 }

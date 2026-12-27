@@ -70,7 +70,7 @@ export function Journey({
         </h2>
         {personalized && summary && <p className={styles.summary}>{summary}</p>}
         <ButtonLink
-          href={personalized ? searchLink(query) : '/demo'}
+          href={personalized ? searchLink(query) : '/explorar'}
           tone="primary"
           className={styles.cta}
         >

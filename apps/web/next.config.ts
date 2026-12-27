@@ -7,6 +7,12 @@ const config: NextConfig = {
   reactStrictMode: true,
   transpilePackages: ['@cv-ai/ui', '@cv-ai/core', '@cv-ai/contracts'],
   turbopack: { root: path.resolve(process.cwd(), '../..') },
+  async redirects() {
+    return [
+      { source: '/inicio', destination: '/home', permanent: true },
+      { source: '/demo/:path*', destination: '/explorar/:path*', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

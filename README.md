@@ -1,6 +1,6 @@
 # CV-AI
 
-![Dá rumo à tua procura de emprego](<apps/web/src/app/(site)/inicio/opengraph-image.jpg>)
+![Dá rumo à tua procura de emprego](<apps/web/src/app/(site)/home/opengraph-image.jpg>)
 
 Compara vagas de tecnologia, vê o que explica o encaixe com o perfil e acompanha cada candidatura. O simulador permite comparar o saldo mensal em Lisboa, no Porto e em Coimbra com o mesmo salário.
 
@@ -19,11 +19,11 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Abre a [página inicial](http://127.0.0.1:3000/inicio). Na [pesquisa](http://127.0.0.1:3000/inicio#pesquisa), escolhe tecnologias, experimenta o filtro de salário e compara os resultados. Podes abrir uma vaga específica ou aplicar a pesquisa ao [painel](http://127.0.0.1:3000/demo). A raiz local `/` leva-te diretamente ao painel quando as contas estão desligadas. Em Windows, se o PowerShell bloquear o script do gestor, usa `pnpm.cmd` no mesmo terminal.
+Abre a [página inicial](http://127.0.0.1:3000/home). Na [pesquisa](http://127.0.0.1:3000/home#pesquisa), escolhe tecnologias, experimenta o filtro de salário e compara os resultados. Podes abrir uma vaga específica ou aplicar a pesquisa ao [painel](http://127.0.0.1:3000/explorar). A raiz abre `/home` sem sessão e `/vagas` com sessão válida. Em Windows, se o PowerShell bloquear o script do gestor, usa `pnpm.cmd` no mesmo terminal.
 
 Experimenta escrever «Volkswagen» na lupa. A lista mantém-se até confirmares com Enter. Abre a ficha, compara o anúncio com a análise e escolhe **Guardar**. Em **Guardadas** podes iniciar um rascunho e acompanhá-lo em **Candidaturas**. O menu CV-AI dá acesso à **Triagem**, onde as decisões são independentes das vagas da lista principal.
 
-Podes abrir diretamente [Candidaturas](http://127.0.0.1:3000/demo/candidaturas), [Triagem](http://127.0.0.1:3000/demo/triagem), [Histórico](http://127.0.0.1:3000/demo/historico) ou [Definições](http://127.0.0.1:3000/demo/definicoes). Vê o [mapa de páginas](apps/web/src/features/panel/README.md) e a [galeria de componentes](http://127.0.0.1:3000/sistema).
+Podes abrir diretamente [Candidaturas](http://127.0.0.1:3000/explorar/candidaturas), [Triagem](http://127.0.0.1:3000/explorar/triagem), [Histórico](http://127.0.0.1:3000/explorar/historico) ou [Definições](http://127.0.0.1:3000/explorar/definicoes). Vê o [mapa de páginas](apps/web/src/features/panel/README.md) e a [galeria de componentes](http://127.0.0.1:3000/sistema).
 
 As preferências, leituras, avaliações, rascunhos e o perfil de candidatura do painel local ficam no `localStorage` do navegador. Usa sempre o mesmo endereço, porta e perfil para voltares aos teus dados.
 

@@ -19,11 +19,11 @@ export async function oauth(request: Request, action: 'login' | 'callback' | 'lo
       const { data, error } = await auth.signIn.social({
         provider: 'google',
         callbackURL: settings.origin + '/vagas',
-        errorCallbackURL: settings.origin + '/inicio?login=callback',
+        errorCallbackURL: settings.origin + '/home?login=callback',
         disableRedirect: true,
       });
       if (error || !data?.url || new URL(data.url).origin !== new URL(settings.url).origin)
-        return destination('/inicio?login=unavailable');
+        return destination('/home?login=unavailable');
       return destination(data.url);
     }
     if (action === 'logout') {

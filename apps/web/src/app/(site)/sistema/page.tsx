@@ -13,7 +13,7 @@ export default function SystemPage() {
       <header className="topbar">
         <Brand />
         <nav className="page-actions" aria-label="Ferramentas">
-          <Link href="/demo" className="page-link ui-glass-control" data-tone="glass">
+          <Link href="/explorar" className="page-link ui-glass-control" data-tone="glass">
             <ArrowLeft size={17} aria-hidden />
             Vagas
           </Link>

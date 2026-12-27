@@ -6,6 +6,8 @@ import { Button, ButtonLink, Notice } from '@cv-ai/ui';
 import { PageScrollbar } from '../../../features/home/page-scrollbar';
 import { Navigation } from '../../../features/home/navigation';
 import portrait from '../../../features/home/art/amanhecer-vertical.webp';
+import { redirect } from 'next/navigation';
+import { currentOwner } from '../../../server/auth/panel';
 import { authConfig } from '../../../server/auth/config';
 import { highlights, total } from '../../../features/home/catalog';
 import { Scene } from '../../../features/home/scene';
@@ -43,15 +45,15 @@ export const metadata: Metadata = {
 const questions = [
   [
     'Preciso de uma conta para experimentar?',
-    'Podes explorar a demonstração sem registo. As vagas que guardas, as tuas avaliações e os rascunhos da demo ficam neste navegador. Se limpares os dados do site, perdes essas alterações.',
+    'Podes explorar as vagas sem registo. As vagas que guardas, as tuas avaliações e os rascunhos sem conta ficam neste navegador. Se limpares os dados do site, perdes essas alterações.',
   ],
   [
     'O que significa a percentagem de encaixe?',
-    'É uma estimativa baseada nas tecnologias, na experiência, na autonomia e nas condições da vaga. Na demonstração, a comparação usa um perfil de referência. A percentagem não prevê as tuas hipóteses de contratação.',
+    'É uma estimativa baseada nas tecnologias, na experiência, na autonomia e nas condições da vaga. Sem conta, a comparação usa um perfil de referência. A percentagem não prevê as tuas hipóteses de contratação.',
   ],
   [
     'As vagas são reais?',
-    'Sim. A demonstração reúne anúncios publicados por empresas e recrutadores. As vagas que precisam de confirmação ficam na Triagem, fora da pesquisa desta página. Algumas vagas podem já ter fechado. Usa a seta ao lado do cargo para consultar o anúncio original e confirmar as condições.',
+    'Sim. O catálogo reúne anúncios publicados por empresas e recrutadores. As vagas que precisam de confirmação ficam na Triagem, fora da pesquisa desta página. Algumas vagas podem já ter fechado. Usa a seta ao lado do cargo para consultar o anúncio original e confirmar as condições.',
   ],
   [
     'Como é calculado o custo de vida?',
@@ -80,10 +82,14 @@ function Header({ login }: { login: boolean }) {
           </Button>
         </form>
       ) : (
-        <ButtonLink className={styles.enter} href="/demo">
-          Abrir painel
-          <ArrowUpRight size={17} aria-hidden />
-        </ButtonLink>
+        <Button
+          type="button"
+          className={styles.enter}
+          disabled
+          title="Início de sessão temporariamente indisponível"
+        >
+          Entrar indisponível
+        </Button>
       )}
     </Navigation>
   );
@@ -117,6 +123,7 @@ export default async function Home({
   searchParams: Promise<{ login?: string }>;
 }) {
   const { login } = await searchParams;
+  if (await currentOwner()) redirect('/vagas');
   const message = login && Object.hasOwn(errors, login) ? errors[login] : null;
   return (
     <div id="inicio" className={['site-scroll', styles.page, display.variable].join(' ')}>
@@ -155,8 +162,8 @@ export default async function Home({
                     candidaturas num só lugar.
                   </p>
                   <div className={styles.actions}>
-                    <ButtonLink href="/demo" tone="primary" className={styles.cta}>
-                      Explorar demonstração <ArrowRight size={19} aria-hidden />
+                    <ButtonLink href="/explorar" tone="primary" className={styles.cta}>
+                      Explorar sem conta <ArrowRight size={19} aria-hidden />
                     </ButtonLink>
                     <a href="#pesquisa">
                       Conhecer o CV-AI <ArrowDown size={16} aria-hidden />
@@ -178,10 +185,10 @@ export default async function Home({
           <Image unoptimized width={32} height={32} alt="" src="/icon.svg" /> CV-AI
         </a>
         <nav aria-label="Mais no CV-AI">
-          <a href="/demo">Vagas</a>
-          <a href="/demo/triagem">Triagem</a>
-          <a href="/demo/candidaturas">Candidaturas</a>
-          <a href="/demo/historico">Histórico</a>
+          <a href="/explorar">Vagas</a>
+          <a href="/explorar/triagem">Triagem</a>
+          <a href="/explorar/candidaturas">Candidaturas</a>
+          <a href="/explorar/historico">Histórico</a>
           <a href="/sistema">Sistema visual</a>
         </nav>
         <a href="#topo" aria-label="Voltar ao topo">

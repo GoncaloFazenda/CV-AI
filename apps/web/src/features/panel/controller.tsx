@@ -13,7 +13,7 @@ import { mountFrame, type PanelFrame } from './behaviour/mount';
 import { createPanelStorage } from './storage';
 import { panelPath, type PanelBase, type PanelPage } from './routes';
 
-const Scope = createContext<PanelBase>('/demo');
+const Scope = createContext<PanelBase>('/explorar');
 const Identity = createContext<string | undefined>(undefined);
 
 export const usePanelBase = () => useContext(Scope);

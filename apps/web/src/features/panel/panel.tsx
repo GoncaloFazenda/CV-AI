@@ -13,13 +13,13 @@ import { Toolbar } from './view/Toolbar';
 import { Welcome } from './view/Welcome';
 
 type PanelProps = { children: ReactNode } & (
-  { base: '/demo'; owner?: never } | { base: '/vagas'; owner: string }
+  { base: '/explorar'; owner?: never } | { base: '/vagas'; owner: string }
 );
 
 export function Panel({ base, owner, children }: PanelProps) {
   return (
     <PanelProvider base={base} owner={owner}>
-      <Backdrop shared={base === '/demo'} />
+      <Backdrop shared={base === '/explorar'} />
       <Symbols />
       <Appearance />
       <PanelFrame

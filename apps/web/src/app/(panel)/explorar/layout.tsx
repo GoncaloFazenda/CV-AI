@@ -8,7 +8,7 @@ export default function DemoLayout({ children }: { children: ReactNode }) {
   return (
     <>
       <AppearanceScript storageKey={publicAppearanceKey} />
-      <Panel base="/demo">{children}</Panel>
+      <Panel base="/explorar">{children}</Panel>
     </>
   );
 }

@@ -30,7 +30,7 @@ test('Dados locais valida, deixa cancelar e só integra a edição após confirm
 }) => {
   const errors: string[] = [];
   page.on('pageerror', (err) => errors.push(err.message));
-  await page.goto('/demo/definicoes/dados');
+  await page.goto('/explorar/definicoes/dados');
   const input = page.locator('#batchFile');
   await expect(page.locator('#chooseBatch')).toBeEnabled();
   await input.setInputFiles(json('{'));
@@ -58,7 +58,7 @@ test('Dados locais valida, deixa cancelar e só integra a edição após confirm
 
 test('uma edição ilegível fica preservada sem bloquear a consulta das vagas', async ({ page }) => {
   await page.addInitScript((key) => localStorage.setItem(key, 'incompleto'), dataKey);
-  await page.goto('/demo/definicoes/dados');
+  await page.goto('/explorar/definicoes/dados');
   await expect(page.locator('#batchMessage')).toContainText('importação está suspensa');
   await expect(page.locator('#chooseBatch')).toBeDisabled();
   await page.locator('#leaveSources').click();
@@ -75,7 +75,7 @@ test('exporta apenas avaliações válidas e descarta uma pré-visualização ao
       JSON.stringify({ 'ext-ficticia': 4, 'ext-invalida': 9 }),
     );
   });
-  await page.goto('/demo/definicoes/dados');
+  await page.goto('/explorar/definicoes/dados');
   const download = page.waitForEvent('download');
   await page.locator('#exportRatings').click();
   const file = await download;

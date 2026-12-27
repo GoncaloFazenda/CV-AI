@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 async function start(page: Page, width: number, motion: 'reduce' | 'no-preference' = 'reduce') {
   await page.setViewportSize({ width, height: width < 700 ? 844 : 900 });
   await page.emulateMedia({ reducedMotion: motion });
-  await page.goto('/inicio');
+  await page.goto('/home');
   const search = page.locator('#pesquisa');
   const tour = page.locator('#percurso');
   await page.evaluate(async () => {
@@ -24,7 +24,10 @@ test('uma pesquisa acompanha a pessoa da página inicial às vagas, sem as marca
   await expect(tour.getByRole('button', { name: 'Vaga seguinte' })).toHaveCount(0);
   await search.getByRole('button', { name: 'React', exact: true }).click();
   const link = search.getByRole('link', { name: 'Ver 3 vagas' });
-  await expect(link).toHaveAttribute('href', '/demo#pesquisa=TypeScript&regime=remote&salario=1');
+  await expect(link).toHaveAttribute(
+    'href',
+    '/explorar#pesquisa=TypeScript&regime=remote&salario=1',
+  );
   await search.getByRole('link', { name: 'Comparar aqui' }).click();
   await expect(tour).not.toHaveAttribute('data-guided', '');
   await tour.getByRole('button', { name: 'Usar fundo Maré a cores' }).click();
@@ -37,7 +40,7 @@ test('uma pesquisa acompanha a pessoa da página inicial às vagas, sem as marca
   expect(new Set(ids).size).toBe(3);
   await link.click();
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
-  await expect(page).toHaveURL(/\/demo$/);
+  await expect(page).toHaveURL(/\/explorar$/);
   await expect(page.locator('#wallField')).toHaveAttribute('data-art', 'tide');
   await expect(page.locator('#salaryOnly')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#offerQuery')).toHaveValue('TypeScript');
@@ -59,12 +62,12 @@ test('num ecrã curto a pesquisa recupera de zero resultados e permite abrir a �
   await search.getByRole('switch').click();
   await search.getByRole('button', { name: 'SQL', exact: true }).click();
   await expect(search.getByRole('status')).toContainText('Nenhuma vaga com esta combinação');
-  await expect(search.locator('a[href^="/demo"]')).toHaveCount(0);
+  await expect(search.locator('a[href^="/explorar"]')).toHaveCount(0);
   await expect(tour.getByText('Exemplos fora da pesquisa')).toBeVisible();
   await search
     .getByRole('button', { name: /Incluir salários|Ver todos os regimes|Retirar SQL/ })
     .click();
-  await expect(search.locator('a[href^="/demo"]')).toHaveCount(1);
+  await expect(search.locator('a[href^="/explorar"]')).toHaveCount(1);
   await search.getByRole('button', { name: 'Limpar', exact: true }).click();
   await expect(search.getByRole('link', { name: 'Ver 59 vagas' })).toBeVisible();
   await search.getByRole('button', { name: 'Node.js', exact: true }).click();
@@ -72,7 +75,7 @@ test('num ecrã curto a pesquisa recupera de zero resultados e permite abrir a �
   await search.getByRole('link', { name: 'Ver a vaga aqui' }).click();
   await expect(tour.getByRole('link', { name: 'Abrir esta vaga' })).toHaveAttribute(
     'href',
-    '/demo#pesquisa=Node.js%2CPython&regime=all&vaga=nexorlio-junior-full-stack-developer',
+    '/explorar#pesquisa=Node.js%2CPython&regime=all&vaga=nexorlio-junior-full-stack-developer',
   );
   expect(await page.locator('.site-scroll').evaluate((el) => el.scrollWidth - el.clientWidth)).toBe(
     0,
@@ -170,7 +173,7 @@ test('uma ligação direta mantém a secção à vista mesmo se a altura dispon�
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.emulateMedia({ reducedMotion: 'no-preference' });
-  await page.goto('/inicio#simulador');
+  await page.goto('/home#simulador');
   const tour = page.locator('#percurso');
   const title = page.locator('#budget-title');
   await expect(tour).toHaveAttribute('data-guided', '');
@@ -217,12 +220,14 @@ test('voltar da ficha recupera as preferências, a vaga e o capítulo sem repeti
   await page.goForward();
   await expect(page.locator('#list .item:not([hidden])')).toHaveCount(2);
   await expect(page.locator('#filters [data-filter=read] .n')).toHaveText('1');
-  await page.goto('/inicio');
+  await page.goto('/home');
   await expect(search.getByRole('link', { name: 'Ver 47 vagas' })).toBeVisible();
 });
 
 test('um ID fora da pesquisa não abre nem marca outra vaga como lida', async ({ page }) => {
-  await page.goto('/demo#pesquisa=Node.js%2CPython&regime=all&vaga=present-technologies-258778');
+  await page.goto(
+    '/explorar#pesquisa=Node.js%2CPython&regime=all&vaga=present-technologies-258778',
+  );
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
   await expect(page.locator('#list .item:not([hidden])')).toHaveCount(1);
   await expect(page.locator('#filters [data-filter=read] .n')).toHaveText('0');

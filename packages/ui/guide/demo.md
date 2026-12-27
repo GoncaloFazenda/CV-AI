@@ -1,6 +1,6 @@
 # Da demo ao produto
 
-A referência de identidade é o painel em `/demo`. A página `/sistema` permite experimentar as peças sem associar o pacote a vagas ou a contas. O pacote funciona com dados de outro produto.
+A referência de identidade é o painel em `/explorar`. A página `/sistema` permite experimentar as peças sem associar o pacote a vagas ou a contas. O pacote funciona com dados de outro produto.
 
 ## Escolher a peça
 

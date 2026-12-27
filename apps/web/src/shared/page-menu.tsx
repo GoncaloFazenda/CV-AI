@@ -109,15 +109,15 @@ export function PageMenu({ sections }: { sections?: MenuSection[] }) {
       <div className="page-menu-panel" hidden id={id}>
         <span className="ui-menu-glass" aria-hidden />
         <nav aria-label="Navegação">
-          <a href="/demo/candidaturas">
+          <a href="/explorar/candidaturas">
             <List size={20} />
             Candidaturas
           </a>
-          <a href="/demo">
+          <a href="/explorar">
             <Inbox size={20} />
             Vagas
           </a>
-          <a href="/demo/triagem">
+          <a href="/explorar/triagem">
             <Layers size={20} />
             Triagem
           </a>

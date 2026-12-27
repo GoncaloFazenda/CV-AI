@@ -6,7 +6,7 @@ export default function NotFound() {
       <Surface level="reading">
         <h1>Página não encontrada</h1>
         <p>Verifica a ligação ou regressa ao início.</p>
-        <ButtonLink href="/inicio" tone="primary">
+        <ButtonLink href="/home" tone="primary">
           Voltar ao início
         </ButtonLink>
       </Surface>

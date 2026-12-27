@@ -14,33 +14,33 @@ test('ligação direta, atualizar, voltar e avançar preservam o percurso entre 
 }) => {
   const errors: string[] = [];
   page.on('pageerror', (err) => errors.push(err.message));
-  await page.goto('/demo?secao=candidaturas');
-  await expect(page).toHaveURL(/\/demo\/candidaturas$/);
+  await page.goto('/explorar?secao=candidaturas');
+  await expect(page).toHaveURL(/\/explorar\/candidaturas$/);
   await expect(page.locator('#stream .workGroup')).toHaveCount(3);
   await expect(page.locator('#list .item, #sourcesPanel')).toHaveCount(0);
   const frame = await page.locator('#top').elementHandle();
   await expect(page.getByRole('link', { name: 'Histórico de candidaturas' })).toHaveAttribute(
     'href',
-    '/demo/historico',
+    '/explorar/historico',
   );
   await expect(page.getByRole('link', { name: 'Definições' })).toHaveAttribute(
     'href',
-    '/demo/definicoes',
+    '/explorar/definicoes',
   );
   await page.locator('#activityButton').click();
-  await expect(page).toHaveURL(/\/demo\/historico$/);
+  await expect(page).toHaveURL(/\/explorar\/historico$/);
   await expect(page.locator('#pageTitle')).toHaveText('Histórico de candidaturas');
-  await expect(page.locator('#activityButton')).toHaveAttribute('href', '/demo/candidaturas');
+  await expect(page.locator('#activityButton')).toHaveAttribute('href', '/explorar/candidaturas');
   await page.locator('#settingsButton').click();
-  await expect(page).toHaveURL(/\/demo\/definicoes$/);
+  await expect(page).toHaveURL(/\/explorar\/definicoes$/);
   await expect(page.getByRole('link', { name: 'Voltar', exact: true })).toHaveAttribute(
     'href',
-    '/demo/historico',
+    '/explorar/historico',
   );
   await expect(page.locator('#sourcesList')).toBeVisible();
   await expect(page.locator('#searchList, #localData, #applicationProfile')).toHaveCount(0);
   await page.locator('[data-panel="sourcesList"]').press('ArrowRight');
-  await expect(page).toHaveURL(/\/demo\/definicoes\/pesquisas$/);
+  await expect(page).toHaveURL(/\/explorar\/definicoes\/pesquisas$/);
   await expect(page.locator('#searchRows article').first()).toBeVisible();
   await expect(page.locator('#sourcesList')).toHaveCount(0);
   await page.goBack();
@@ -50,15 +50,15 @@ test('ligação direta, atualizar, voltar e avançar preservam o percurso entre 
   await page.goForward();
   await expect(page.locator('#checkedOn')).toBeVisible();
   await page.locator('#leaveSources').click();
-  await expect(page).toHaveURL(/\/demo\/historico$/);
+  await expect(page).toHaveURL(/\/explorar\/historico$/);
   await expect(page.locator('#pageTitle')).toHaveText('Histórico de candidaturas');
   await page.locator('#activityButton').click();
-  await expect(page).toHaveURL(/\/demo\/candidaturas$/);
+  await expect(page).toHaveURL(/\/explorar\/candidaturas$/);
   expect(await frame?.evaluate((el) => el === document.getElementById('top'))).toBe(true);
   await page.reload();
   await expect(page.locator('#stream .workGroup')).toHaveCount(3);
-  await page.goto('/demo?secao=triagem');
-  await expect(page).toHaveURL(/\/demo\/triagem$/);
+  await page.goto('/explorar?secao=triagem');
+  await expect(page).toHaveURL(/\/explorar\/triagem$/);
   await expect(page.locator('.feedRow.triage')).toHaveCount(52);
   expect(errors).toEqual([]);
 });
@@ -68,7 +68,7 @@ for (const width of [390, 1440]) {
     const errors: string[] = [];
     page.on('pageerror', (err) => errors.push(err.message));
     await page.setViewportSize({ width, height: 844 });
-    await page.goto('/demo');
+    await page.goto('/explorar');
     await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
     await expect(page.locator('#sourcesPanel')).toHaveCount(0);
     await page.locator('#salaryOnly').click();
@@ -109,14 +109,14 @@ for (const width of [390, 1440]) {
 test('o perfil abre diretamente e os campos editados só são aplicados ao guardar', async ({
   page,
 }) => {
-  const path = '/demo/definicoes/perfil';
+  const path = '/explorar/definicoes/perfil';
   await page.goto(path);
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
   await expect(page.locator('#sourcesList,#list .item,#searchList')).toHaveCount(0);
   const field = page.locator('#profile-fullName');
   await field.fill('Perfil de teste');
   await page.locator('[data-panel=localData]').click();
-  await expect(page).toHaveURL(/\/demo\/definicoes\/dados$/);
+  await expect(page).toHaveURL(/\/explorar\/definicoes\/dados$/);
   await expect(page.locator('#chooseBatch')).toBeVisible();
   await page.goBack();
   await expect(field).toHaveValue('Perfil de teste');
@@ -128,7 +128,7 @@ test('o perfil abre diretamente e os campos editados só são aplicados ao guard
   await page.reload();
   await expect(field).toHaveValue('Exemplo de teste');
   await page.locator('#leaveSources').click();
-  await expect(page).toHaveURL(/\/demo$/);
+  await expect(page).toHaveURL(/\/explorar$/);
   await expect(page.locator('#list .item')).toHaveCount(59);
 });
 
@@ -145,7 +145,7 @@ test('as rotas privadas não respondem com conteúdo a pedidos anónimos', async
     const denied = await request.get(path, { maxRedirects: 0 });
     expect(denied.status()).toBe(307);
     expect(denied.headers()['cache-control']).toContain('no-store');
-    expect(denied.headers().location).toMatch(/\/?\?login=session$/);
+    expect(denied.headers().location).toBe('/home');
   }
 });
 
@@ -159,13 +159,13 @@ test.describe('primeira pintura antes do JavaScript', () => {
       ['/triagem', 'find', 'Triagem'],
       ['/definicoes/perfil', 'settings', 'Definições'],
     ] as const) {
-      await page.goto('/demo' + path);
+      await page.goto('/explorar' + path);
       await expect(page.locator('#app')).toHaveAttribute('data-section', id);
       await expect(page.locator('#pageTitle')).toHaveText(title);
-      await expect(page.locator('#settingsButton')).toHaveAttribute('href', '/demo/definicoes');
+      await expect(page.locator('#settingsButton')).toHaveAttribute('href', '/explorar/definicoes');
       await expect(page.locator('#activityButton')).toHaveAttribute(
         'href',
-        id === 'log' ? '/demo' : '/demo/historico',
+        id === 'log' ? '/explorar' : '/explorar/historico',
       );
       if (['find', 'tasks', 'inbox'].includes(id)) {
         await expect(page.locator('#routes [aria-checked=true]')).toHaveAttribute('data-page', id);
@@ -176,7 +176,7 @@ test.describe('primeira pintura antes do JavaScript', () => {
 test('o histórico das consultas conserva a paginação e mantém as fontes separadas', async ({
   page,
 }) => {
-  await page.goto('/demo/definicoes/pesquisas');
+  await page.goto('/explorar/definicoes/pesquisas');
   const entries = page.locator('#searchRows article');
   await expect(page.locator('#searchCount')).toContainText('145 consultas');
   await expect(entries).toHaveCount(100);

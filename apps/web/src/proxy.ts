@@ -5,15 +5,15 @@ import { serverAuth } from './server/auth/server';
 export async function proxy(request: NextRequest) {
   const settings = authConfig();
   if (!settings)
-    return NextResponse.redirect(new URL('/inicio?login=config', request.url), {
+    return NextResponse.redirect(new URL('/home?login=config', request.url), {
       headers: privateHeaders,
     });
   try {
-    const response = await serverAuth(settings).middleware({ loginUrl: '/inicio' })(request);
+    const response = await serverAuth(settings).middleware({ loginUrl: '/home' })(request);
     for (const [key, value] of Object.entries(privateHeaders)) response.headers.set(key, value);
     return response;
   } catch {
-    return NextResponse.redirect(new URL('/inicio?login=unavailable', settings.origin), {
+    return NextResponse.redirect(new URL('/home?login=unavailable', settings.origin), {
       headers: privateHeaders,
     });
   }

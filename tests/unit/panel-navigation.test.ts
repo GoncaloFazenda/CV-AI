@@ -11,13 +11,13 @@ import type { Entry } from '../../apps/web/src/features/panel/workspace/types';
 
 test('as áreas têm endereços únicos na demo e na conta, incluindo os dois históricos', () => {
   const keys = Object.keys({ ...workspacePages, ...settingsPages }) as PanelPage[];
-  const paths = (['/demo', '/vagas'] as const).flatMap((base) =>
+  const paths = (['/explorar', '/vagas'] as const).flatMap((base) =>
     keys.map((page) => panelPath(base, page)),
   );
   expect(new Set(paths).size).toBe(16);
-  expect(paths).toContain('/demo/historico');
+  expect(paths).toContain('/explorar/historico');
   expect(paths).toContain('/vagas/definicoes/pesquisas');
-  expect(legacyPanelPath('/demo', 'candidaturas')).toBe('/demo/candidaturas');
+  expect(legacyPanelPath('/explorar', 'candidaturas')).toBe('/explorar/candidaturas');
   expect(legacyPanelPath('/vagas', 'triagem')).toBe('/vagas/triagem');
   expect(legacyPanelPath('/vagas', '//example.org')).toBeNull();
 });

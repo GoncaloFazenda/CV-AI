@@ -2,18 +2,18 @@
 
 ## Endereços
 
-O [mapa de rotas](routes.ts) associa nomes, caminhos e títulos. O mesmo percurso vive sob `/demo` no navegador sem conta e `/vagas` numa sessão verificada. Os ficheiros de página do App Router escolhem o conteúdo, os metadados e, quando aplicável, verificam o proprietário do pedido.
+O [mapa de rotas](routes.ts) associa nomes, caminhos e títulos. O mesmo percurso vive sob `/explorar` no navegador sem conta e `/vagas` numa sessão verificada. Os ficheiros de página do App Router escolhem o conteúdo, os metadados e, quando aplicável, verificam o proprietário do pedido.
 
-| Área                      | Exemplo público              | Com conta                     |
-| ------------------------- | ---------------------------- | ----------------------------- |
-| Vagas                     | `/demo`                      | `/vagas`                      |
-| Candidaturas              | `/demo/candidaturas`         | `/vagas/candidaturas`         |
-| Triagem                   | `/demo/triagem`              | `/vagas/triagem`              |
-| Histórico de candidaturas | `/demo/historico`            | `/vagas/historico`            |
-| Definições · Fontes       | `/demo/definicoes`           | `/vagas/definicoes`           |
-| Histórico de pesquisa     | `/demo/definicoes/pesquisas` | `/vagas/definicoes/pesquisas` |
-| Perfil de candidatura     | `/demo/definicoes/perfil`    | `/vagas/definicoes/perfil`    |
-| Dados locais              | `/demo/definicoes/dados`     | `/vagas/definicoes/dados`     |
+| Área                      | Exemplo público                  | Com conta                     |
+| ------------------------- | -------------------------------- | ----------------------------- |
+| Vagas                     | `/explorar`                      | `/vagas`                      |
+| Candidaturas              | `/explorar/candidaturas`         | `/vagas/candidaturas`         |
+| Triagem                   | `/explorar/triagem`              | `/vagas/triagem`              |
+| Histórico de candidaturas | `/explorar/historico`            | `/vagas/historico`            |
+| Definições · Fontes       | `/explorar/definicoes`           | `/vagas/definicoes`           |
+| Histórico de pesquisa     | `/explorar/definicoes/pesquisas` | `/vagas/definicoes/pesquisas` |
+| Perfil de candidatura     | `/explorar/definicoes/perfil`    | `/vagas/definicoes/perfil`    |
+| Dados locais              | `/explorar/definicoes/dados`     | `/vagas/definicoes/dados`     |
 
 Os antigos parâmetros `?secao=candidaturas` e `?secao=triagem` redirecionam para os novos endereços. Usa [panelPath](routes.ts) ao construir ligações internas. O histórico e as definições guardam destinos de regresso independentes. Ao abrir uma destas áreas diretamente, Voltar dá acesso à lista principal.
 

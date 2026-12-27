@@ -11,7 +11,7 @@ async function section(page: Page, destination: 'tasks' | 'find' | 'inbox') {
 
 test.beforeEach(async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/demo');
+  await page.goto('/explorar');
   await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
 });
 
@@ -316,10 +316,10 @@ test('o avião abre a página inicial e o menu continua independente', async ({ 
     await expect(page.locator('#routes')).toBeVisible();
     await page.keyboard.press('Escape');
     await page.locator('.appicon').click();
-    await expect(page).toHaveURL(/\/inicio$/);
+    await expect(page).toHaveURL(/\/home$/);
     await page.getByRole('contentinfo').getByRole('link', { name: 'Sistema visual' }).click();
     await page.getByRole('link', { name: 'CV-AI, início' }).click();
-    await page.getByRole('link', { name: 'Explorar demonstração' }).click();
+    await page.getByRole('link', { name: 'Explorar sem conta' }).click();
     await expect(page.locator('#app')).toHaveAttribute('data-ready', 'true');
   }
   await page.locator('#appearanceButton').click();
@@ -333,6 +333,6 @@ test('o avião abre a página inicial e o menu continua independente', async ({ 
   await page.getByRole('option', { name: 'Íris' }).click();
   await page.keyboard.press('Escape');
   await page.keyboard.press('Escape');
-  await page.getByRole('link', { name: 'Explorar demonstração' }).click();
+  await page.getByRole('link', { name: 'Explorar sem conta' }).click();
   await expect(page.locator('#wallField')).toHaveAttribute('data-art', 'iris');
 });
